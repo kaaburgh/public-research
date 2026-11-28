@@ -20,3 +20,7 @@
 | 14 | `find OUT -name '*.bin' \| wc -l` | 0 | 0 |
 | 15 | `grep -rn -e "$HOME" -e '/root/' OUT` | 0 (нет совпадений) | Путей машины в каталоге результатов нет |
 | 16 | `git -C <HOME>/m75n-run/public-research status --porcelain` | 0 | Только новый каталог OUT |
+| 17 | `git add OUT && git -c user.name="M75n evidence agent" -c user.email="evidence-agent@example.invalid" commit -m "Blocker inspection for run 1 of evidence v0.3.3 (metadata only)"` | 0 | Коммит `c5b0db5` |
+| 18 | `git push -u origin run/evidence-v0.3.3-blocker-inspection-1` | 0 | Ветка создана |
+| 19 | `gh pr create --repo kaaburgh/public-research --base main --head run/evidence-v0.3.3-blocker-inspection-1 …` | 1 | Ошибка GraphQL: `Resource not accessible by personal access token (createPullRequest)`. PR не создан. Ссылка для ручного создания: https://github.com/kaaburgh/public-research/pull/new/run/evidence-v0.3.3-blocker-inspection-1 |
+| 20 | Дополнение `COMMANDS.md` строками 17–19 и коммит/push этого дополнения | — | См. историю ветки |
