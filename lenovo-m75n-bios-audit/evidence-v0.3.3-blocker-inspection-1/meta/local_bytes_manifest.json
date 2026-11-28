@@ -1,0 +1,34 @@
+[
+ {
+  "file": "a_pad_file_data_0xe99248.bin",
+  "role": "a",
+  "issue": "pad_file_data",
+  "rom_offset": 15307336,
+  "size": 1456736,
+  "sha256": "ec2ecf7b5e984c89c650f6b4d8c9bd58ab6c0f5f230f75264c35e42cf2444630"
+ },
+ {
+  "file": "a_untracked_fv_0x303470.bin",
+  "role": "a",
+  "issue": "untracked_fv",
+  "rom_offset": 3159152,
+  "size": 131096,
+  "sha256": "41f41c1b7fef08c06420b02cc9806f26ddc2d9f5fd86c58a98a7f5acd4dfd7a9"
+ },
+ {
+  "file": "b_pad_file_data_0xe99228.bin",
+  "role": "b",
+  "issue": "pad_file_data",
+  "rom_offset": 15307304,
+  "size": 1456768,
+  "sha256": "c439706a66e992ac49162d0862769fa41da3abc906904841ce9342038fab2b71"
+ },
+ {
+  "file": "b_untracked_fv_0x303470.bin",
+  "role": "b",
+  "issue": "untracked_fv",
+  "rom_offset": 3159152,
+  "size": 131096,
+  "sha256": "41f41c1b7fef08c06420b02cc9806f26ddc2d9f5fd86c58a98a7f5acd4dfd7a9"
+ }
+]

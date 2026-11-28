@@ -1,0 +1,6 @@
+a pad_file_data @0xe99260: enclosing file ('FFFFFFFF-FFFF-FFFF-FFFF-FFFFFFFFFFFF', '0xf0', 1456736); pad data 1456712 B, 0xFF 1456697, sigs {}, guid hits {}, FV headers 0, FFS candidates 0
+a untracked_fv @0x303488: enclosing file ('05CA020B-0FC1-11DC-9011-00173153EBA8', '0x1', 131096); nested FV fs=FFS2 len=131072 files=2; checker targets={'SB-001': ('selection_unresolved', 0), 'SB-002': ('selection_unresolved', 0), 'SB-003': ('selection_unresolved', 0)}
+b pad_file_data @0xe99240: enclosing file ('FFFFFFFF-FFFF-FFFF-FFFF-FFFFFFFFFFFF', '0xf0', 1456768); pad data 1456744 B, 0xFF 1456729, sigs {}, guid hits {}, FV headers 0, FFS candidates 0
+b untracked_fv @0x303488: enclosing file ('05CA020B-0FC1-11DC-9011-00173153EBA8', '0x1', 131096); nested FV fs=FFS2 len=131072 files=2; checker targets={'SB-001': ('selection_unresolved', 0), 'SB-002': ('selection_unresolved', 0), 'SB-003': ('selection_unresolved', 0)}
+untracked_fv: enclosing file identical in 1.32 and 1.33: True
+pad_file_data: enclosing file identical in 1.32 and 1.33: False
