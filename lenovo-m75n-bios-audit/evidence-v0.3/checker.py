@@ -212,7 +212,7 @@ class Checker:
             name=type(e).__name__
             if not name.isascii() or not name.replace('_','').isalnum(): name='Exception'
             failure=Invalid('internal_'+name)
-            failure.location={**self.position,'lineage':self.lineage.copy(),'error_kind':'internal_checker_error'}
+            failure.location={**self.position,'lineage':list(self.lineage),'error_kind':'internal_checker_error'}
             raise failure from None
     def _run(self, regions):
         self.at('root_partition',0,0)
