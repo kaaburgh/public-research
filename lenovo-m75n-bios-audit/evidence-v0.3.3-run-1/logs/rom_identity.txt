@@ -1,0 +1,8 @@
+# ROM identity (paths replaced by placeholders)
+7d73d99b0b7b7fbe8999d2495b0df7e5adf4936bb3fb003838640fff7e17e145  <ROM_132>
+fe2c8dc35ee74059cddf1fc49fe313a065bc9a1279bb3e090ea28a2d9aa0c498  <ROM_133>
+16777216 <ROM_132>
+16777216 <ROM_133>
+33554432 total
+# profile.json artifact_roles: a=7d73d99b...e145 size 16777216 (1.32); b=fe2c8dc3...c498 size 16777216 (1.33)
+# match: a=OK b=OK

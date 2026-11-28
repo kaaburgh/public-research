@@ -1,0 +1,2 @@
+{"assurance_upgrade":false,"coverage":["not_met","not_met"],"different_fields":[],"independence":"not_attested","normalized_equal":true,"normalized_sha256":["9533355141543d8b0c6e86d5b4b2df336bc3e3babd0e10ef17d8f75eebb41596","9533355141543d8b0c6e86d5b4b2df336bc3e3babd0e10ef17d8f75eebb41596"],"receipt_sha256":["274913f99db6b3e69a19474fd5fd507ea78e9fb8ed5bdcecad5da28c765e277b","e0f056a14a25c5f46be65f1b805e60cb595fafff9bfd234308902ff30e7bec4a"],"same_run_id":false}
+exit=0

@@ -1,0 +1,7 @@
+phaseA role map: {'a': '7d73d99b0b7b', 'b': 'fe2c8dc35ee7'} file_name: ImageM33v32.ROM ImageM33v33.ROM
+SB-001 a profile= 8d1ef5a32a82.. a75= 8d1ef5a32a82.. phaseA= 8d1ef5a32a82.. MATCH
+SB-001 b profile= 004035b62688.. a75= 004035b62688.. phaseA= 004035b62688.. MATCH
+SB-002 a profile= cde335afcc53.. a75= cde335afcc53.. phaseA= cde335afcc53.. MATCH
+SB-002 b profile= e570d3fc5313.. a75= e570d3fc5313.. phaseA= e570d3fc5313.. MATCH
+SB-003 a profile= 0848e78f2e6e.. a75= 0848e78f2e6e.. phaseA= 0848e78f2e6e.. MATCH
+SB-003 b profile= d81634e76420.. a75= d81634e76420.. phaseA= d81634e76420.. MATCH

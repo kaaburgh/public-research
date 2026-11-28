@@ -1,0 +1,72 @@
+# P2-47 — generated handoff (not execution attestation)
+Receipt SHA-256: 274913f99db6b3e69a19474fd5fd507ea78e9fb8ed5bdcecad5da28c765e277b
+Pilot exit criterion (recorded, not independently replayed): not_met
+byte_observations: unverified
+equal_structural_signature_lists: unverified
+x509_tag_and_entry_counts: unverified
+exact_diff_set: unverified
+historical_diff_scope: unverified
+historical_diff_bound: unverified
+historical_dwLength: unverified
+historical_x509_count: unverified
+timestamp_only_bytes: unverified
+timestamp_plausibility: unverified
+timestamp_only_semantic_conclusion: not_evaluated
+variable_roles: unverified
+P2-47_full: not_evaluated
+P2-47_by_target: {"SB-001": "not_evaluated", "SB-002": "not_evaluated", "SB-003": "not_evaluated"}
+differential_gate: {"matches": [], "mismatches": [], "missing": ["SB-001/a", "SB-001/b", "SB-002/a", "SB-002/b", "SB-003/a", "SB-003/b"], "status": "not_evaluated"}
+exit_criterion: not_met
+non_claims: installed_databases, runtime_policy, 1.24_to_1.32, other_factory_stores, certificate_der_validity, signature_authenticity, boot_role, flash_safety, global_absence
+
+a coverage: incomplete; opaque=3; uninterpreted_leaves=2234; deleted_uninterpreted=0
+  leaf kinds: {"raw_ffs_body": 7, "raw_section": 223, "section_10": 410, "section_12": 97, "section_13": 279, "section_14": 503, "section_15": 505, "section_18": 14, "section_1b": 104, "section_1c": 92}
+  opaque ranges: [{"offset": 0, "reason": "unparsed_root", "size": 135168, "stream": 0}, {"offset": 266240, "reason": "unparsed_root", "size": 2818048, "stream": 0}, {"offset": 15307360, "reason": "pad_file_data", "size": 1456712, "stream": 0}]
+  Complete leaf/deleted ranges: in receipt; not proof of global absence.
+
+b coverage: incomplete; opaque=3; uninterpreted_leaves=2234; deleted_uninterpreted=0
+  leaf kinds: {"raw_ffs_body": 7, "raw_section": 223, "section_10": 410, "section_12": 97, "section_13": 279, "section_14": 503, "section_15": 505, "section_18": 14, "section_1b": 104, "section_1c": 92}
+  opaque ranges: [{"offset": 0, "reason": "unparsed_root", "size": 135168, "stream": 0}, {"offset": 266240, "reason": "unparsed_root", "size": 2818048, "stream": 0}, {"offset": 15307328, "reason": "pad_file_data", "size": 1456744, "stream": 0}]
+  Complete leaf/deleted ranges: in receipt; not proof of global absence.
+
+SB-001 CC0F8A3F-3DEA-4376-9679-5426BA0A907E
+  C1: BLOCKED [unresolved] — selection_unresolved
+  multiplicity: BLOCKED [unresolved] — counts_unresolved
+  C2: BLOCKED [unresolved] — payload_unavailable
+  C3: BLOCKED [unresolved] — payload_unavailable
+  C4_plausibility: BLOCKED [unresolved] — payload_unavailable
+  C5: BLOCKED [unresolved] — payload_unavailable
+  C6: BLOCKED [unresolved] — payload_unavailable
+  C7: BLOCKED [unresolved] — payload_unavailable
+  C8: BLOCKED [unresolved] — payload_unavailable
+  C4: OPEN [interpretation]
+  C9: OPEN [interpretation]
+
+SB-002 9FE7DE69-0AEA-470A-B50A-139813649189
+  C1: BLOCKED [unresolved] — selection_unresolved
+  multiplicity: BLOCKED [unresolved] — counts_unresolved
+  C2: BLOCKED [unresolved] — payload_unavailable
+  C3: BLOCKED [unresolved] — payload_unavailable
+  C4_plausibility: BLOCKED [unresolved] — payload_unavailable
+  C5: BLOCKED [unresolved] — payload_unavailable
+  C6: BLOCKED [unresolved] — payload_unavailable
+  C7: BLOCKED [unresolved] — payload_unavailable
+  C8: BLOCKED [unresolved] — payload_unavailable
+  C4: OPEN [interpretation]
+  C9: OPEN [interpretation]
+
+SB-003 FBF95065-427F-47B3-8077-D13C60710998
+  C1: BLOCKED [unresolved] — selection_unresolved
+  multiplicity: BLOCKED [unresolved] — counts_unresolved
+  C2: BLOCKED [unresolved] — payload_unavailable
+  C3: BLOCKED [unresolved] — payload_unavailable
+  C4_plausibility: BLOCKED [unresolved] — payload_unavailable
+  C5: BLOCKED [unresolved] — payload_unavailable
+  C6: BLOCKED [unresolved] — payload_unavailable
+  C7: BLOCKED [unresolved] — payload_unavailable
+  C8: BLOCKED [unresolved] — payload_unavailable
+  C4: OPEN [interpretation]
+  C9: OPEN [interpretation]
+
+Input errors: {}
+exit=0
