@@ -35,3 +35,8 @@
 | 29 | `grep -c -E <шаблон путей машины>` по двум квитанциям; `python3 -I` поиск длинных строк (>200) в квитанции 1 и размеров ключей | 0 (grep: 0 совпадений в квитанциях) | Путей машины и длинных полей (hex-дампов) в квитанциях нет |
 | 30 | `grep -rn` по каталогу OUT на домашний каталог и шаблон путей машины | 0 | Найдено: путь в строке 2 и шаблоны в строках 29–30; путь заменён на плейсхолдер |
 | 31 | `cp` двух квитанций в `OUT/receipts/`; `sha256sum OUT/receipts/*.json` | 0 | |
+| 32 | `git add lenovo-m75n-bios-audit/evidence-v0.3.3-run-1 && git commit -m "Diagnostic real-ROM run 1 of evidence protocol v0.3.3 (P2-47)"` (с явными user.name/user.email автора из задачи) | 0 | Коммит `7470b47`; trailer модели не добавлен (см. REPORT.md, раздел 12, п. 11) |
+| 33 | `git push -u origin run/evidence-v0.3.3-real-rom-1` | 0 | Ветка создана; существующие ветки не менялись |
+| 34 | `gh pr create --repo kaaburgh/public-research --base main --head run/evidence-v0.3.3-real-rom-1 --body-file <tmp>` | 1 | Ошибка GraphQL: `Resource not accessible by personal access token (createPullRequest)`. PR не создан. Ссылка для ручного создания: https://github.com/kaaburgh/public-research/pull/new/run/evidence-v0.3.3-real-rom-1 |
+| 35 | Дополнение `COMMANDS.md` строками 32–35 и коммит этого дополнения | — | Следующий коммит/push описаны в строке 36 |
+| 36 | `git add`, `git commit` (дополнение журнала), `git push` в ту же ветку | 0 | См. историю ветки |
