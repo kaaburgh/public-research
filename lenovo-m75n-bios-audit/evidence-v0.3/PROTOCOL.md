@@ -1,4 +1,4 @@
-# Evidence protocol v0.3.2 — restricted pilot, review draft
+# Evidence protocol v0.3.3 — restricted pilot, review draft
 
 ## Goal and exit criterion
 
@@ -107,3 +107,22 @@ python3 replay_compare.py ./receipts/<first-digest>.json ./receipts/<second-dige
 ```
 
 Historical v1 import retains its v0.3.1 wire version and pinned semantics unchanged. No migration of older current-run receipts is attempted. See TEST_RESULTS.md for actual execution status. First real ROM run required before further scope expansion.
+
+## v0.3.3 — minimal pre-ROM diagnostic patch (normative)
+
+Based on PR #8 at 0cbac26f and independent review PR #9 at 3ed861f920284b170b92f3a2fa3c4c5f154b72d3.
+
+- N1: an unexpected ordinary Exception inside Checker.run is reported for that ROM as `internal_<ExceptionClass>`, with `error_kind: internal_checker_error`, stage, stream, offset and lineage. The other ROM's available diagnostics survive. This is a checker implementation failure, not proof of malformed firmware. Invalid structural errors retain their existing codes. Unexpected exceptions outside Checker.run still use the earlier aborted-receipt mechanism. No guarantee for termination, exhaustion, or storage failure.
+- N2: `P2-47_by_target` contains the historical status of each target. A measured historical refutation takes precedence over an unresolved or nonunique selection at another target; if a pair was actually compared as an equivalent-content class, its conditional refutation also survives. C1 alone does not refute the historical byte assertion and cannot turn a blocked pair into a positive conclusion. Global aggregation gives priority to scoped refutations, then conditional refutations, then incomplete evidence; a wholly unmeasured run is not_evaluated. Semantic C4 remains OPEN. No changes to the historical component definitions, ROM identities, reference hashes, coverage policy or exit codes.
+- Test suite: integrate all 41 PR #9 addendum tests (only the default V03_DIR path is adapted), add eight N1/N2 tests. `mutation_v033.py` ports the v0.3.2 suite, splits the ambiguous h02 into distinct normal/aborted sites, replaces the old s01 with the new reachable per-target rule, drops x12 (obsolete masking behavior), ports the independent x-mutants excluding the duplicate h02 variants, and adds five N1/N2 mutations. Static anchor validation is not a mutation execution result. The old mutation files remain historical.
+- Scope explicitly unchanged: handoff validates consistency, not the genuineness of recorded measurements, recorded coverage, differential matches or aborted status. Exit 1 means at least one measured predicate FAIL, not necessarily P2-47 refutation. N3–N6 (exit code refinement and replay comparison ergonomics), N8 beyond this documentation, and P9/P10 are deferred until the real-ROM diagnostic run. No automatic assurance promotion. No extra mandatory independent synthetic review before the diagnostic run.
+
+Run from `lenovo-m75n-bios-audit/evidence-v0.3`:
+
+```sh
+V1_DIR=/path/to/v1-worktree IR_DIR=/path/to/independent-worktree python3 -m unittest -v test_pilot test_v03_regression test_v031_review test_v031_addendum test_v032 test_v032_addendum test_v033
+python3 mutation_v033.py . /path/to/v1-worktree /path/to/independent-worktree
+python3 pilot.py --rom-a /path/to/132.rom --rom-b /path/to/133.rom --receipts ./receipts
+```
+
+The historical v0.3.1 legacy-import wire format remains unchanged. Old current-run receipts must be read with their pinned code version. Preserve receipts at all exit codes and do not publish ROMs or private paths.
