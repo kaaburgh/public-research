@@ -39,3 +39,7 @@ R1 sampled source paths and recent public profiling evidence recorded in refresh
 ## Pass 5 refinement
 
 R2 selected PR overlap audit recorded in pr-overlap.md. #3705 partly superseded; #3694 existing WIDE_CHUNK overlaps grain change but ask-once gap still constant; #3958 mixed evidence and trim correctness risks; #4271 isolate benchmark hunks. CPU matrix runner ready, native execution pending. R3 static wait analysis can proceed independently; no new runtime patch yet.
+
+## Pass 6 refinement
+
+R3 static classification recorded in readback-observability.md. Existing CARD_STEPS, placed copies, census and lazy heuristics mean generic forwarding/skip proposals are not novel. Conservative equivalence baseline needed; reuse existing GPU tests, attribute actual WHY_READ waits, then select candidate. R4 still lower priority pending measurement.

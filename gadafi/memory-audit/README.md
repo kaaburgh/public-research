@@ -23,3 +23,5 @@ Pass 3 (2026-12-01): [active-forks.md](active-forks.md) audits actual overlap an
 Pass 4 (2026-12-01): [refresh-hotpath.md](refresh-hotpath.md) localizes remaining CPU refresh work and records public issue/PR evidence, including negative results; [existing-benchmarks.md](existing-benchmarks.md) reuses the actual CPU/GPU synthetic tests and timeline, with an independent trace importer and 15 fixture checks. Next: R2 controlled CPU benchmark / PR overlap review, then R3 trace-based wait attribution. No hardware run.
 
 Pass 5: [pr-overlap.md](pr-overlap.md) compares selected proposed fixes with pinned main; [run-refresh-matrix.mjs](experiments/run-refresh-matrix.mjs) prepares randomized controlled native CPU comparison (parser/planner tests passed, native run pending). R2 static review advanced; next actual benchmark or R3 static wait analysis.
+
+Pass 6: [readback-observability.md](readback-observability.md) classifies remaining waits, existing forwarding and the correctness limits of current lazy compare/census. R3 source review advanced; runtime evidence and R2 native measurements remain open.

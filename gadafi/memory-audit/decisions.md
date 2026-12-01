@@ -36,3 +36,7 @@ Do not duplicate existing native memory/refresh harness or timeline. Focus on mo
 ## Pass 5 update
 
 Selected PRs overlap active main in important ways; prefer existing baseline knobs and narrow remaining hunks, not wholesale adoption. Reusable mark arrays, isolated ask-once gap, single-page copy path and compact per-flight range reuse are candidate experiments, not measured gains. Early dirty-page trimming must preserve original reference across recheck. See pr-overlap.md.
+
+## Pass 6 update
+
+Do not treat lazy hot/sweep or static omitted range lists as correct demand-read coherence. Source explicitly admits stale/lost-byte cases; release launcher enables lazy compare/narrow. Existing exact forwarding guarded by dependency and alias checks is preferred. See readback-observability.md; no reproduced defect or new measured speedup.
