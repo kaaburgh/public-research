@@ -32,3 +32,7 @@ Both active VIctory forks default to late stage 3 via relay (normal build). NVID
 ## Pass 4 update
 
 Do not duplicate existing native memory/refresh harness or timeline. Focus on mode-dependent no-op filtering and current PR overlap before proposing new code. Author-reported #4248/#4430 support residual CPU refresh lead; #4007/#2719 identify separate paging/guard regimes. #3762 merged; #4271 benchmark-only negative result, #3705 matched replay candidate, #3694 synthetic candidate, #3958 weaker separate captures. See refresh-hotpath.md and existing-benchmarks.md. Native test execution pending; no optimization claim from independent trace fixture.
+
+## Pass 5 update
+
+Selected PRs overlap active main in important ways; prefer existing baseline knobs and narrow remaining hunks, not wholesale adoption. Reusable mark arrays, isolated ask-once gap, single-page copy path and compact per-flight range reuse are candidate experiments, not measured gains. Early dirty-page trimming must preserve original reference across recheck. See pr-overlap.md.

@@ -35,3 +35,7 @@ See active-forks.md and measurement-protocol.md. Existing late/relay defaults, c
 ## Pass 4 refinement — 2026-12-01
 
 R1 sampled source paths and recent public profiling evidence recorded in refresh-hotpath.md. R2 reuse existing host write_watched_submission_throughput and host/membench tests; compare ASK_ONCE x FLUSH_SIFT, then review open #3705/#3694/#3958 against pinned current main. #3762 already merged; #4271 shows separate sift can be net negative. Existing timeline includes GPU stamps and dependency summary; independent importer validates fixture only. Native Windows tests and matched trace absent; R1 actual calibrated attribution and R2 execution remain open. R3/R4 unchanged.
+
+## Pass 5 refinement
+
+R2 selected PR overlap audit recorded in pr-overlap.md. #3705 partly superseded; #3694 existing WIDE_CHUNK overlaps grain change but ask-once gap still constant; #3958 mixed evidence and trim correctness risks; #4271 isolate benchmark hunks. CPU matrix runner ready, native execution pending. R3 static wait analysis can proceed independently; no new runtime patch yet.
