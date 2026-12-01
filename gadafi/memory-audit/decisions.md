@@ -28,3 +28,7 @@ The independently authored model in experiments/coherency-model.mjs is a deliber
 ## Pass 3 update (supersedes candidate order where applicable)
 
 Both active VIctory forks default to late stage 3 via relay (normal build). NVIDIA shipped defaults include relay copy and lower card-copy threshold; delayed window placement exists (off). Therefore prioritize residual dirty refresh and actual wait attribution; test existing knobs before modifying runtime. See active-forks.md for evidence and measurement-protocol.md for gates. Do not label forwarding, async or adaptive promotion as novel without further code review. No blanket copy-back skip: reported face/hair corruption. No implementation target selected.
+
+## Pass 4 update
+
+Do not duplicate existing native memory/refresh harness or timeline. Focus on mode-dependent no-op filtering and current PR overlap before proposing new code. Author-reported #4248/#4430 support residual CPU refresh lead; #4007/#2719 identify separate paging/guard regimes. #3762 merged; #4271 benchmark-only negative result, #3705 matched replay candidate, #3694 synthetic candidate, #3958 weaker separate captures. See refresh-hotpath.md and existing-benchmarks.md. Native test execution pending; no optimization claim from independent trace fixture.

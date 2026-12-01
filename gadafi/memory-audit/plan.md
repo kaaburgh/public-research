@@ -31,3 +31,7 @@ No local hardware measurements, no code build, no full call graph, no verified l
 ## Pass 3 refinement — 2026-12-01
 
 See active-forks.md and measurement-protocol.md. Existing late/relay defaults, copy queue, partial wait and delayed placement invalidate several novelty assumptions. R1 residual dirty-refresh and wait attribution, R2 existing configuration A/B, R3 forwarding/readback correctness, R4 residency refinement only if data warrants. P0 active defaults mapped; full alias/visibility and license checks remain; P2 trace accounting fixture validated, native harness not implemented. No actual GPU measurements.
+
+## Pass 4 refinement — 2026-12-01
+
+R1 sampled source paths and recent public profiling evidence recorded in refresh-hotpath.md. R2 reuse existing host write_watched_submission_throughput and host/membench tests; compare ASK_ONCE x FLUSH_SIFT, then review open #3705/#3694/#3958 against pinned current main. #3762 already merged; #4271 shows separate sift can be net negative. Existing timeline includes GPU stamps and dependency summary; independent importer validates fixture only. Native Windows tests and matched trace absent; R1 actual calibrated attribution and R2 execution remain open. R3/R4 unchanged.
