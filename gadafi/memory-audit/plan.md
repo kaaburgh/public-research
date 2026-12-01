@@ -47,3 +47,7 @@ R3 static classification recorded in readback-observability.md. Existing CARD_ST
 ## Pass 7 refinement
 
 R4 source/PR review and strong public PCIe-latency evidence in residency-audit.md. Existing heap-use fix already in main; budget provenance fixes #4145/#4242 overlap, don't duplicate. R4 is a substantial bottleneck on some 8GB rigs but CPU still leads on high-end rigs. Next P2 independent native locality benchmark (no title data), then compare accounting and placement under matched trace. Full P0 alias proof/native tests still open.
+
+## Pass 8 refinement
+
+P2 independent read-only D3D12 locality source implemented in experiments/d3d12-locality; portable oracle compiled/tested Linux. Windows build, validation layer, exact dispatch results and native timing pending. No claim to reproduce #4036 numeric factors. After native validation, extend to transfer/staging and mixed ownership. P0 alias proof and R2 CPU A/B remain open.

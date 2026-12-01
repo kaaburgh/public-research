@@ -27,3 +27,5 @@ Pass 5: [pr-overlap.md](pr-overlap.md) compares selected proposed fixes with pin
 Pass 6: [readback-observability.md](readback-observability.md) classifies remaining waits, existing forwarding and the correctness limits of current lazy compare/census. R3 source review advanced; runtime evidence and R2 native measurements remain open.
 
 Pass 7: [residency-audit.md](residency-audit.md) records measured PCIe-dependent mesh stalls, current placement policy, existing heap-use fix and overlapping budget-accounting PRs. R4 static review completed for sampled paths; native validation remains pending.
+
+Pass 8: [independent locality benchmark](experiments/d3d12-locality/README.md) implements first P2 native read-only comparison and portable CPU oracle (524 checks passed on Linux). Windows source is not compiled or measured yet.

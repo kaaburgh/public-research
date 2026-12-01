@@ -44,3 +44,7 @@ Do not treat lazy hot/sweep or static omitted range lists as correct demand-read
 ## Pass 7 update
 
 Do not treat allocated class as physical residency or lower memory usage as speedup. #4036 establishes PCIe-dependent reads as a strong bottleneck on one 8GB workload; current main already counts heap-held windows. Correct accounting before policy tuning (#4145/#4242), isolate existing mapped idle/room changes (#3889), preserve texture quality. Cost-based placement remains a hypothesis, not a measured improvement. See residency-audit.md.
+
+## Pass 8 update
+
+Independent locality benchmark isolates read patterns on DEFAULT, CUSTOM L0 and optional GPU_UPLOAD. It excludes title data, compares byte-exact results and records paired samples, no native performance claims. Native validation first; no migration-policy implementation before evidence.
