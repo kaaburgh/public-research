@@ -1,0 +1,26 @@
+# Architecture decisions and correctness contract — draft 1
+
+## Decision 1: baseline selection precedes optimization
+
+Early VIctory main is useful to isolate architectural flaws, not the current performance target. Compare pinned upstream + #3312, foxhound, VIctory-NVIDIA and XCL on matched workload. Forks already have late execution and local backing routes. Do not implement asynchronous submit from scratch on an obsolete fork. No external runtime repository selected for modification.
+
+## Decision 2: separate residency from coherency and execution ordering
+
+Track logical allocation ID, generation, alias group, CPU/GPU valid bytes, dirty ownership, readback visibility frontier, per-queue completion receipts, and staging lifetime. GPU reads must see last ordered CPU or GPU writes. GPU writes survive CPU uploads outside explicitly CPU-owned bytes. CPU reads after a guest-defined synchronization point must see latest ordered GPU writes. Same-value CPU store is still a store; a hash of observed memory is not a write log. Guest unsynchronized overlapping accesses are out of scope until semantics are determined; disjoint byte writes still require safe handling if merged transfers widen them.
+
+A 64-byte changed-chunk scheme is safe only when untouched bytes in the transferred chunk are known current, exclusively CPU-owned, or merged against correct GPU data. Never copy a stale entire page to fix a partial write. A synchronous readback can preserve ownership on rare mixed ranges; optimize hot exclusively GPU-owned data first. Generation token must survive alias/remap and be checked at publication; never reuse backing or staging until every referencing fence has retired. Queue IDs and fence values must not be conflated across generations. On signal failure after submission, fail closed, do not reclaim untracked work. No arbitrary timeout may be used as proof of GPU completion.
+
+## Candidate order (P1, hypothesis not speed result)
+
+1. Audit actual fork defaults and hot shadow allocation classes; prioritize GPU-heavy buffers still remote and eliminate repeated remote reads before making changes to engine algorithms.
+2. On PR #3312 style path, replace synchronous upload wait with fence-retired staging ring and ordered GPU queue dependency; keep CPU readback conservative initially. If commands share a queue, use queue order rather than redundant CPU wait, respecting resource states and lifetime. Preserve global lock until snapshots/dirty records become submission-owned. XCL is reference for queue wait rollback and ring backpressure, not source to copy blindly.
+3. Narrow readback to proven GPU-written ranges and actual guest visibility boundaries. Do not defer across an observable CPU read. Evaluate same-value/partial-chunk cases, guest fence ordering, shader writes through aliases, remap and readback publication races.
+4. Only then assess migrating shadow architecture toward persistent sparse backing; higher implementation risk and potential residency/fragmentation overhead. Compare against mature current forks rather than historical upstream.
+
+## P1 measurement interpretation
+
+Issue #3425's later stack reports ~50.7 ms copy-back, 23.9 ms refresh, ~14 ms waited copy lists; eliminating the latter alone does not establish a 60 FPS path. Its diagnostic command times and wall times differ, and overlap changes. The 96% overwritten-before-CPU-read claim in #407 is a lead to test, not a transfer savings estimate. Record total bytes, duplicate bytes, changed bytes, GPU-written bytes actually observed by CPU, waits by reason, fence completion and queue occupancy. Compare identical semantics and scenes with cap disabled or headroom observable. No measured improvement from this audit yet.
+
+## P2 gate and first artifact
+
+The independently authored model in experiments/coherency-model.mjs is a deliberately small, sequential byte oracle; it demonstrates why two generic optimization assumptions are insufficient, and tests generation and lifetime rules. It is not a model of every XCL path, nor an actual emulator, driver, native benchmark, or proof of a defect in a project. No hardware timings. Run: node experiments/coherency-model.mjs from this directory. Native D3D12 test next: implement four backing variants, explicit byte masks or conservative ownership, paired GPU timestamps, fence/ring pressure, correctness tests before performance. Retain the full P0 gate for actual runtime changes.

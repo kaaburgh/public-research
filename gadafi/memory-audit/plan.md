@@ -1,8 +1,8 @@
 # Research plan and hypotheses
 
-Status 2026-12-01: initial source audit completed; no experiments run. Priority order below is provisional and based on observed architecture differences, not guessed game FPS.
+Status 2026-12-01: core P0 source map and draft contract recorded; P1 hypotheses refined, initial P2 abstract correctness checks executed. Full P0 coverage and native GPU measurements remain open. Priority order below is provisional and based on observed architecture differences, not guessed game FPS.
 
-## P0 — source-map, correctness contract (next)
+## P0 — source-map, correctness contract (core mapped; remaining coverage checks)
 
 Trace each path from guest allocation/commit through GPU address resolution, descriptor creation, buffer aliasing, CPU write detection, upload, GPU write notification, CPU read/fault, readback, fence, release/remap. Pin commits and line anchors. For VIctory compare upstream, #3312 and maintained forks (foxhound, VIctory-NVIDIA) separately. For XCL inspect sparse.rs callers, scatter.rs, real.rs, placements.rs, submission and readback paths; map eligibility, fallbacks and fence lifetimes. Determine what actually runs in supported titles, not just what exists in source. For shadPS4 inspect fault_manager.cpp, page_manager.cpp and scheduler; for Xenia distinguish trace download from general guest CPU visibility. Verify licenses before code reuse.
 
