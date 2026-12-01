@@ -24,3 +24,7 @@ Issue #3425's later stack reports ~50.7 ms copy-back, 23.9 ms refresh, ~14 ms wa
 ## P2 gate and first artifact
 
 The independently authored model in experiments/coherency-model.mjs is a deliberately small, sequential byte oracle; it demonstrates why two generic optimization assumptions are insufficient, and tests generation and lifetime rules. It is not a model of every XCL path, nor an actual emulator, driver, native benchmark, or proof of a defect in a project. No hardware timings. Run: node experiments/coherency-model.mjs from this directory. Native D3D12 test next: implement four backing variants, explicit byte masks or conservative ownership, paired GPU timestamps, fence/ring pressure, correctness tests before performance. Retain the full P0 gate for actual runtime changes.
+
+## Pass 3 update (supersedes candidate order where applicable)
+
+Both active VIctory forks default to late stage 3 via relay (normal build). NVIDIA shipped defaults include relay copy and lower card-copy threshold; delayed window placement exists (off). Therefore prioritize residual dirty refresh and actual wait attribution; test existing knobs before modifying runtime. See active-forks.md for evidence and measurement-protocol.md for gates. Do not label forwarding, async or adaptive promotion as novel without further code review. No blanket copy-back skip: reported face/hair corruption. No implementation target selected.

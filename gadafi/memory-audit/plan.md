@@ -27,3 +27,7 @@ Compare borrowing XCL concepts vs evolving existing VIctory shadow layer. Select
 ## Open blockers / limits
 
 No local hardware measurements, no code build, no full call graph, no verified license compatibility, no independent reproduction. No current representative GTA VI profile common to all forks. Original 45% tracking/copy figure still needs a primary source. The upstream PR #3312 remains unmerged at observed snapshot. No conclusions about developer intent or whether a given architecture is optimal on every dGPU.
+
+## Pass 3 refinement — 2026-12-01
+
+See active-forks.md and measurement-protocol.md. Existing late/relay defaults, copy queue, partial wait and delayed placement invalidate several novelty assumptions. R1 residual dirty-refresh and wait attribution, R2 existing configuration A/B, R3 forwarding/readback correctness, R4 residency refinement only if data warrants. P0 active defaults mapped; full alias/visibility and license checks remain; P2 trace accounting fixture validated, native harness not implemented. No actual GPU measurements.
