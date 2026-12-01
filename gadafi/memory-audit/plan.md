@@ -1,0 +1,29 @@
+# Research plan and hypotheses
+
+Status 2026-12-01: initial source audit completed; no experiments run. Priority order below is provisional and based on observed architecture differences, not guessed game FPS.
+
+## P0 — source-map, correctness contract (next)
+
+Trace each path from guest allocation/commit through GPU address resolution, descriptor creation, buffer aliasing, CPU write detection, upload, GPU write notification, CPU read/fault, readback, fence, release/remap. Pin commits and line anchors. For VIctory compare upstream, #3312 and maintained forks (foxhound, VIctory-NVIDIA) separately. For XCL inspect sparse.rs callers, scatter.rs, real.rs, placements.rs, submission and readback paths; map eligibility, fallbacks and fence lifetimes. Determine what actually runs in supported titles, not just what exists in source. For shadPS4 inspect fault_manager.cpp, page_manager.cpp and scheduler; for Xenia distinguish trace download from general guest CPU visibility. Verify licenses before code reuse.
+
+## P1 — quantify synchronization, ownership, residency
+
+H1: local VRAM mirror eliminates disproportionate remote-access cost. Existing author measurements support H1 in some VIctory configurations; compare only identical semantic output and settings. Falsifier: local backing fails to improve command time in controlled PCIe-dependent synthetic workload.
+H2: asynchronous staging and queue-local ordering can recover overlap lost by synchronous #3312 copy lists. XCL provides an implementation reference. Falsifier: no measurable critical-path improvement after matching resource placement and correctness; dependencies truly require serial waits.
+H3: lazy readback of GPU-written ranges can remove redundant transfers. Issue #407 claim suggests potential, not verified applicability. Falsifier: actual CPU read dependencies demand prompt return of most written data or fault overhead exceeds saved work.
+H4: persistent sparse backing and subpage updates reduce alias duplication, repeated allocation and overwrite of GPU-dirty bytes. Falsifier: mapping/fragmentation overhead or budget pressure dominates, or required alias/format semantics cannot be preserved.
+H5: game-specific shader/pass substitution should be evaluated only after universal memory and translation overhead is isolated. Falsifier: specific expensive pass remains the dominant critical path despite correct mature backing/ordering.
+
+## P2 — public synthetic benchmark (no game data)
+
+Create minimal D3D12 harness only after P0 contract. Compare L0, CPU-visible local VRAM if supported, DEFAULT local + synchronous staging, DEFAULT local + async ring. Sweep sequential/random/dependent reads, writes/atomics, dirty fraction, overlapping views, buffer sizes and working-set pressure. Separate upload/copy-back bandwidth, CPU prep, GPU timestamp intervals, fence wait, queue idle, page fault counts, VRAM budget and p50/p95/p99 end-to-end latency. Fixed GPU/driver/PCIe/ReBAR state, warm caches, paired repeated trials, unbounded FPS where applicable. Do not turn summed GPU commands into frame-time estimates without overlap trace.
+
+Correctness gates: byte-exact results; CPU partial write overlapping GPU-written page; aliases; CPU read after GPU write; concurrent submits across queues; decommit/remap with in-flight use; fence wrap/allocator reuse; eviction/re-residency; out-of-budget fallback; texture/buffer alias and partial-page preservation. No optimization claims if reference semantics fail.
+
+## P3 — candidate design / decision
+
+Compare borrowing XCL concepts vs evolving existing VIctory shadow layer. Select narrow reversible change with test coverage, measurable target, explicit rollback. Prefer architecture-independent improvement before game-specific replacement. Only propose implementation after source-map and correctness gate. Game profiling from public author reports can prioritize work but does not replace independent benchmarks. Never acquire or execute untrusted game binaries; no bypass or redistribution.
+
+## Open blockers / limits
+
+No local hardware measurements, no code build, no full call graph, no verified license compatibility, no independent reproduction. No current representative GTA VI profile common to all forks. Original 45% tracking/copy figure still needs a primary source. The upstream PR #3312 remains unmerged at observed snapshot. No conclusions about developer intent or whether a given architecture is optimal on every dGPU.

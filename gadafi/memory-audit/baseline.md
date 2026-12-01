@@ -1,0 +1,46 @@
+# Initial architecture audit — 2026-12-01
+
+Evidence: pinned source inspection and author-reported measurements; no builds, runtime tests or independent reproduction. Commit snapshots below are the observed branch heads on this pass. PR status distinct from upstream baseline. No inference about maintainers' motives.
+
+## A1 — VIctory (upstream)
+
+Pin: [63bcca43](https://github.com/Marvisak/VIctory/tree/63bcca43c6a00a758510398fa43096ce7e4f7df0).
+- [shadow.rs L203–305](https://github.com/Marvisak/VIctory/blob/63bcca43c6a00a758510398fa43096ce7e4f7df0/crates/victory-gpu/src/shadow.rs#L203-L305): copy_back_page, refresh; [L397–549](https://github.com/Marvisak/VIctory/blob/63bcca43c6a00a758510398fa43096ce7e4f7df0/crates/victory-gpu/src/shadow.rs#L397-L549): copy_back, copy_back_marked, dirty_bit. [host.rs L1175–1285](https://github.com/Marvisak/VIctory/blob/63bcca43c6a00a758510398fa43096ce7e4f7df0/crates/victory-gpu/src/host.rs#L1175-L1285) binds upload lists and contains an event wait. [host.rs L2682–2755](https://github.com/Marvisak/VIctory/blob/63bcca43c6a00a758510398fa43096ce7e4f7df0/crates/victory-gpu/src/host.rs#L2682-L2755) has default_buffer and mapped upload/readback helpers; existence of helpers is not proof of their use for shadow backing.
+- [Issue #407](https://github.com/Marvisak/VIctory/issues/407), opened 2026-11-24: describes early per-submission refresh, snapshots, diff/copy-back and global wait, 8–10 submissions per frame. RX 9060 XT opening cutscene author profile 1842 ms/frame, 927 ms uploads, 330 ms copy-back, 214 ms other prep, 233 ms GPU, ~360k page faults; 97% of 10.4 GB checked ranges unchanged. ~96% of GPU stores overwritten before CPU reads them (author claim; methodology not reproduced). Treat these as historical, not current main timings. In-place approach proposed there not the target of this audit.
+- [PR #3312](https://github.com/Marvisak/VIctory/pull/3312), opened 2026-11-26, observed unmerged, head 576188a19138f080571975c5f56063460528e11a. Author identifies slow L0 fallback without GPUUploadHeapSupported, shadow/page-table/dirty bitmaps accessed over PCIe. Adds DEFAULT UAV resources, 64 MiB upload and 32 MiB readback rings, 25% local budget, <=128 MiB shadow allocations and fallback. RTX 4070/i9-14900KF Windows: diagnostic GPU command time 297.6 -> 90.5–91.6 ms/frame; release frame time ~545 -> ~440 ms. This is placement + copy management, not game algorithm acceleration. PR description is evidence of proposed implementation, not verified merged code.
+- [Issue #3425](https://github.com/Marvisak/VIctory/issues/3425), opened 2026-11-27: RTX 5090/Linux GE-Proton11-14, fixed opening prison yard, main + many PRs, warm cache. Adding #3312 changes 553–563 -> 386 ms/frame, then #3318 -> 372 ms. With #3312 copy lists waited on per submission and #3120 overlap no longer helps. Later stack: copy-back 50.7 ms/101 MB, refresh 23.9 ms, descriptor mirroring 18.1 ms, copy-list waits ~14 ms, bindless uploads 10.1 ms. Timed GPU commands 155 ms (G-buffer 51.9, clamps 35.4, shadow draws 21.8, indirect compute 21.7). Diagnostic timing disables overlap. Do not sum wall-time buckets blindly or compare to other forks as controlled A/B. The issue's body alone does not substantiate previous 472 -> 1.5 ms hair-specific claims; recheck comments separately.
+
+## A2 — XCL: direct architectural counterexample
+
+Pin: [d0832e61](https://github.com/xcl-dev/xcl/tree/d0832e614fa7d6ae027bb4feb27ccb9121f54a8f).
+- [sparse.rs L1–53](https://github.com/xcl-dev/xcl/blob/d0832e614fa7d6ae027bb4feb27ccb9121f54a8f/crates/xcl/src/hle/d3d12x/sparse.rs#L1-L53): comments describe 4 GiB reserved D3D12 buffer windows, 64 KiB video-memory tiles allocated as title commits pages. CPU keeps title memory; write-watch + changed 64-byte chunks, async ring-buffered staging upload queue, title queue GPU-waits on upload fence. Avoids overwriting GPU-written bytes in partially CPU-modified pages. Placed resources alias same backing tiles. Constants include 4 MiB tile pools, 64 MiB staging, 16 upload slots, 16 MiB readback staging, 4 KiB tracking pages. These are source-visible design declarations and constants, not runtime proof; verify actual call graph, gating, synchronization and readback behavior.
+- [vram.rs L1–23](https://github.com/xcl-dev/xcl/blob/d0832e614fa7d6ae027bb4feb27ccb9121f54a8f/crates/xcl/src/hle/d3d12x/vram.rs#L1-L23): GPU-owned textures placed in default heaps; preferred tiled 64 KiB backing per guest page; arena fallback for unsupported/unaligned resources. Aliasing and residency important: comments report earlier arena amplification 3.5 GB guest ranges -> 15 GB allocations (not reproduced).
+- [console_heap.rs L1–32](https://github.com/xcl-dev/xcl/blob/d0832e614fa7d6ae027bb4feb27ccb9121f54a8f/crates/xcl/src/hle/d3d12x/console_heap.rs#L1-L32): guest descriptor values and separate host descriptors; shared shader-visible heap, allocated in pages.
+- [cpu_writes.rs L1–27](https://github.com/xcl-dev/xcl/blob/d0832e614fa7d6ae027bb4feb27ccb9121f54a8f/crates/xcl/src/hle/d3d12x/cpu_writes.rs#L1-L27): queue fence + worker for bottom-of-pipe CPU writes outside GPU-visible allocation. Not a general readback mechanism. [queue_submit.rs L1–65](https://github.com/xcl-dev/xcl/blob/d0832e614fa7d6ae027bb4feb27ccb9121f54a8f/crates/xcl/src/hle/d3d12x/queue_submit.rs#L1-L65): per-queue reentrant lease; not proof that all submissions overlap.
+- Important distinction: watch.rs here is GPU stall diagnostics, not the dirty-page tracker. Need trace sparse.rs and actual caller paths instead.
+- Conclusion: the proposed mature mirror architecture is already present in at least one Xbox Series layer. Do not treat all XCL allocations or all titles as using it; source examples include XDefiant and unnamed retail titles. GTA VI path coverage and comparative FPS unknown.
+
+## A3 — shadPS4
+
+Pin: [8317cf44](https://github.com/shadps4-emu/shadPS4/tree/8317cf44e0ac0a8f2bcde36f369ede568a1bc5a1).
+- [buffer_cache.cpp L129–203](https://github.com/shadps4-emu/shadPS4/blob/8317cf44e0ac0a8f2bcde36f369ede568a1bc5a1/src/video_core/buffer_cache/buffer_cache.cpp#L129-L203): DownloadMemory iterates GPU modified ranges, copies to staging, invalidates and writes backing, clears tracker; async parameter. [L344–425](https://github.com/shadps4-emu/shadPS4/blob/8317cf44e0ac0a8f2bcde36f369ede568a1bc5a1/src/video_core/buffer_cache/buffer_cache.cpp#L344-L425) sparse arenas and binds; [L454–461](https://github.com/shadps4-emu/shadPS4/blob/8317cf44e0ac0a8f2bcde36f369ede568a1bc5a1/src/video_core/buffer_cache/buffer_cache.cpp#L454-L461) upload only tracker-selected ranges.
+- [memory_tracker.h L40–109](https://github.com/shadps4-emu/shadPS4/blob/8317cf44e0ac0a8f2bcde36f369ede568a1bc5a1/src/video_core/buffer_cache/memory_tracker.h#L40-L109) separate CPU/GPU modified state, ForEachUploadRange/ForEachDownloadRange. Need inspect fault_manager and scheduler to prove exact triggers, ordering and partial page overlap semantics.
+- Vulkan/C++; portable design patterns, not automatic transplant.
+
+## A4 — Xenia
+
+Pin: [95a5c3ee](https://github.com/xenia-project/xenia/tree/95a5c3ee250f80c3b9d139658649d9ffb6db3eec).
+- [shared_memory.h L76–140](https://github.com/xenia-project/xenia/blob/95a5c3ee250f80c3b9d139658649d9ffb6db3eec/src/xenia/gpu/shared_memory.h#L76-L140): RequestRange, RangeWrittenByGpu, sparse allocation and range-validity contract.
+- [d3d12_shared_memory.cc L57–66](https://github.com/xenia-project/xenia/blob/95a5c3ee250f80c3b9d139658649d9ffb6db3eec/src/xenia/gpu/d3d12/d3d12_shared_memory.cc#L57-L66) reserved resource; [L271–350](https://github.com/xenia-project/xenia/blob/95a5c3ee250f80c3b9d139658649d9ffb6db3eec/src/xenia/gpu/d3d12/d3d12_shared_memory.cc#L271-L350) sparse DEFAULT heaps and UploadRanges; upload pool reclaimed using completed submission (L156). Trace downloads exist; do not assume general CPU-read coherency is equivalent to Series games. Xbox 360 memory model and workload differ.
+
+## Initial comparative judgment
+
+| Dimension | VIctory baseline / proposal | XCL sparse route | shadPS4 | Xenia D3D12 |
+|---|---|---|---|---|
+| GPU backing | L0 fallback; #3312 DEFAULT + budget | sparse local tiles | sparse arena | reserved buffer/default heaps |
+| CPU changes | watch + refresh/diff | write-watch + 64 B changed chunks | tracker-selected ranges | RequestRange/page validity |
+| GPU results | historical eager copy-back; variants need tracing | readback staging exists; exact trigger TBD | range download, async option | trace downloads; general behavior TBD |
+| ordering | historical synchronous bracket; #3312 waits on test stack | async uploads, GPU fence wait design | scheduler/fault path TBD | submission-based staging reclamation |
+| portability | Rust/D3D12 | Rust/D3D12, same target generation | C++/Vulkan | C++/D3D12, older guest |
+
+The causal question is not simply RAM vs VRAM. It is also whether memory ownership, aliasing and dirty states allow the copy to be scheduled without stalling either processor, and whether GPU-written data is read back only on actual need. XCL makes the strongest immediate comparison. No evidence that VIctory maintainers ignored shadPS4/Xenia or that agents would automatically avoid the initial design choices.
