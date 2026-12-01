@@ -25,3 +25,5 @@ Pass 4 (2026-12-01): [refresh-hotpath.md](refresh-hotpath.md) localizes remainin
 Pass 5: [pr-overlap.md](pr-overlap.md) compares selected proposed fixes with pinned main; [run-refresh-matrix.mjs](experiments/run-refresh-matrix.mjs) prepares randomized controlled native CPU comparison (parser/planner tests passed, native run pending). R2 static review advanced; next actual benchmark or R3 static wait analysis.
 
 Pass 6: [readback-observability.md](readback-observability.md) classifies remaining waits, existing forwarding and the correctness limits of current lazy compare/census. R3 source review advanced; runtime evidence and R2 native measurements remain open.
+
+Pass 7: [residency-audit.md](residency-audit.md) records measured PCIe-dependent mesh stalls, current placement policy, existing heap-use fix and overlapping budget-accounting PRs. R4 static review completed for sampled paths; native validation remains pending.

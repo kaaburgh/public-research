@@ -40,3 +40,7 @@ Selected PRs overlap active main in important ways; prefer existing baseline kno
 ## Pass 6 update
 
 Do not treat lazy hot/sweep or static omitted range lists as correct demand-read coherence. Source explicitly admits stale/lost-byte cases; release launcher enables lazy compare/narrow. Existing exact forwarding guarded by dependency and alias checks is preferred. See readback-observability.md; no reproduced defect or new measured speedup.
+
+## Pass 7 update
+
+Do not treat allocated class as physical residency or lower memory usage as speedup. #4036 establishes PCIe-dependent reads as a strong bottleneck on one 8GB workload; current main already counts heap-held windows. Correct accounting before policy tuning (#4145/#4242), isolate existing mapped idle/room changes (#3889), preserve texture quality. Cost-based placement remains a hypothesis, not a measured improvement. See residency-audit.md.

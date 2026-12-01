@@ -43,3 +43,7 @@ R2 selected PR overlap audit recorded in pr-overlap.md. #3705 partly superseded;
 ## Pass 6 refinement
 
 R3 static classification recorded in readback-observability.md. Existing CARD_STEPS, placed copies, census and lazy heuristics mean generic forwarding/skip proposals are not novel. Conservative equivalence baseline needed; reuse existing GPU tests, attribute actual WHY_READ waits, then select candidate. R4 still lower priority pending measurement.
+
+## Pass 7 refinement
+
+R4 source/PR review and strong public PCIe-latency evidence in residency-audit.md. Existing heap-use fix already in main; budget provenance fixes #4145/#4242 overlap, don't duplicate. R4 is a substantial bottleneck on some 8GB rigs but CPU still leads on high-end rigs. Next P2 independent native locality benchmark (no title data), then compare accounting and placement under matched trace. Full P0 alias proof/native tests still open.
