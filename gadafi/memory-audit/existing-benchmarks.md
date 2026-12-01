@@ -33,3 +33,7 @@ node experiments/trace-import.mjs --self-test
 node experiments/trace-import.mjs trace.json trace.txt > summary.json
 ```
 It clips intervals between consecutive frame-end markers, excludes first/last partial capture, groups by thread and event category/name, unions nested/overlapping spans and waits, reports recorded GPU submission union but does not infer idle, utilization or critical path. No real trace available here; self-test uses authored fixture matching exporter schema. Companion text optional; loss warnings and count mismatches reported. Frame coverage unproven even with equal counts. Complexity O(frames*events) plus group sorting; suitable for short capture, not large continuous recording. No original runtime code copied.
+
+## Pass 9 test-build check
+
+Historical missing card_pass capture arguments reported in #4242 are already supplied in the two inspected test calls at pinned 5fabb46e host.rs L20310–20350. No duplicate fix needed there. Full native test compilation remains unverified.

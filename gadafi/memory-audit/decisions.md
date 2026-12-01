@@ -48,3 +48,7 @@ Do not treat allocated class as physical residency or lower memory usage as spee
 ## Pass 8 update
 
 Independent locality benchmark isolates read patterns on DEFAULT, CUSTOM L0 and optional GPU_UPLOAD. It excludes title data, compares byte-exact results and records paired samples, no native performance claims. Native validation first; no migration-policy implementation before evidence.
+
+## Pass 9 update
+
+Do not duplicate #849. A dirty bitmap neither supplies the future write footprint nor proves byte ownership; per-lane remote atomics can be prohibitively expensive. Author A/B skipped ~92% clean card pieces without FPS gain on a CPU-bound scene. Native locality and CPU refresh measurements remain the highest actionable validation gates. See dirty-bitmap-audit.md.

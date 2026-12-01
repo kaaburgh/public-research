@@ -29,3 +29,5 @@ Pass 6: [readback-observability.md](readback-observability.md) classifies remain
 Pass 7: [residency-audit.md](residency-audit.md) records measured PCIe-dependent mesh stalls, current placement policy, existing heap-use fix and overlapping budget-accounting PRs. R4 static review completed for sampled paths; native validation remains pending.
 
 Pass 8: [independent locality benchmark](experiments/d3d12-locality/README.md) implements first P2 native read-only comparison and portable CPU oracle (524 checks passed on Linux). Windows source is not compiled or measured yet.
+
+Pass 9: [dirty-bitmap-audit.md](dirty-bitmap-audit.md) records closed/unmerged #849, its major synthetic gains and negative/flat game A/B, plus current XCL delta and historical test-build correction. Do not duplicate generic dirty instrumentation before calibrated evidence.

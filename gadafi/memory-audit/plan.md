@@ -51,3 +51,7 @@ R4 source/PR review and strong public PCIe-latency evidence in residency-audit.m
 ## Pass 8 refinement
 
 P2 independent read-only D3D12 locality source implemented in experiments/d3d12-locality; portable oracle compiled/tested Linux. Windows build, validation layer, exact dispatch results and native timing pending. No claim to reproduce #4036 numeric factors. After native validation, extend to transfer/staging and mixed ownership. P0 alias proof and R2 CPU A/B remain open.
+
+## Pass 9 refinement
+
+Prior #849 implements GPU dirty bitmap and reports flat game FPS after severe initial regression corrected. Prefer native P2 locality validation and R2 CPU A/B; subsequent dirty instrumentation experiment only against CARD_COMPARE and relevant fallback/GPU-bound workloads. No new runtime patch yet. XCL delta includes exact query-result write-span fix, no observed backing architecture change. P0 alias/visibility and license gates remain open.
