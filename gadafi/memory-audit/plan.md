@@ -59,3 +59,7 @@ Prior #849 implements GPU dirty bitmap and reports flat game FPS after severe in
 ## Pass 10 refinement — 2026-12-02
 
 Windows compile and software D3D12 smoke verified in CI. Native CPU refresh matrix blocked by upstream HTTP 451 and local tooling; independent interval query benchmark validates static search and its regime dependence, not runtime performance. Continue standalone P2 mixed ownership/staging correctness, and native locality only on accessible physical dGPU. No source recovery or workaround. See pass10-validation.md.
+
+## Pass 11 refinement
+
+Single direct queue mixed ownership and fence-retired upload slots validated on WARP. Intentional stale full-page upload reproduced predicted loss. Native locality matrix runner ready, parser tested; next standalone cross-queue dependency tests, then native hardware only. No actual runtime or GPU timing.

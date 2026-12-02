@@ -56,3 +56,7 @@ Do not duplicate #849. A dirty bitmap neither supplies the future write footprin
 ## Pass 10 update
 
 Standalone Windows WARP smoke passes, not a substitute for hardware. Interval tree excels with long aliases/sparse queries; sorted prefix scan excels dense/broad cases. Rebuild and lifetime costs must be included before choosing an index. No runtime patch; upstream access 451 is an explicit blocker. See pass10-validation.md.
+
+## Pass 11 update
+
+Real D3D12 software execution confirms exact partial uploads preserve ordered shader writes; stale full-page upload loses 224 words in controlled fixture. The test is not a general alias or concurrency proof. Fence lifetime and queue order explicit, cross-queue next. See pass11-validation.md.
