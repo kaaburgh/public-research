@@ -63,3 +63,7 @@ Windows compile and software D3D12 smoke verified in CI. Native CPU refresh matr
 ## Pass 11 refinement
 
 Single direct queue mixed ownership and fence-retired upload slots validated on WARP. Intentional stale full-page upload reproduced predicted loss. Native locality matrix runner ready, parser tested; next standalone cross-queue dependency tests, then native hardware only. No actual runtime or GPU timing.
+
+## Pass 12 refinement
+
+Cross-queue ordered staging/ownership verified on WARP. Dynamic index rebuild cost measured: no universal benefit, under 16/64-query epochs full linear scan wins; 256/1024 index wins on tested shapes. Native dGPU locality measurements and actual upstream profiling now the key gates; independent alias/remap and independent-resource throughput still open. No speculative runtime patch. See pass12-validation.md.

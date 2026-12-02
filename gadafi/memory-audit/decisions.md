@@ -60,3 +60,7 @@ Standalone Windows WARP smoke passes, not a substitute for hardware. Interval tr
 ## Pass 11 update
 
 Real D3D12 software execution confirms exact partial uploads preserve ordered shader writes; stale full-page upload loses 224 words in controlled fixture. The test is not a general alias or concurrency proof. Fence lifetime and queue order explicit, cross-queue next. See pass11-validation.md.
+
+## Pass 12 update
+
+Two-queue fence-retired staging fixture preserves exact ordered data, deliberate stale uploads still lose the expected 224 dwords. Index full rebuild is worse than scan at high churn; require real query/mutation telemetry before selection. No inference of physical overlap or gameplay FPS from these tests. See pass12-validation.md.

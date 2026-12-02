@@ -8,6 +8,7 @@
 #include <stdexcept>
 #include <string>
 #include <vector>
+#include <utility>
 using U=uint64_t;
 struct Range { U lo,hi,id; };
 struct Query { U lo,hi; };
@@ -61,7 +62,58 @@ static double run(const Work& w,const Index& ix,int mode){
     for(auto q:w.qs){auto emit=[&](U id){total+=id;};if(mode==0)linear(w.rs,q,emit);else if(mode==1)ix.scan(q,emit);else ix.search(q,emit);}
     sink=total;return std::chrono::duration<double,std::micro>(std::chrono::steady_clock::now()-t).count();
 }
-int main(){
+struct Mutation { size_t index; Range value; };
+struct Epoch { std::vector<Mutation> changes; std::vector<Query> qs; };
+static std::vector<Epoch> epochs(const Work& initial,size_t queriesPerEpoch,size_t changesPerEpoch,int type){
+    std::vector<Epoch> out; U seed=0x789abcde + type+queriesPerEpoch+changesPerEpoch;
+    for(size_t begin=0;begin<initial.qs.size();begin+=queriesPerEpoch){
+        Epoch ep;
+        ep.qs.assign(initial.qs.begin()+begin,initial.qs.begin()+std::min(initial.qs.size(),begin+queriesPerEpoch));
+        for(size_t j=0;j<changesPerEpoch;++j){
+            size_t i=rng(seed)%initial.rs.size();U lo=(rng(seed)%initial.rs.size())*65536;
+            U len=4096+rng(seed)%32768;
+            if(type==2 && j%13==0)len=initial.rs.size()*65536;
+            ep.changes.push_back({i,{lo,lo+len,initial.rs[i].id}});
+        }
+        out.push_back(std::move(ep));
+    }
+    return out;
+}
+static void mutate(std::vector<Range>& rs,const Epoch& ep){for(const auto& m:ep.changes)rs[m.index]=m.value;}
+static double churn(const Work& w,const std::vector<Epoch>& es,int mode,U& checksum){
+    auto rs=w.rs; U total=0;auto t=std::chrono::steady_clock::now();
+    for(const auto& ep:es){
+        mutate(rs,ep);
+        if(mode==0){for(auto q:ep.qs)linear(rs,q,[&](U id){total+=id;});}
+        else{
+            Index ix(rs);
+            for(auto q:ep.qs){auto emit=[&](U id){total+=id;};if(mode==1)ix.scan(q,emit);else ix.search(q,emit);}
+        }
+    }
+    sink=total;checksum=total;return std::chrono::duration<double,std::micro>(std::chrono::steady_clock::now()-t).count();
+}
+static int runChurn(){
+    std::cout<<"workload,block,mode,ranges,queries,queries_per_epoch,mutations_per_epoch,total_us,checksum\n";
+    size_t validated=0;
+    for(int t:{0,2}){
+        auto w=workload(t,4096,2048);
+        for(size_t q:{16u,64u,256u,1024u})for(size_t changes:{1u,32u}){
+            auto es=epochs(w,q,changes,t);auto rs=w.rs;
+            for(const auto& ep:es){mutate(rs,ep);exact(rs,ep.qs);validated+=ep.qs.size();}
+            U want=0,got=0;churn(w,es,0,want);
+            for(int m:{1,2}){churn(w,es,m,got);require(got==want);}
+            U seed=0xfedcbau+q+changes+t;
+            for(int b=0;b<9;++b){int order[]={0,1,2};for(int i=2;i>0;--i)std::swap(order[i],order[rng(seed)%(i+1)]);
+                for(int m:order){double us=churn(w,es,m,got);require(got==want);std::cout<<w.name<<','<<b<<','<<m<<','<<w.rs.size()<<','<<w.qs.size()<<','<<q<<','<<changes<<','<<us<<','<<got<<'\n';}
+            }
+        }
+    }
+    std::cerr<<validated<<" dynamic exact overlap checks passed\n";
+    return 0;
+}
+int main(int argc,char** argv){
+    if(argc==2&&std::string(argv[1])=="--churn")return runChurn();
+    require(argc==1);
     exact({},{{0,1},{1,1}});exact({{0,1,1},{1,2,2},{0,2,3},{1,2,4},{std::numeric_limits<U>::max()-1,std::numeric_limits<U>::max(),5}},{{0,1},{1,2},{2,3},{1,1},{3,2},{0,std::numeric_limits<U>::max()},{std::numeric_limits<U>::max()-1,std::numeric_limits<U>::max()}});
     size_t validated=9;
     for(int t=0;t<4;++t)for(size_t n:{1u,7u,128u,4096u}){auto w=workload(t,n,200);exact(w.rs,w.qs);validated+=w.qs.size();}

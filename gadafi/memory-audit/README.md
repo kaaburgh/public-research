@@ -35,3 +35,5 @@ Pass 9: [dirty-bitmap-audit.md](dirty-bitmap-audit.md) records closed/unmerged #
 Pass 10: [validation and overlap-query experiment](pass10-validation.md). Windows build and 18 WARP dispatches passed in CI; independent CPU interval search benchmark executed and raw results saved. Upstream VIctory-NVIDIA returned HTTP 451 (DMCA); no native upstream test or workaround. Physical GPU measurements remain open.
 
 Pass 11: [partial-write validation](pass11-validation.md) passed 3 Windows CTest tests including intentional stale-page negative control, and native locality runner parser passed 14 checks. Actual hardware run remains pending.
+
+Pass 12: [cross-queue and dynamic index validation](pass12-validation.md) passed Windows software CI including both queue variants, and 32,768 exact dynamic overlap checks plus 432 measured CPU samples. Frequent rebuild reverses index advantage. Native discrete GPU and upstream R2 remain unavailable.
