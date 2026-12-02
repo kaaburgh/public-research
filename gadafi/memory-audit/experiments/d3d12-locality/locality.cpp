@@ -294,17 +294,19 @@ void main(uint3 tid: SV_DispatchThreadID) {
             ComPtr<ID3D12CommandAllocator> allocator;
             ComPtr<ID3D12GraphicsCommandList> list;
             ComPtr<ID3D12Resource> upload;
+            ComPtr<ID3D12CommandAllocator> copyPreAllocator,copyPostAllocator;
+            ComPtr<ID3D12GraphicsCommandList> copyPre,copyPost;
             UINT64 done=0;
         };
-        auto waitFor=[&](UINT64 value) {
-            if(fence->GetCompletedValue()<value) {
-                if(FAILED(fence->SetEventOnCompletion(value,event)) ||
+        auto waitOn=[&](ID3D12Fence* targetFence,UINT64 value) {
+            if(targetFence->GetCompletedValue()<value) {
+                if(FAILED(targetFence->SetEventOnCompletion(value,event)) ||
                    WaitForSingleObject(event,30000)!=WAIT_OBJECT_0) {
                     std::cerr<<"ownership fence wait failed; abort without reuse\n";
                     std::quick_exit(2);
                 }
             }
-            const auto done=fence->GetCompletedValue();
+            const auto done=targetFence->GetCompletedValue();
             if(done==std::numeric_limits<UINT64>::max() || done<value) {
                 std::cerr<<"ownership fence incomplete or device lost\n";
                 std::quick_exit(2);
@@ -318,7 +320,28 @@ void main(uint3 tid: SV_DispatchThreadID) {
             b.Transition={resource,D3D12_RESOURCE_BARRIER_ALL_SUBRESOURCES,before,after};
             l->ResourceBarrier(1,&b);
         };
-        auto variant=[&](size_t slotCount,bool stale) {
+        auto variant=[&](size_t slotCount,bool stale,bool cross=false) {
+            ComPtr<ID3D12CommandQueue> copyQueue;
+            ComPtr<ID3D12Fence> copyFence;
+            UINT64 copyValue=0;
+            if(cross) {
+                D3D12_COMMAND_QUEUE_DESC q{};q.Type=D3D12_COMMAND_LIST_TYPE_COPY;
+                ok(device->CreateCommandQueue(&q,IID_PPV_ARGS(&copyQueue)),"ownership copy queue");
+                ok(device->CreateFence(0,D3D12_FENCE_FLAG_NONE,IID_PPV_ARGS(&copyFence)),"ownership copy fence");
+            }
+            // A post-copy completion implies the direct-queue writer also completed.
+            auto* slotFence=cross?copyFence.Get():fence.Get();
+            auto waitLast=[&]() {waitOn(slotFence,cross?copyValue:fenceValue);};
+            auto submit=[](ID3D12CommandQueue* q,ID3D12GraphicsCommandList* l) {
+                ID3D12CommandList* lists[]={l};q->ExecuteCommandLists(1,lists);
+            };
+            auto queueOp=[](HRESULT h) {
+                if(FAILED(h)) {
+                    // A partial dependency chain may already have been enqueued.
+                    std::cerr<<"ownership queue wait/signal failed; abort without reuse\n";
+                    std::quick_exit(2);
+                }
+            };
             auto target=buffer(heap(D3D12_HEAP_TYPE_DEFAULT),totalBytes,D3D12_RESOURCE_STATE_COPY_DEST,
                                D3D12_RESOURCE_FLAG_ALLOW_UNORDERED_ACCESS);
             auto init=buffer(heap(D3D12_HEAP_TYPE_UPLOAD),totalBytes,D3D12_RESOURCE_STATE_GENERIC_READ);
@@ -332,6 +355,15 @@ void main(uint3 tid: SV_DispatchThreadID) {
                 ok(device->CreateCommandList(0,D3D12_COMMAND_LIST_TYPE_DIRECT,slot.allocator.Get(),nullptr,IID_PPV_ARGS(&slot.list)),"ownership list");
                 ok(slot.list->Close(),"ownership initial close");
                 slot.upload=buffer(heap(D3D12_HEAP_TYPE_UPLOAD),pageBytes+256,D3D12_RESOURCE_STATE_GENERIC_READ);
+                if(cross) {
+                    auto makeCopy=[&](ComPtr<ID3D12CommandAllocator>& a,ComPtr<ID3D12GraphicsCommandList>& l) {
+                        ok(device->CreateCommandAllocator(D3D12_COMMAND_LIST_TYPE_COPY,IID_PPV_ARGS(&a)),"copy allocator");
+                        ok(device->CreateCommandList(0,D3D12_COMMAND_LIST_TYPE_COPY,a.Get(),nullptr,IID_PPV_ARGS(&l)),"copy list");
+                        ok(l->Close(),"copy initial close");
+                    };
+                    makeCopy(slot.copyPreAllocator,slot.copyPre);
+                    makeCopy(slot.copyPostAllocator,slot.copyPost);
+                }
             }
             auto correct=initial,actual=initial,guest=initial;
             std::vector<uint32_t> payload(pageWords+64);
@@ -339,7 +371,7 @@ void main(uint3 tid: SV_DispatchThreadID) {
             try {
                 for(uint32_t frame=0;frame<rounds;++frame) {
                     auto& slot=slots[frame%slotCount];
-                    waitFor(slot.done);
+                    waitOn(slotFence,slot.done);
                     const uint32_t page=(frame%pages)*pageWords;
                     const uint32_t tag=0x80000000u+frame*4096u;
                     // pre: [8,32), GPU: [16,80), post: [72,96).
@@ -362,32 +394,59 @@ void main(uint3 tid: SV_DispatchThreadID) {
                     ok(slot.allocator->Reset(),"ownership reset allocator");
                     ok(slot.list->Reset(slot.allocator.Get(),nullptr),"ownership reset list");
                     auto* l=slot.list.Get();
-                    transition(l,target.Get(),D3D12_RESOURCE_STATE_COMMON,D3D12_RESOURCE_STATE_COPY_DEST);
-                    l->CopyBufferRegion(target.Get(),UINT64(page+8)*4,slot.upload.Get(),0,preCount*4);
-                    transition(l,target.Get(),D3D12_RESOURCE_STATE_COPY_DEST,D3D12_RESOURCE_STATE_UNORDERED_ACCESS);
+                    if(cross) {
+                        // Each copy list uses implicit COMMON promotion and buffer decay.
+                        // Record the entire chain before submitting any part of it.
+                        ok(slot.copyPreAllocator->Reset(),"pre-copy allocator reset");
+                        ok(slot.copyPre->Reset(slot.copyPreAllocator.Get(),nullptr),"pre-copy list reset");
+                        ok(slot.copyPostAllocator->Reset(),"post-copy allocator reset");
+                        ok(slot.copyPost->Reset(slot.copyPostAllocator.Get(),nullptr),"post-copy list reset");
+                        slot.copyPre->CopyBufferRegion(target.Get(),UINT64(page+8)*4,slot.upload.Get(),0,preCount*4);
+                        ok(slot.copyPre->Close(),"pre-copy list close");
+                        transition(l,target.Get(),D3D12_RESOURCE_STATE_COMMON,D3D12_RESOURCE_STATE_UNORDERED_ACCESS);
+                    } else {
+                        transition(l,target.Get(),D3D12_RESOURCE_STATE_COMMON,D3D12_RESOURCE_STATE_COPY_DEST);
+                        l->CopyBufferRegion(target.Get(),UINT64(page+8)*4,slot.upload.Get(),0,preCount*4);
+                        transition(l,target.Get(),D3D12_RESOURCE_STATE_COPY_DEST,D3D12_RESOURCE_STATE_UNORDERED_ACCESS);
+                    }
                     l->SetPipelineState(writerPso.Get());l->SetComputeRootSignature(root.Get());
                     l->SetComputeRootShaderResourceView(0,slot.upload->GetGPUVirtualAddress());
                     l->SetComputeRootUnorderedAccessView(1,target->GetGPUVirtualAddress());
                     const std::array<uint32_t,4> cfg{page+16,64,tag+200,1};
                     l->SetComputeRoot32BitConstants(2,4,cfg.data(),0);l->Dispatch(1,1,1);
-                    transition(l,target.Get(),D3D12_RESOURCE_STATE_UNORDERED_ACCESS,D3D12_RESOURCE_STATE_COPY_DEST);
-                    if(stale)l->CopyBufferRegion(target.Get(),UINT64(page)*4,slot.upload.Get(),256,pageBytes);
-                    else l->CopyBufferRegion(target.Get(),UINT64(page+72)*4,slot.upload.Get(),128,postCount*4);
-                    transition(l,target.Get(),D3D12_RESOURCE_STATE_COPY_DEST,D3D12_RESOURCE_STATE_COMMON);
+                    transition(l,target.Get(),D3D12_RESOURCE_STATE_UNORDERED_ACCESS,
+                               cross?D3D12_RESOURCE_STATE_COMMON:D3D12_RESOURCE_STATE_COPY_DEST);
+                    auto* post=cross?slot.copyPost.Get():l;
+                    if(stale)post->CopyBufferRegion(target.Get(),UINT64(page)*4,slot.upload.Get(),256,pageBytes);
+                    else post->CopyBufferRegion(target.Get(),UINT64(page+72)*4,slot.upload.Get(),128,postCount*4);
+                    if(cross)ok(post->Close(),"post-copy list close");
+                    else transition(l,target.Get(),D3D12_RESOURCE_STATE_COPY_DEST,D3D12_RESOURCE_STATE_COMMON);
                     ok(l->Close(),"ownership close");
-                    ID3D12CommandList* lists[]={l};queue->ExecuteCommandLists(1,lists);
-                    slot.done=++fenceValue;
-                    if(FAILED(queue->Signal(fence.Get(),slot.done))) {
-                        std::cerr<<"ownership signal failed; abort without reuse\n";std::quick_exit(2);
+                    if(cross) {
+                        // Copy queue FIFO orders this pre-copy after the previous post-copy.
+                        // A -> B -> C, never a CPU wait between these three lists.
+                        submit(copyQueue.Get(),slot.copyPre.Get());
+                        queueOp(copyQueue->Signal(copyFence.Get(),++copyValue));
+                        queueOp(queue->Wait(copyFence.Get(),copyValue));
+                        submit(queue.Get(),l);
+                        queueOp(queue->Signal(fence.Get(),++fenceValue));
+                        queueOp(copyQueue->Wait(fence.Get(),fenceValue));
+                        submit(copyQueue.Get(),slot.copyPost.Get());
+                        slot.done=++copyValue;
+                        queueOp(copyQueue->Signal(copyFence.Get(),slot.done));
+                    } else {
+                        submit(queue.Get(),l);
+                        slot.done=++fenceValue;
+                        queueOp(queue->Signal(fence.Get(),slot.done));
                     }
-                    const auto completed=fence->GetCompletedValue();
+                    const auto completed=slotFence->GetCompletedValue();
                     if(completed==std::numeric_limits<UINT64>::max())std::quick_exit(2);
                     size_t pending=0;for(auto& s:slots)if(s.done>completed)++pending;
                     peak=std::max(peak,pending);
                 }
-                waitFor(fenceValue);
+                waitLast();
             } catch(...) {
-                waitFor(fenceValue);
+                waitLast();
                 throw;
             }
             begin();
@@ -406,11 +465,12 @@ void main(uint3 tid: SV_DispatchThreadID) {
             D3D12_RANGE none{0,0};result->Unmap(0,&none);
             if(!matches||desired==stale||differences!=(stale?56u*pages:0u))
                 throw std::runtime_error("ownership result mismatch");
-            std::cout<<"ownership slots="<<slotCount<<" stale="<<stale<<" dispatches="<<rounds
+            std::cout<<"ownership slots="<<slotCount<<" stale="<<stale<<" cross_queue="<<cross<<" dispatches="<<rounds
                      <<" checked_words="<<totalWords<<" differences_from_correct="<<differences
                      <<" observed_pending_peak="<<peak<<"\n";
         };
-        variant(1,false);variant(3,false);variant(3,true);checkDebug();
+        variant(1,false);variant(3,false);variant(3,true);
+        variant(3,false,true);variant(3,true,true);checkDebug();
         std::cout<<"OWNERSHIP CORRECTNESS COMPLETE; expected stale-page loss reproduced; NO performance data\n";
     }
     void checkDebug() {
