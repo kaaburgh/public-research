@@ -264,6 +264,155 @@ public:
         requireHeadroom();
         return {(stamps[1]-stamps[0])*1000.0/double(frequency),wall,memory()};
     }
+    // Independent ordered ownership exercise: exact CPU range updates versus
+    // stale whole-page upload. Single direct queue; fence-retired upload slots.
+    // No timing claims; the WARP backend may complete work synchronously.
+    void ownershipSmoke() {
+        static constexpr char writer[]=R"HLSL(
+RWByteAddressBuffer dst : register(u0);
+cbuffer Config : register(b0) { uint first; uint count; uint value; uint stride; };
+[numthreads(64,1,1)]
+void main(uint3 tid: SV_DispatchThreadID) {
+    if(tid.x<count) dst.Store((first+tid.x*stride)*4,value+tid.x);
+}
+)HLSL";
+        ComPtr<ID3DBlob> code,errors;
+        HRESULT hr=D3DCompile(writer,sizeof(writer)-1,"ownership",nullptr,nullptr,"main","cs_5_1",
+                              D3DCOMPILE_OPTIMIZATION_LEVEL3,0,&code,&errors);
+        if(FAILED(hr)&&errors)std::cerr<<static_cast<const char*>(errors->GetBufferPointer())<<"\n";
+        ok(hr,"ownership shader compile");
+        D3D12_COMPUTE_PIPELINE_STATE_DESC desc{};
+        desc.pRootSignature=root.Get(); desc.CS={code->GetBufferPointer(),code->GetBufferSize()};
+        ComPtr<ID3D12PipelineState> writerPso;
+        ok(device->CreateComputePipelineState(&desc,IID_PPV_ARGS(&writerPso)),"ownership PSO");
+        constexpr uint32_t pageWords=16384,pages=4,totalWords=pageWords*pages,rounds=24;
+        constexpr UINT64 pageBytes=UINT64(pageWords)*4,totalBytes=UINT64(totalWords)*4;
+        constexpr uint32_t preCount=24,postCount=24;
+        auto initial=std::vector<uint32_t>(totalWords);
+        for(uint32_t i=0;i<totalWords;++i)initial[i]=0x12340000u+i;
+        struct Slot {
+            ComPtr<ID3D12CommandAllocator> allocator;
+            ComPtr<ID3D12GraphicsCommandList> list;
+            ComPtr<ID3D12Resource> upload;
+            UINT64 done=0;
+        };
+        auto waitFor=[&](UINT64 value) {
+            if(fence->GetCompletedValue()<value) {
+                if(FAILED(fence->SetEventOnCompletion(value,event)) ||
+                   WaitForSingleObject(event,30000)!=WAIT_OBJECT_0) {
+                    std::cerr<<"ownership fence wait failed; abort without reuse\n";
+                    std::quick_exit(2);
+                }
+            }
+            const auto done=fence->GetCompletedValue();
+            if(done==std::numeric_limits<UINT64>::max() || done<value) {
+                std::cerr<<"ownership fence incomplete or device lost\n";
+                std::quick_exit(2);
+            }
+            // No pending-work lifetime ambiguity after this check.
+            ok(device->GetDeviceRemovedReason(),"ownership device status");
+        };
+        auto transition=[](ID3D12GraphicsCommandList* l,ID3D12Resource* resource,
+                           D3D12_RESOURCE_STATES before,D3D12_RESOURCE_STATES after) {
+            D3D12_RESOURCE_BARRIER b{};b.Type=D3D12_RESOURCE_BARRIER_TYPE_TRANSITION;
+            b.Transition={resource,D3D12_RESOURCE_BARRIER_ALL_SUBRESOURCES,before,after};
+            l->ResourceBarrier(1,&b);
+        };
+        auto variant=[&](size_t slotCount,bool stale) {
+            auto target=buffer(heap(D3D12_HEAP_TYPE_DEFAULT),totalBytes,D3D12_RESOURCE_STATE_COPY_DEST,
+                               D3D12_RESOURCE_FLAG_ALLOW_UNORDERED_ACCESS);
+            auto init=buffer(heap(D3D12_HEAP_TYPE_UPLOAD),totalBytes,D3D12_RESOURCE_STATE_GENERIC_READ);
+            auto result=buffer(heap(D3D12_HEAP_TYPE_READBACK),totalBytes,D3D12_RESOURCE_STATE_COPY_DEST);
+            uploadCpu(init.Get(),initial);begin();
+            list->CopyBufferRegion(target.Get(),0,init.Get(),0,totalBytes);
+            barrier(target.Get(),D3D12_RESOURCE_STATE_COPY_DEST,D3D12_RESOURCE_STATE_COMMON);finish();
+            std::vector<Slot> slots(slotCount);
+            for(auto& slot:slots) {
+                ok(device->CreateCommandAllocator(D3D12_COMMAND_LIST_TYPE_DIRECT,IID_PPV_ARGS(&slot.allocator)),"ownership allocator");
+                ok(device->CreateCommandList(0,D3D12_COMMAND_LIST_TYPE_DIRECT,slot.allocator.Get(),nullptr,IID_PPV_ARGS(&slot.list)),"ownership list");
+                ok(slot.list->Close(),"ownership initial close");
+                slot.upload=buffer(heap(D3D12_HEAP_TYPE_UPLOAD),pageBytes+256,D3D12_RESOURCE_STATE_GENERIC_READ);
+            }
+            auto correct=initial,actual=initial,guest=initial;
+            std::vector<uint32_t> payload(pageWords+64);
+            size_t peak=0;
+            try {
+                for(uint32_t frame=0;frame<rounds;++frame) {
+                    auto& slot=slots[frame%slotCount];
+                    waitFor(slot.done);
+                    const uint32_t page=(frame%pages)*pageWords;
+                    const uint32_t tag=0x80000000u+frame*4096u;
+                    // pre: [8,32), GPU: [16,80), post: [72,96).
+                    // CPU's pre/post overlaps deliberately exercise order.
+                    for(uint32_t i=0;i<preCount;++i) {
+                        payload[i]=tag+100+i;
+                        correct[page+8+i]=actual[page+8+i]=guest[page+8+i]=payload[i];
+                    }
+                    for(uint32_t i=0;i<64;++i)correct[page+16+i]=actual[page+16+i]=tag+200+i;
+                    for(uint32_t i=0;i<postCount;++i) {
+                        payload[32+i]=tag+300+i;
+                        correct[page+72+i]=actual[page+72+i]=guest[page+72+i]=payload[32+i];
+                    }
+                    if(stale) {
+                        // This host mirror knows only CPU writes, not GPU writes.
+                        std::copy_n(guest.begin()+page,pageWords,payload.begin()+64);
+                        std::copy_n(guest.begin()+page,pageWords,actual.begin()+page);
+                    }
+                    uploadCpu(slot.upload.Get(),payload);
+                    ok(slot.allocator->Reset(),"ownership reset allocator");
+                    ok(slot.list->Reset(slot.allocator.Get(),nullptr),"ownership reset list");
+                    auto* l=slot.list.Get();
+                    transition(l,target.Get(),D3D12_RESOURCE_STATE_COMMON,D3D12_RESOURCE_STATE_COPY_DEST);
+                    l->CopyBufferRegion(target.Get(),UINT64(page+8)*4,slot.upload.Get(),0,preCount*4);
+                    transition(l,target.Get(),D3D12_RESOURCE_STATE_COPY_DEST,D3D12_RESOURCE_STATE_UNORDERED_ACCESS);
+                    l->SetPipelineState(writerPso.Get());l->SetComputeRootSignature(root.Get());
+                    l->SetComputeRootShaderResourceView(0,slot.upload->GetGPUVirtualAddress());
+                    l->SetComputeRootUnorderedAccessView(1,target->GetGPUVirtualAddress());
+                    const std::array<uint32_t,4> cfg{page+16,64,tag+200,1};
+                    l->SetComputeRoot32BitConstants(2,4,cfg.data(),0);l->Dispatch(1,1,1);
+                    transition(l,target.Get(),D3D12_RESOURCE_STATE_UNORDERED_ACCESS,D3D12_RESOURCE_STATE_COPY_DEST);
+                    if(stale)l->CopyBufferRegion(target.Get(),UINT64(page)*4,slot.upload.Get(),256,pageBytes);
+                    else l->CopyBufferRegion(target.Get(),UINT64(page+72)*4,slot.upload.Get(),128,postCount*4);
+                    transition(l,target.Get(),D3D12_RESOURCE_STATE_COPY_DEST,D3D12_RESOURCE_STATE_COMMON);
+                    ok(l->Close(),"ownership close");
+                    ID3D12CommandList* lists[]={l};queue->ExecuteCommandLists(1,lists);
+                    slot.done=++fenceValue;
+                    if(FAILED(queue->Signal(fence.Get(),slot.done))) {
+                        std::cerr<<"ownership signal failed; abort without reuse\n";std::quick_exit(2);
+                    }
+                    const auto completed=fence->GetCompletedValue();
+                    if(completed==std::numeric_limits<UINT64>::max())std::quick_exit(2);
+                    size_t pending=0;for(auto& s:slots)if(s.done>completed)++pending;
+                    peak=std::max(peak,pending);
+                }
+                waitFor(fenceValue);
+            } catch(...) {
+                waitFor(fenceValue);
+                throw;
+            }
+            begin();
+            barrier(target.Get(),D3D12_RESOURCE_STATE_COMMON,D3D12_RESOURCE_STATE_COPY_SOURCE);
+            list->CopyBufferRegion(result.Get(),0,target.Get(),0,totalBytes);
+            barrier(target.Get(),D3D12_RESOURCE_STATE_COPY_SOURCE,D3D12_RESOURCE_STATE_COMMON);finish();
+            void* ptr=nullptr;D3D12_RANGE read{0,static_cast<SIZE_T>(totalBytes)};
+            ok(result->Map(0,&read,&ptr),"ownership result map");
+            bool matches=std::memcmp(ptr,actual.data(),static_cast<size_t>(totalBytes))==0;
+            bool desired=std::memcmp(ptr,correct.data(),static_cast<size_t>(totalBytes))==0;
+            size_t differences=0;
+            for(size_t i=0;i<correct.size();++i) {
+                uint32_t word;std::memcpy(&word,static_cast<const char*>(ptr)+i*4,4);
+                if(word!=correct[i])++differences;
+            }
+            D3D12_RANGE none{0,0};result->Unmap(0,&none);
+            if(!matches||desired==stale||differences!=(stale?56u*pages:0u))
+                throw std::runtime_error("ownership result mismatch");
+            std::cout<<"ownership slots="<<slotCount<<" stale="<<stale<<" dispatches="<<rounds
+                     <<" checked_words="<<totalWords<<" differences_from_correct="<<differences
+                     <<" observed_pending_peak="<<peak<<"\n";
+        };
+        variant(1,false);variant(3,false);variant(3,true);checkDebug();
+        std::cout<<"OWNERSHIP CORRECTNESS COMPLETE; expected stale-page loss reproduced; NO performance data\n";
+    }
     void checkDebug() {
         if(!info) return;
         bool bad=false;
@@ -291,6 +440,13 @@ static uint32_t number(const char* x) {
     return static_cast<uint32_t>(n);
 }
 int main(int argc,char** argv) try {
+    if((argc==2 && std::string(argv[1])=="--warp-ownership") ||
+       (argc==3 && std::string(argv[1])=="--ownership")) {
+        bool warp=argc==2;
+        Bench bench(warp?0:number(argv[2]),256,std::getenv("LOCALITY_DEBUG")!=nullptr,warp);
+        bench.ownershipSmoke();
+        return 0;
+    }
     if(argc==2 && std::string(argv[1])=="--warp-smoke") {
         const auto data=cycle(1u<<18,0x5eed1234);
         Bench bench(0,256,std::getenv("LOCALITY_DEBUG")!=nullptr,true);
