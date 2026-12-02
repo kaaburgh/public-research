@@ -1,4 +1,6 @@
-# Состояние на 2026-11-27
+# Состояние на 2026-12-02
 Xbox: foxhound (E-014) заявляет 26-минутный scripted run, 20 минут езды median 33.3 ms на RTX 4070 SUPER, 1440p DLSS Quality, RT/FG off; дата таблицы расходится с датой коммита. В тяжёлых сценах copying changed buffers 17–25 ms, CPU submission bottleneck. VIctory-NVIDIA (E-015) 26–30 rendered FPS во вступительных помещениях RTX 5070, 1440p DLSS Quality, RT off, FG отдельно. fxceless (E-016) сменил базу на VIctory-NVIDIA, RT on, RTX 4070 1080p 8–15 FPS, неполная корректность. Прежние результаты E-012/E-013 исторические. Все измерения — самоотчёты, независимое воспроизведение не установлено. Upstream VIctory ~1 FPS E-009; XCL неназванный retail title ~5 FPS E-010, shader compilation E-011.
 PS5: подтверждённый запуск не найден; новый KytyPS5 HEAD удаляет логирование, не свидетельство запуска; покрытие частичное.
 Экосистема: Leonida DMCA E-004; Rockstar VI по-прежнему PS5/Xbox Series, PC не указана. Newswire без читаемого текста, IR кэш устарел; новой официальной даты не установлено.
+
+01.12: VIctory, VIctory-NVIDIA и fxceless заблокированы GitHub по DMCA (E-017); исторические технические результаты сохраняются, дальнейшая разработка неизвестна. XCL и foxhound README доступны. PS5 milestone не установлен. Rockstar VI и IR проверены 02.12: новой даты PC нет; Newswire без текста.
