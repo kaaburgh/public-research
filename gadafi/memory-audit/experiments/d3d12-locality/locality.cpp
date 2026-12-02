@@ -18,6 +18,7 @@
 #include <sstream>
 #include <string>
 #include <limits>
+#include <utility>
 using Microsoft::WRL::ComPtr;
 using namespace locality;
 using Clock = std::chrono::steady_clock;
@@ -81,9 +82,9 @@ class Bench {
     HANDLE event=nullptr;
     UINT64 fenceValue=0,frequency=0;
     uint32_t lanes;
-    bool debug;
+    bool debug, software;
 public:
-    Bench(uint32_t index,uint32_t threads,bool wantDebug):lanes(threads),debug(wantDebug) {
+    Bench(uint32_t index,uint32_t threads,bool wantDebug,bool warp=false):lanes(threads),debug(wantDebug),software(warp) {
         if(debug) {
             ComPtr<ID3D12Debug> layer;
             ok(D3D12GetDebugInterface(IID_PPV_ARGS(&layer)),"debug layer (install Graphics Tools)");
@@ -92,23 +93,26 @@ public:
         ComPtr<IDXGIFactory4> factory;
         ok(CreateDXGIFactory2(0,IID_PPV_ARGS(&factory)),"factory");
         ComPtr<IDXGIAdapter1> a;
-        ok(factory->EnumAdapters1(index,&a),"adapter index");
+        if(software) ok(factory->EnumWarpAdapter(IID_PPV_ARGS(&a)),"WARP adapter");
+        else ok(factory->EnumAdapters1(index,&a),"adapter index");
         DXGI_ADAPTER_DESC1 desc{}; ok(a->GetDesc1(&desc),"adapter description");
-        if(desc.Flags&DXGI_ADAPTER_FLAG_SOFTWARE) throw std::runtime_error("software adapter not permitted");
+        if(bool(desc.Flags&DXGI_ADAPTER_FLAG_SOFTWARE)!=software) throw std::runtime_error("unexpected adapter class");
         ok(a.As(&adapter),"IDXGIAdapter3");
         ok(D3D12CreateDevice(a.Get(),D3D_FEATURE_LEVEL_11_0,IID_PPV_ARGS(&device)),"device");
         D3D12_FEATURE_DATA_ARCHITECTURE arch{};
         ok(device->CheckFeatureSupport(D3D12_FEATURE_ARCHITECTURE,&arch,sizeof(arch)),"architecture");
-        if(arch.UMA || device->GetNodeCount()!=1) throw std::runtime_error("requires single-node discrete GPU");
+        if(!software && (arch.UMA || device->GetNodeCount()!=1)) throw std::runtime_error("requires single-node discrete GPU");
         std::cerr<<"adapter_index="<<index<<" adapter="<<utf8(desc.Description)
                  <<" vendor="<<desc.VendorId<<" device="<<desc.DeviceId<<" dedicated_bytes="<<desc.DedicatedVideoMemory
                  <<" luid="<<desc.AdapterLuid.HighPart<<":"<<desc.AdapterLuid.LowPart
-                 <<" debug="<<debug<<"\n";
+                 <<" debug="<<debug<<" software="<<software<<"\n";
         if(debug) ok(device.As(&info),"InfoQueue");
         D3D12_COMMAND_QUEUE_DESC q{}; q.Type=D3D12_COMMAND_LIST_TYPE_DIRECT;
         ok(device->CreateCommandQueue(&q,IID_PPV_ARGS(&queue)),"queue");
-        ok(queue->GetTimestampFrequency(&frequency),"timestamp frequency");
-        if(!frequency) throw std::runtime_error("zero timestamp frequency");
+        if(!software) {
+            ok(queue->GetTimestampFrequency(&frequency),"timestamp frequency");
+            if(!frequency) throw std::runtime_error("zero timestamp frequency");
+        }
         ok(device->CreateCommandAllocator(q.Type,IID_PPV_ARGS(&alloc)),"allocator");
         ok(device->CreateCommandList(0,q.Type,alloc.Get(),nullptr,IID_PPV_ARGS(&list)),"list");
         ok(list->Close(),"initial close");
@@ -136,7 +140,7 @@ public:
         pd.CS={bytecode->GetBufferPointer(),bytecode->GetBufferSize()};
         ok(device->CreateComputePipelineState(&pd,IID_PPV_ARGS(&pso)),"compute PSO");
         D3D12_QUERY_HEAP_DESC qh{}; qh.Type=D3D12_QUERY_HEAP_TYPE_TIMESTAMP; qh.Count=2;
-        ok(device->CreateQueryHeap(&qh,IID_PPV_ARGS(&queries)),"query heap");
+        if(!software) ok(device->CreateQueryHeap(&qh,IID_PPV_ARGS(&queries)),"query heap");
         output=buffer(heap(D3D12_HEAP_TYPE_DEFAULT),UINT64(lanes)*4,D3D12_RESOURCE_STATE_COMMON,D3D12_RESOURCE_FLAG_ALLOW_UNORDERED_ACCESS);
         readback=buffer(heap(D3D12_HEAP_TYPE_READBACK),UINT64(lanes)*4+16,D3D12_RESOURCE_STATE_COPY_DEST);
         event=CreateEventW(nullptr,FALSE,FALSE,nullptr);
@@ -153,6 +157,7 @@ public:
         return {l.CurrentUsage,l.Budget,s.CurrentUsage,s.Budget};
     }
     void requireHeadroom() {
+        if(software) return;
         auto m=memory();
         if(m.localUsed>m.localBudget || m.localBudget-m.localUsed < (256ull<<20))
             throw std::runtime_error("insufficient local budget headroom: locality experiment invalid");
@@ -238,22 +243,23 @@ public:
         list->SetComputeRootShaderResourceView(0,input.buffer->GetGPUVirtualAddress());
         list->SetComputeRootUnorderedAccessView(1,output->GetGPUVirtualAddress());
         list->SetComputeRoot32BitConstants(2,4,cfg.data(),0);
-        list->EndQuery(queries.Get(),D3D12_QUERY_TYPE_TIMESTAMP,0);
+        if(!software) list->EndQuery(queries.Get(),D3D12_QUERY_TYPE_TIMESTAMP,0);
         list->Dispatch(lanes/group_size,1,1);
-        list->EndQuery(queries.Get(),D3D12_QUERY_TYPE_TIMESTAMP,1);
+        if(!software) list->EndQuery(queries.Get(),D3D12_QUERY_TYPE_TIMESTAMP,1);
         barrier(output.Get(),D3D12_RESOURCE_STATE_UNORDERED_ACCESS,D3D12_RESOURCE_STATE_COPY_SOURCE);
         list->CopyBufferRegion(readback.Get(),0,output.Get(),0,offset);
         barrier(output.Get(),D3D12_RESOURCE_STATE_COPY_SOURCE,D3D12_RESOURCE_STATE_COMMON);
         if(input.localDefault) barrier(input.buffer.Get(),D3D12_RESOURCE_STATE_NON_PIXEL_SHADER_RESOURCE,D3D12_RESOURCE_STATE_COMMON);
-        list->ResolveQueryData(queries.Get(),D3D12_QUERY_TYPE_TIMESTAMP,0,2,readback.Get(),offset);
+        if(!software) list->ResolveQueryData(queries.Get(),D3D12_QUERY_TYPE_TIMESTAMP,0,2,readback.Get(),offset);
         finish();
         double wall=ms(start);
-        void* p=nullptr; D3D12_RANGE read{0,static_cast<SIZE_T>(offset+16)};
+        void* p=nullptr; D3D12_RANGE read{0,static_cast<SIZE_T>(offset+(software?0:16))};
         ok(readback->Map(0,&read,&p),"readback map");
-        UINT64 stamps[2]; std::memcpy(stamps,static_cast<const char*>(p)+offset,sizeof(stamps));
+        UINT64 stamps[2]{}; if(!software) std::memcpy(stamps,static_cast<const char*>(p)+offset,sizeof(stamps));
         bool same=std::memcmp(p,expectedBytes.data(),static_cast<size_t>(offset))==0;
         D3D12_RANGE noWrite{0,0}; readback->Unmap(0,&noWrite);
         if(!same) throw std::runtime_error("GPU output differs from CPU oracle: "+input.label);
+        if(software) return {0,0,{}};
         if(stamps[1]<=stamps[0]) throw std::runtime_error("invalid GPU timestamp");
         requireHeadroom();
         return {(stamps[1]-stamps[0])*1000.0/double(frequency),wall,memory()};
@@ -285,6 +291,21 @@ static uint32_t number(const char* x) {
     return static_cast<uint32_t>(n);
 }
 int main(int argc,char** argv) try {
+    if(argc==2 && std::string(argv[1])=="--warp-smoke") {
+        const auto data=cycle(1u<<18,0x5eed1234);
+        Bench bench(0,256,std::getenv("LOCALITY_DEBUG")!=nullptr,true);
+        const auto input=bench.makeDefault(data);
+        unsigned dispatches=0;
+        for(unsigned round=0;round<3;++round)
+            for(auto p:{Pattern::dependent,Pattern::shared,Pattern::sequential})
+                for(uint32_t steps:{16u,128u}) {
+                    bench.run(input,data,steps,p);
+                    ++dispatches;
+                }
+        bench.checkDebug();
+        std::cout<<"WARP CORRECTNESS COMPLETE: "<<dispatches<<" dispatches, all 256 lanes matched per dispatch; NO performance data\n";
+        return 0;
+    }
     if(argc>6) throw std::invalid_argument("usage: locality [adapter_index] [MiB] [threads] [steps] [blocks]");
     uint32_t index=argc>1?number(argv[1]):0, mib=argc>2?number(argv[2]):64;
     uint32_t threads=argc>3?number(argv[3]):2048,steps=argc>4?number(argv[4]):128,blocks=argc>5?number(argv[5]):8;

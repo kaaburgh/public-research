@@ -1,0 +1,26 @@
+name: Memory locality correctness
+on:
+  push:
+    paths:
+      - 'gadafi/memory-audit/experiments/d3d12-locality/**'
+      - '.github/workflows/memory-locality.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  portable:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: cmake -S gadafi/memory-audit/experiments/d3d12-locality -B build -DCMAKE_BUILD_TYPE=Release
+      - run: cmake --build build --parallel 2
+      - run: ctest --test-dir build --output-on-failure --verbose
+  windows:
+    runs-on: windows-2022
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: cmake -S gadafi/memory-audit/experiments/d3d12-locality -B build -A x64
+      - run: cmake --build build --config Release --parallel 2
+      - run: ctest --test-dir build -C Release --output-on-failure --verbose
