@@ -52,3 +52,7 @@ Independent locality benchmark isolates read patterns on DEFAULT, CUSTOM L0 and 
 ## Pass 9 update
 
 Do not duplicate #849. A dirty bitmap neither supplies the future write footprint nor proves byte ownership; per-lane remote atomics can be prohibitively expensive. Author A/B skipped ~92% clean card pieces without FPS gain on a CPU-bound scene. Native locality and CPU refresh measurements remain the highest actionable validation gates. See dirty-bitmap-audit.md.
+
+## Pass 10 update
+
+Standalone Windows WARP smoke passes, not a substitute for hardware. Interval tree excels with long aliases/sparse queries; sorted prefix scan excels dense/broad cases. Rebuild and lifetime costs must be included before choosing an index. No runtime patch; upstream access 451 is an explicit blocker. See pass10-validation.md.

@@ -31,3 +31,5 @@ Pass 7: [residency-audit.md](residency-audit.md) records measured PCIe-dependent
 Pass 8: [independent locality benchmark](experiments/d3d12-locality/README.md) implements first P2 native read-only comparison and portable CPU oracle (524 checks passed on Linux). Windows source is not compiled or measured yet.
 
 Pass 9: [dirty-bitmap-audit.md](dirty-bitmap-audit.md) records closed/unmerged #849, its major synthetic gains and negative/flat game A/B, plus current XCL delta and historical test-build correction. Do not duplicate generic dirty instrumentation before calibrated evidence.
+
+Pass 10: [validation and overlap-query experiment](pass10-validation.md). Windows build and 18 WARP dispatches passed in CI; independent CPU interval search benchmark executed and raw results saved. Upstream VIctory-NVIDIA returned HTTP 451 (DMCA); no native upstream test or workaround. Physical GPU measurements remain open.

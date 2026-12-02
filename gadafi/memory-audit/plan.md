@@ -55,3 +55,7 @@ P2 independent read-only D3D12 locality source implemented in experiments/d3d12-
 ## Pass 9 refinement
 
 Prior #849 implements GPU dirty bitmap and reports flat game FPS after severe initial regression corrected. Prefer native P2 locality validation and R2 CPU A/B; subsequent dirty instrumentation experiment only against CARD_COMPARE and relevant fallback/GPU-bound workloads. No new runtime patch yet. XCL delta includes exact query-result write-span fix, no observed backing architecture change. P0 alias/visibility and license gates remain open.
+
+## Pass 10 refinement — 2026-12-02
+
+Windows compile and software D3D12 smoke verified in CI. Native CPU refresh matrix blocked by upstream HTTP 451 and local tooling; independent interval query benchmark validates static search and its regime dependence, not runtime performance. Continue standalone P2 mixed ownership/staging correctness, and native locality only on accessible physical dGPU. No source recovery or workaround. See pass10-validation.md.
