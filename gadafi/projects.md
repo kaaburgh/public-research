@@ -17,3 +17,7 @@
 
 - AnyXboxX — Xbox, portpolaris/Any и LooperSalty/AnyXboxX: оба адреса 451 DMCA с одним первичным уведомлением от 01.12 (E-019, https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-3.md). Независимые тесты и дальнейшая активность не подтверждены.
 - foxhound 0.8.3.5 — https://github.com/readmet3xt-lab/foxhound/blob/5e44415b46633791dbea30253105317d9b6e29e3/README.md; поправка к сравнению настроек (~20 → ~25 FPS не подтверждаются при сопоставимой нагрузке), без нового milestone; E-020.
+
+- Project Leonida / Mandy — ProjectLeonida/mandy; с 03.12 GitHub API 451 DMCA (E-021; https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-4.md). Актуальный технический результат и дальнейшая активность не подтверждены.
+- Kelvaroq — stellarr-studio/kelvaroq; с 03.12 GitHub API 451 DMCA (E-022; https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two.md). Актуальный технический результат и дальнейшая активность не подтверждены.
+- VIctory-RDNA / Copperframe — XaviFortes/VIctory-RDNA и XaviFortes/Copperframe; с 03.12 GitHub API 451 DMCA (E-023; https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-2.md). Актуальный технический результат и дальнейшая активность не подтверждены.

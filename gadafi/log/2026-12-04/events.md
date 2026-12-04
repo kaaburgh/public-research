@@ -6,3 +6,9 @@
 - Официальная PC-версия не анонсирована на проверенной странице Rockstar. Жалобы Take-Two не заменяют анонс. Не обнаружено подтверждения запуска PS5-версии; покрытие частичное.
 
 Источники и дата обнаружения: [реестр доказательств](../../sources.md).
+
+## Почасовая проверка около 02:50 Europe/Berlin
+
+- **E-021:** Project Leonida / Mandy, HTTP 451, отдельное [уведомление GitHub](https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-4.md) от 03.12. Дальнейшая активность неизвестна.
+- **E-022:** Kelvaroq, HTTP 451, отдельное [уведомление GitHub](https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two.md) от 03.12. Дальнейшая активность неизвестна.
+- **E-023:** VIctory-RDNA / Copperframe, HTTP 451, отдельное [уведомление GitHub](https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-2.md) от 03.12. Дальнейшая активность неизвестна.

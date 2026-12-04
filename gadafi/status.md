@@ -4,4 +4,4 @@
 
 **PS5.** Подтверждённого запуска GTA VI не найдено. Проверенный HEAD KytyPS5 касается Returnal, не GTA VI. Покрытие частичное.
 
-**Экосистема.** GitHub заблокировал XCL 03.12 (E-018) и AnyXboxX 01.12 (E-019), отдельно от известных блокировок VIctory, VIctory-NVIDIA, fxceless (E-017) и Leonida (E-004). Разработка вне GitHub не проверена. Rockstar указывает PS5 и Xbox Series X|S. Упоминание коммерческого релиза в жалобах Take-Two не равно анонсу или дате PC-версии. Newswire не отдал читаемый текст.
+**Экосистема.** GitHub заблокировал XCL 03.12 (E-018) и AnyXboxX 01.12 (E-019), отдельно от известных блокировок VIctory, VIctory-NVIDIA, fxceless (E-017) и Leonida (E-004). В той же волне 03.12 отдельно заблокированы Project Leonida / Mandy (E-021), Kelvaroq (E-022) и VIctory-RDNA / Copperframe (E-023). Разработка вне GitHub не проверена. Rockstar указывает PS5 и Xbox Series X|S. Упоминание коммерческого релиза в жалобах Take-Two не равно анонсу или дате PC-версии. Newswire не отдал читаемый текст.
