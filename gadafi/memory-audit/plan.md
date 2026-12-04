@@ -71,3 +71,7 @@ Cross-queue ordered staging/ownership verified on WARP. Dynamic index rebuild co
 ## Pass 13 refinement — 2026-12-04
 
 Generation and recording-pin lifetime model exercised for independent queue completion schedules. Native placed aliases and independent upload/direct/download pipeline tests added; wait for actual CI evidence before claiming validation. Reserved tile remap, partial overlapping suballocations, actual dGPU timing and upstream profiling remain open. No speculative runtime patch.
+
+## Pass 14 refinement
+
+Portable incremental interval index validated and measured; record actual query/mutation distribution before choosing implementation. No production concurrent/lifetime proof. Native GPU and new Windows CI results still pending. See pass14-validation.md.

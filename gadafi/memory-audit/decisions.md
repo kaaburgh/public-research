@@ -68,3 +68,7 @@ Two-queue fence-retired staging fixture preserves exact ordered data, deliberate
 ## Pass 13 update
 
 Retired backing cannot be reclaimed while unsubmitted recording pins remain or any independent queue use is incomplete. Generation protects lookups, not GPU resource lifetime. Transitive retirement fence only valid if it covers all queues. Model counterexamples saved; native tests not yet verified. See pass13-validation.md.
+
+## Pass 14 update
+
+Full rebuild negative result is not a general index failure: independent incremental treap wins over scan on all 36 synthetic scenarios including initial construction, but sorted rebuild wins at sparse mutation epochs. Need actual workload and concurrent lifetime tests before selecting. See pass14-validation.md.
