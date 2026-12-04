@@ -37,3 +37,5 @@ Pass 10: [validation and overlap-query experiment](pass10-validation.md). Window
 Pass 11: [partial-write validation](pass11-validation.md) passed 3 Windows CTest tests including intentional stale-page negative control, and native locality runner parser passed 14 checks. Actual hardware run remains pending.
 
 Pass 12: [cross-queue and dynamic index validation](pass12-validation.md) passed Windows software CI including both queue variants, and 32,768 exact dynamic overlap checks plus 432 measured CPU samples. Frequent rebuild reverses index advantage. Native discrete GPU and upstream R2 remain unavailable.
+
+Pass 13: [retirement contract and new native test source](pass13-validation.md). Exhaustive independent queue interleavings and generation/recording-pin checks executed; placed aliases and three-queue independent pipeline source added, new CI result not yet observed.

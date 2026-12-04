@@ -64,3 +64,7 @@ Real D3D12 software execution confirms exact partial uploads preserve ordered sh
 ## Pass 12 update
 
 Two-queue fence-retired staging fixture preserves exact ordered data, deliberate stale uploads still lose the expected 224 dwords. Index full rebuild is worse than scan at high churn; require real query/mutation telemetry before selection. No inference of physical overlap or gameplay FPS from these tests. See pass12-validation.md.
+
+## Pass 13 update
+
+Retired backing cannot be reclaimed while unsubmitted recording pins remain or any independent queue use is incomplete. Generation protects lookups, not GPU resource lifetime. Transitive retirement fence only valid if it covers all queues. Model counterexamples saved; native tests not yet verified. See pass13-validation.md.

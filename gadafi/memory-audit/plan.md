@@ -67,3 +67,7 @@ Single direct queue mixed ownership and fence-retired upload slots validated on 
 ## Pass 12 refinement
 
 Cross-queue ordered staging/ownership verified on WARP. Dynamic index rebuild cost measured: no universal benefit, under 16/64-query epochs full linear scan wins; 256/1024 index wins on tested shapes. Native dGPU locality measurements and actual upstream profiling now the key gates; independent alias/remap and independent-resource throughput still open. No speculative runtime patch. See pass12-validation.md.
+
+## Pass 13 refinement — 2026-12-04
+
+Generation and recording-pin lifetime model exercised for independent queue completion schedules. Native placed aliases and independent upload/direct/download pipeline tests added; wait for actual CI evidence before claiming validation. Reserved tile remap, partial overlapping suballocations, actual dGPU timing and upstream profiling remain open. No speculative runtime patch.
