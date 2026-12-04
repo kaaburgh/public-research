@@ -12,3 +12,5 @@
 - **E-021:** Project Leonida / Mandy, HTTP 451, отдельное [уведомление GitHub](https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-4.md) от 03.12. Дальнейшая активность неизвестна.
 - **E-022:** Kelvaroq, HTTP 451, отдельное [уведомление GitHub](https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two.md) от 03.12. Дальнейшая активность неизвестна.
 - **E-023:** VIctory-RDNA / Copperframe, HTTP 451, отдельное [уведомление GitHub](https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-2.md) от 03.12. Дальнейшая активность неизвестна.
+
+- **Дополнение E-020 (около 04:42):** релиз-ноты подтверждают, что 0.8.3.5 нацелена на две отдельные регрессии старта v0.8.3. Это новая детализация того же релиза, не рост FPS и не новый milestone.
