@@ -21,3 +21,5 @@
 - Project Leonida / Mandy — ProjectLeonida/mandy; с 03.12 GitHub API 451 DMCA (E-021; https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-4.md). Актуальный технический результат и дальнейшая активность не подтверждены.
 - Kelvaroq — stellarr-studio/kelvaroq; с 03.12 GitHub API 451 DMCA (E-022; https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two.md). Актуальный технический результат и дальнейшая активность не подтверждены.
 - VIctory-RDNA / Copperframe — XaviFortes/VIctory-RDNA и XaviFortes/Copperframe; с 03.12 GitHub API 451 DMCA (E-023; https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-2.md). Актуальный технический результат и дальнейшая активность не подтверждены.
+
+- Волна 03.12 (E-024): Xbox2Windows, VIctory-macOS (pragyaangaur), TuxBox, OpenScarlett, ruff-lab и flamingo: HTTP 451 DMCA. Xbox2Windows не заявляет проверенный запуск полной игры; технические статусы остальных не верифицированы.
