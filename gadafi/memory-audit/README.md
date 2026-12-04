@@ -41,3 +41,5 @@ Pass 12: [cross-queue and dynamic index validation](pass12-validation.md) passed
 Pass 13: [retirement contract and new native test source](pass13-validation.md). Exhaustive independent queue interleavings and generation/recording-pin checks executed; placed aliases and three-queue independent pipeline source added, new CI result not yet observed.
 
 Pass 14: [incremental range index experiment](pass14-validation.md) compares linear, rebuilt sorted and incremental treap on 36 scenarios (972 measured samples, 73,728 exact query checks; sanitizers passed). Incremental update reduces rebuild cost, but rare-update sorted rebuild remains competitive. Not a runtime benchmark.
+
+Pass 13 CI follow-up: [run 47239881683](https://github.com/kaaburgh/public-research/actions/runs/47239881683) reports aggregate success for 79e1622; detailed jobs/logs timed out. No verified per-test output or native performance.

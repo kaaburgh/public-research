@@ -25,3 +25,7 @@ Commit 79e1622ee262e0a7a524b9be6dfe1cf2a9c323b7 adds separate placed-buffer and 
 ## Decision
 
 Generation checks alone are insufficient for a submitted list: old backing and descriptors need a lifetime contract spanning recording and submission. A single queue fence cannot generally substitute for a vector of independent queue fences. Do not select or implement a translator optimization from these tests alone. Existing hardware runner and upstream access blockers remain.
+
+## CI follow-up (2026-12-04)
+
+[Workflow run 47239881683](https://github.com/kaaburgh/public-research/actions/runs/47239881683) for exact source commit 79e1622ee262e0a7a524b9be6dfe1cf2a9c323b7 returned `status=completed`, `conclusion=success`, `event=push` in the run API. The workflow invokes Windows CTest including both new tests; individual jobs/steps/log retrieval repeatedly returned ReadTimeout, so no direct verification of individual assertions, adapter data or pending-slot counts. Do not treat aggregate CI status as measured GPU performance. Prior pass 12 direct logs remain verified. Native dGPU still not available.

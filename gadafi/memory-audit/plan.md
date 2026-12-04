@@ -75,3 +75,5 @@ Generation and recording-pin lifetime model exercised for independent queue comp
 ## Pass 14 refinement
 
 Portable incremental interval index validated and measured; record actual query/mutation distribution before choosing implementation. No production concurrent/lifetime proof. Native GPU and new Windows CI results still pending. See pass14-validation.md.
+
+Pass 13 CI status now reports success, individual log validation blocked by ReadTimeout. Remaining immediate gates: inspect per-test logs, execute native hardware matrix, obtain authorized workload telemetry for incremental-index cost/lifetime. Further synthetic extensions have diminishing decision value until these gates clear.
