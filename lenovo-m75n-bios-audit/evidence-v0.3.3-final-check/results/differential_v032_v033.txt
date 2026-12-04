@@ -1,0 +1,43 @@
+Differential of tests/test_v033_final.py: PR #8 (0cbac26f, unpinned) vs PR #10 (3f0fbf2d)
+records 46; changed 12: ['P1-4', 'P3-6', 'P3-7', 'N1-1', 'N1-2', 'N1-3', 'N1-4', 'N1-7', 'N1-8', 'N2-1', 'N2-2', 'N2-3']
+unchanged 34: ['P1-1', 'P1-2', 'P1-3', 'P1-5', 'P1-6', 'P1-7', 'P1-8', 'P2-1', 'P2-2', 'P2-3', 'P2-4', 'P3-1', 'P3-2', 'P3-3', 'P3-4', 'P3-5', 'P4-1', 'P4-3', 'P4-2', 'P6-1', 'P6-2', 'P6-3', 'P6-4', 'P6-5', 'P7-1', 'P7-2', 'P7-3', 'P7-4', 'P8-1', 'P8-2', 'N1-5', 'N1-6', 'N2-4', 'N2-5']
+P3 matrix rows changed:
+  equivalence class in b + lists differ {'P2-47_full': ('part', 'REF')}
+P3 matrix rows unchanged: ['+ nanosecond byte (8)', '+ wRevision byte (20)', '+ year high byte (1)', 'EFI_TIME Pad1=1 both', 'SignatureHeaderSize 4', 'dwLength 25 both', 'exact (baseline)', 'identical', 'length +1', 'lists differ', 'subset [0,2,3]', 'wRevision 0x100 both']
+
+P1-4: holds False -> True
+  v0.3.2: exit 2, run_error {'code': 'IndexError', 'stage': 'evaluate'}, a [None, None, None, None, None], b None
+  v0.3.3: exit 2, run_error None, a ['internal_IndexError', 'internal_checker_error', 'ffs_header', 0, 72], b internal_IndexError
+P3-6: holds False -> True
+  v0.3.2: equal_structural REF; P2-47_full part; exit 1
+  v0.3.3: equal_structural REF; P2-47_full REF; exit 1
+P3-7: holds False -> True
+  v0.3.2: per-target historical_diff_bound {'SB-001': 'BLOCKED', 'SB-002': 'FAIL', 'SB-003': 'FAIL'}; C1 ['BLOCKED', 'PASS', 'PASS']; P2-47_by_target None; P2-47_full partial_not_established; exit 2
+  v0.3.3: per-target historical_diff_bound {'SB-001': 'BLOCKED', 'SB-002': 'FAIL', 'SB-003': 'FAIL'}; C1 ['BLOCKED', 'PASS', 'PASS']; P2-47_by_target {'SB-001': 'not_evaluated', 'SB-002': 'conditional_refutation', 'SB-003': 'conditional_refutation'}; P2-47_full conditional_refutation; exit 2
+N1-1: holds False -> True
+  v0.3.2: a coverage None; b None/None; selection roles []
+  v0.3.3: a coverage leaf_conditional; b internal_IndexError/internal_checker_error; selection roles ['a']
+N1-2: holds False -> True
+  v0.3.2: {'error': None, 'error_kind': None, 'stage': None, 'stream': None, 'offset': None}
+  v0.3.3: {'error': 'internal_ZeroDivisionError', 'error_kind': 'internal_checker_error', 'stage': 'tripwire_fv', 'stream': 0, 'offset': 5}
+N1-3: holds False -> True
+  v0.3.2: {'error': None, 'stage': None, 'stream': None, 'offset': None}
+  v0.3.3: {'error': 'internal_KeyError', 'stage': 'section_header', 'stream': 0, 'offset': 96}
+N1-4: holds False -> True
+  v0.3.2: None
+  v0.3.3: internal_Exception
+N1-7: holds False -> True
+  v0.3.2: exit None; line starts ''; error_kind shown False
+  v0.3.3: exit 0; line starts 'a structural/input blocker: {"error": "i'; error_kind shown True
+N1-8: holds False -> True
+  v0.3.2: handoff exit None
+  v0.3.3: handoff exit 0
+N2-1: holds False -> True
+  v0.3.2: (None, 'partial_not_established', ['FAIL', 'PASS', 'PASS'])
+  v0.3.3: ({'SB-001': 'partial_not_established', 'SB-002': 'partial_not_established', 'SB-003': 'partial_not_established'}, 'partial_not_established', ['FAIL', 'PASS', 'PASS'])
+N2-2: holds False -> True
+  v0.3.2: (None, 'partial_not_established', ['FAIL', 'PASS', 'PASS'])
+  v0.3.3: ({'SB-001': 'not_evaluated', 'SB-002': 'conditional_refutation', 'SB-003': 'conditional_refutation'}, 'conditional_refutation', ['FAIL', 'PASS', 'PASS'])
+N2-3: holds False -> True
+  v0.3.2: (None, 'partial_not_established', ['BLOCKED', 'PASS', 'PASS'])
+  v0.3.3: ({'SB-001': 'not_evaluated', 'SB-002': 'conditional_refutation', 'SB-003': 'conditional_refutation'}, 'conditional_refutation', ['BLOCKED', 'PASS', 'PASS'])

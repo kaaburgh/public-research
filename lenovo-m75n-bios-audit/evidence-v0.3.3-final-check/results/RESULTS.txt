@@ -1,0 +1,104 @@
+Final check of evidence protocol v0.3.3 — PR #10, commit 3f0fbf2dbae9ffd15a2db34badd0f8344a75e7b2
+Environment: Python 3.13.18, Linux container, 2 CPUs; synthetic fixtures only; no firmware images.
+v1 = 4095d9cf worktree, IR = 935daa0 independent-reproduction worktree. Local paths removed.
+
+== Source hashes (sha256, PR #10 evidence-v0.3)
+600cf39a36b1735bd1332f01032103333553cdacdbfecb4bc84e8c398b800365 checker.py
+7ee9a4aa9ef253d46b00042cc617d8bc479f5d97a823071eb24ca557f3b0176f discovery.py
+6c9faf5c060de71e8cdd1d97d93ee540e9cd6683d99b29c793a57035f75d705e handoff.py
+48ed15cda298b5c7f0f108ba76346dfda7363f96f07b6fd938abb1f0209621f6 legacy_import.py
+af64644eebe5a99b79bdd3e78b2e8910f36644b229c027b8b2e6d5c14fffbd54 mutation_v031.py
+22747529caf641769c0ddfbf0a006c1e16fa2c1eb173dd82d6b2768136ea8c2e mutation_v032.py
+5d777ca7dba020bc2dfa6ee8ea3df31b1f55ce2027895738cb394b99e594065d mutation_v033.py
+ed24e03ca19360a53b092c704b49c4a18aa11702b4fe5401e11ea4bdc79e240d pilot.py
+a39a997a347540df7f0838889ba8d615be50c0d3f26d2b41237a111a5ca3390d replay_compare.py
+8ac2b1bb0a5b06567629651adaf032951c1d19f6c8be8f05e90d647f0dc9b7dc test_pilot.py
+c8b66f2383690a5a51bc1223c13653f4f855eb0279d3c01f246ffe8fdc741450 test_v031_addendum.py
+4675a59a68830837f1d2eb8869d392cf283e30be5be97d3b5dbdfdacea05496f test_v031_review.py
+1b186b3b6877ce7e503ed22b7718213f3bf6f0734af2ac76cd525fabad2e0769 test_v032.py
+4d13a7b7556ecdc8365491c73451857bb752427b440a15cce2fb76f67128d338 test_v032_addendum.py
+3ebf678f0ee60ab019a269fd46a2e0fc8d22a5b17e77f4fd41889212b3d8b723 test_v033.py
+bfc91b863b71845a9dc672831ee2b5032d566a966606742df63bb59fe337e529 test_v03_regression.py
+eff106fd55f87be91a3b7614f340a1968fa07e0ce095f8006d25ba480112464a v03_fixtures.py
+2d40eb998fdbe5399d6bb400c83c0fd8012f21dfbe18b2fb70f9f5ae31048acd verdicts.py
+dd2a3e1ad05e89d6c96d2f13c39785df4733890e43935c58a541013826a750a1 profile.json
+
+== 1. Regression suite, 7 modules, with V1_DIR/IR_DIR (full output: unittest_v033_with_v1.txt)
+Ran 176 tests in 20.009s
+
+OK
+exit=0
+-- without V1_DIR/IR_DIR: Ran 176 tests, OK (skipped=2)
+
+== 2. mutation_v033.py — merged summary (definitions 1-76: author file unmodified; 77-151: same runner with M = M[76:])
+total 151 equivalent ['h01', 'h03', 'h04', 'n02', 'n04', 'v07', 'v11', 'x13', 'x19'] invalid []
+non-equivalent 142 {'assert': 142}
+equivalent results {'h01': 'SURVIVED', 'h03': 'SURVIVED', 'h04': 'SURVIVED', 'n02': 'SURVIVED', 'n04': 'SURVIVED', 'v07': 'SURVIVED', 'v11': 'SURVIVED', 'x13': 'SURVIVED', 'x19': 'SURVIVED'}
+survived [] errors-only []
+-- shard B runner tail:
+
+mutants 75, non-equivalent 73; author suite: survived 0 []; detected only via errors 0 []
+invalid/stale/timeout: []
+exit=0
+
+== 3. tests/test_v033_final.py on PR #10 (pinned)
+ok   P1-1 [ok] Unexpected exception during input (discovery)
+ok   P1-2 [ok] Oversize normal receipt
+ok   P1-3 [ok] Invalid with a non-ASCII code
+ok   P1-4 [ok] N1: non-Invalid exception inside the checker (implementation bug), both roles, via pilot.main
+ok   P1-5 [ok] Aborted run whose receipt directory is unwritable
+ok   P1-6 [note] Profile mismatch before metadata initialisation
+ok   P1-7 [ok] Handoff on an aborted receipt
+ok   P1-8 [boundary] A refuting receipt (lists changed) rewritten as an aborted run
+ok   P2-1 [ok] Malformed section in an LZMA stream nested in another LZMA stream
+ok   P2-2 [ok] Bad block map in an FV inside an LZMA FV-image section
+ok   P2-3 [ok] Tripwire checksum budget exhausted
+ok   P2-4 [ok] Handoff of a run with a located structural blocker
+ok   P3-1 [ok] Identical payloads / subset: exact set refuted, historical bound holds
+ok   P3-2 [ok] No change at all: change-occurrence clause reported separately
+ok   P3-3 [ok] Bytes 1 or 8 changed (inside EFI_TIME, outside the historical 0,2-6 bound)
+ok   P3-4 [ok] Stronger hypotheses fail (C5 wRevision both, C8 header size, EFI_TIME Pad1): weaker historical claim not refuted
+ok   P3-5 [ok] Historical facts themselves changed (dwLength 25, lists differ, header byte 20, length)
+ok   P3-6 [ok] N2: two identical live copies in b (C1 FAIL) whose lists differ from a (C6 FAIL on an equivalent-content class)
+ok   P3-7 [ok] N2: SB-001 absent from b; SB-002 and SB-003 lists changed (historical bound FAIL there)
+ok   P4-1 [ok] Exit-code table
+ok   P4-3 [defect] Only strengthened hypotheses refuted (exact C3, full C5, C8 header size, plausibility); historical P2-47 intact
+ok   P4-2 [note] Refutation together with a gate mismatch
+ok   P6-1 [ok] Edits that v0.3.1 accepted or that P6 targets
+ok   P6-2 [boundary] Coordinated three-field edit: C3 observed + verdict + recorded EFI_TIME prefix of b
+ok   P6-3 [boundary] Payload + owner RAW digests set to the six reference values
+ok   P6-4 [boundary] Delete non-root opaque rows (unsupported compression): except_opaque -> leaf_conditional
+ok   P6-5 [boundary] Relabel an opaque root region as erased and drop its unparsed_root row
+ok   P7-1 [ok] Two receipts of the same inputs
+ok   P7-2 [defect] The same receipt file compared with itself
+ok   P7-3 [note] Same inputs, different (equally valid) root hints
+ok   P7-4 [defect] Output field naming
+ok   P8-1 [ok] Coverage categories
+ok   P8-2 [note] Proposition statuses for leaf_conditional vs except_opaque
+ok   N1-1 [ok] Internal error only in ROM b
+ok   N1-2 [ok] Internal error inside the tripwire scan
+ok   N1-3 [note] Internal error in a helper without its own checkpoint (Checker.leaf)
+ok   N1-4 [ok] Exception class with a non-ASCII name
+ok   N1-5 [note] BaseException (KeyboardInterrupt) inside the checker
+ok   N1-6 [note] Internal error outside Checker.run (pair comparison in pilot)
+ok   N1-7 [note] Handoff rendering of an internal checker error
+ok   N1-8 [boundary] Relabel an internal error as a structural one (drop error_kind, change code)
+ok   N2-1 [ok] Equivalent-content class with historically correct content
+ok   N2-2 [ok] Differing live copies of SB-001 in b (selection_ambiguous) + SB-002/003 lists changed
+ok   N2-3 [ok] SB-001 blocked by opaque_in_owner (likely real-ROM case) + SB-002/003 lists changed
+ok   N2-4 [note] refuted_within_supported_grammar reachability in the pilot
+ok   N2-5 [ok] Coordinated edit of P2-47_by_target and P2-47_full without touching components
+46/46 expectations hold
+
+== 4. Differential PR #8 -> PR #10
+Differential of tests/test_v033_final.py: PR #8 (0cbac26f, unpinned) vs PR #10 (3f0fbf2d)
+records 46; changed 12: ['P1-4', 'P3-6', 'P3-7', 'N1-1', 'N1-2', 'N1-3', 'N1-4', 'N1-7', 'N1-8', 'N2-1', 'N2-2', 'N2-3']
+unchanged 34: ['P1-1', 'P1-2', 'P1-3', 'P1-5', 'P1-6', 'P1-7', 'P1-8', 'P2-1', 'P2-2', 'P2-3', 'P2-4', 'P3-1', 'P3-2', 'P3-3', 'P3-4', 'P3-5', 'P4-1', 'P4-3', 'P4-2', 'P6-1', 'P6-2', 'P6-3', 'P6-4', 'P6-5', 'P7-1', 'P7-2', 'P7-3', 'P7-4', 'P8-1', 'P8-2', 'N1-5', 'N1-6', 'N2-4', 'N2-5']
+P3 matrix rows changed:
+  equivalence class in b + lists differ {'P2-47_full': ('part', 'REF')}
+P3 matrix rows unchanged: ['+ nanosecond byte (8)', '+ wRevision byte (20)', '+ year high byte (1)', 'EFI_TIME Pad1=1 both', 'SignatureHeaderSize 4', 'dwLength 25 both', 'exact (baseline)', 'identical', 'length +1', 'lists differ', 'subset [0,2,3]', 'wRevision 0x100 both']
+
+P1-4: holds False -> True
+  v0.3.2: exit 2, run_error {'code': 'IndexError', 'stage': 'evaluate'}, a [None, None, None, None, None], b None
+
+== 5. Real-ROM run: not executed — no folder connected to the session (connectedFolders: []). No real-ROM receipts.

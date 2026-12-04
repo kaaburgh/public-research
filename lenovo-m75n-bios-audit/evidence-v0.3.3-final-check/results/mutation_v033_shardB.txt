@@ -1,0 +1,80 @@
+v15   author:assert     extra:-          multiplicity blocked by issues
+v16   author:assert     extra:-          no payload on unresolved selection
+s01   author:assert     extra:-          per-target not_evaluated
+s02   author:assert     extra:-          timestamp scope bound 16
+s03   author:assert     extra:-          length mismatch refutes timestamp-only
+s04   author:assert     extra:-          timestamp not_evaluated
+s05   author:assert     extra:-          gate mismatch precedes missing
+s06   author:assert     extra:-          gate compares per role
+s07   author:assert     extra:-          historical diff bound not exact
+k01   author:assert     extra:-          CLI ROM identity
+k02   author:assert     extra:-          CLI certificate binding
+k03   author:assert     extra:-          exclusive receipt creation
+k04   author:assert     extra:-          incomplete CLI exit code
+k05   author:assert     extra:-          receipt filename = digest
+k06   author:assert     extra:-          selection vs diagnostics
+k07   author:assert     extra:-          tool identity
+k08   author:assert     extra:-          profile identity
+k09   author:assert     extra:-          artifact identity
+k10   author:assert     extra:-          selection role set
+k11   author:assert     extra:-          legacy byte_observations computed
+k12   author:assert     extra:-          legacy subset status computed
+z01   author:assert     extra:-          aborted run receipt persisted
+z02   author:assert     extra:-          structural failure coordinates
+z03   author:assert     extra:-          gate mismatch exit code
+z04   author:assert     extra:-          timestamp diff cross-check
+z05   author:assert     extra:-          RAW leaf invariant (both sites)
+z06   author:assert     extra:-          certificate and observed root regions
+z07   author:assert     extra:-          lineage parent ordering
+z08   author:assert     extra:-          leaf conditional category
+z09   author:assert     extra:-          same checker replay must not promote
+k13   author:assert     extra:-          discovery checksum filter
+x01   author:assert     extra:-          aborted receipt drops partial results
+x02   author:assert     extra:-          aborted receipt drops certificates (keeps digests)
+x03   author:assert     extra:-          aborted code sanitisation
+x04   author:assert     extra:-          aborted summary marks execution
+x05   author:assert     extra:-          stage recorded for summary
+x06   author:assert     extra:-          oversize receipt aborted
+x07   author:assert     extra:-          historical change-occurrence clause
+x08   author:assert     extra:-          timestamp_only_bytes bound 16
+x09   author:assert     extra:-          historical dwLength = 24
+x10   author:assert     extra:-          historical X509 type
+x11   author:assert     extra:-          historical X509 count
+x13   author:SURVIVED   extra:-          C6 in P2-47_full
+x14   author:assert     extra:-          historical bound in P2-47_full
+x15   author:assert     extra:-          OPEN C4 keeps P2-47_full unestablished
+x16   author:assert     extra:-          exit criterion requires completeness
+x17   author:assert     extra:-          exit 1 on refutation
+x18   author:assert     extra:-          exit 2 on BLOCKED
+x19   author:SURVIVED   extra:-          exit_code on aborted receipt (main never calls it)
+x21   author:assert     extra:-          LZMA failure located at the LZMA input
+x22   author:assert     extra:-          lineage attached to structural failure
+x23   author:assert     extra:-          stage section_header
+x24   author:assert     extra:-          stage ffs_header
+x26   author:assert     extra:-          header-prefix vs C3 cross-check
+x28   author:assert     extra:-          lineage source range inside parent
+x29   author:assert     extra:-          lineage expansion budget
+x30   author:assert     extra:-          locator inside its stream
+x31   author:assert     extra:-          opaque root rows match certificate
+x32   author:assert     extra:-          owner opacity subset of opaque
+x33   author:assert     extra:-          owner FV offset
+x34   author:assert     extra:-          aborted receipt carries no results
+x35   author:assert     extra:-          aborted stage vocabulary
+x37   author:assert     extra:-          failed-role location checked
+x38   author:assert     extra:-          certificate role set
+x39   author:assert     extra:-          no coverage without input
+x40   author:assert     extra:-          replay compares results
+x41   author:assert     extra:-          replay only for current completed receipts
+x42   author:assert     extra:-          replay filename = digest
+x43   author:assert     extra:-          replay validates receipts
+x44   author:assert     extra:-          replay exit code on mismatch
+r01   author:assert     extra:-          unexpected checker exception remains role-local
+r02   author:assert     extra:-          internal error classified separately
+r03   author:assert     extra:-          equivalent-content refutation not masked
+r04   author:assert     extra:-          missing target cannot hide refutation
+r05   author:assert     extra:-          stronger scoped refutation preserved
+equivalent (excluded): ['h01', 'h03', 'h04', 'n02', 'n04', 'v07', 'v11', 'x13', 'x19']
+
+mutants 75, non-equivalent 73; author suite: survived 0 []; detected only via errors 0 []
+invalid/stale/timeout: []
+exit=0
