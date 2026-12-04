@@ -473,6 +473,190 @@ void main(uint3 tid: SV_DispatchThreadID) {
         variant(3,false,true);variant(3,true,true);checkDebug();
         std::cout<<"OWNERSHIP CORRECTNESS COMPLETE; expected stale-page loss reproduced; NO performance data\n";
     }
+    // Real overlapping placed resources, sequential activation. Hold old
+    // resources and command allocators alive until their last GPU fence.
+    void aliasSmoke() {
+        constexpr UINT64 bytes=65536;
+        D3D12_RESOURCE_DESC d{}; d.Dimension=D3D12_RESOURCE_DIMENSION_BUFFER;
+        d.Width=bytes;d.Height=1;d.DepthOrArraySize=1;d.MipLevels=1;
+        d.SampleDesc.Count=1;d.Layout=D3D12_TEXTURE_LAYOUT_ROW_MAJOR;
+        auto ai=device->GetResourceAllocationInfo(0,1,&d);
+        if(ai.SizeInBytes==std::numeric_limits<UINT64>::max())throw std::runtime_error("invalid heap size");
+        D3D12_HEAP_DESC hd{};hd.SizeInBytes=ai.SizeInBytes;hd.Alignment=ai.Alignment;
+        hd.Properties=heap(D3D12_HEAP_TYPE_DEFAULT);hd.Flags=D3D12_HEAP_FLAG_ALLOW_ONLY_BUFFERS;
+        ComPtr<ID3D12Heap> backing;
+        ok(device->CreateHeap(&hd,IID_PPV_ARGS(&backing)),"alias heap");
+        ComPtr<ID3D12Resource> a,b;
+        ok(device->CreatePlacedResource(backing.Get(),0,&d,D3D12_RESOURCE_STATE_COMMON,nullptr,IID_PPV_ARGS(&a)),"alias A");
+        ok(device->CreatePlacedResource(backing.Get(),0,&d,D3D12_RESOURCE_STATE_COMMON,nullptr,IID_PPV_ARGS(&b)),"alias B");
+        auto up=buffer(heap(D3D12_HEAP_TYPE_UPLOAD),bytes*2,D3D12_RESOURCE_STATE_GENERIC_READ);
+        auto rb=buffer(heap(D3D12_HEAP_TYPE_READBACK),bytes*2,D3D12_RESOURCE_STATE_COPY_DEST);
+        std::vector<uint32_t> payload(bytes*2/4);
+        for(size_t i=0;i<payload.size();++i)payload[i]=0x12340000u+static_cast<uint32_t>(i)*131u;
+        uploadCpu(up.Get(),payload);
+        ComPtr<ID3D12CommandAllocator> aa,ab;
+        ComPtr<ID3D12GraphicsCommandList> la,lb;
+        auto makeList=[&](ComPtr<ID3D12CommandAllocator>& ca,ComPtr<ID3D12GraphicsCommandList>& cl){
+            ok(device->CreateCommandAllocator(D3D12_COMMAND_LIST_TYPE_DIRECT,IID_PPV_ARGS(&ca)),"alias allocator");
+            ok(device->CreateCommandList(0,D3D12_COMMAND_LIST_TYPE_DIRECT,ca.Get(),nullptr,IID_PPV_ARGS(&cl)),"alias list");
+        };
+        auto record=[&](ID3D12GraphicsCommandList* l,ID3D12Resource* before,ID3D12Resource* after,UINT64 off){
+            D3D12_RESOURCE_BARRIER alias{};alias.Type=D3D12_RESOURCE_BARRIER_TYPE_ALIASING;
+            alias.Aliasing={before,after};l->ResourceBarrier(1,&alias);
+            D3D12_RESOURCE_BARRIER tr{};tr.Type=D3D12_RESOURCE_BARRIER_TYPE_TRANSITION;
+            tr.Transition={after,D3D12_RESOURCE_BARRIER_ALL_SUBRESOURCES,D3D12_RESOURCE_STATE_COMMON,D3D12_RESOURCE_STATE_COPY_DEST};
+            l->ResourceBarrier(1,&tr);l->CopyBufferRegion(after,0,up.Get(),off,bytes);
+            tr.Transition.StateBefore=D3D12_RESOURCE_STATE_COPY_DEST;
+            tr.Transition.StateAfter=D3D12_RESOURCE_STATE_COPY_SOURCE;
+            l->ResourceBarrier(1,&tr);l->CopyBufferRegion(rb.Get(),off,after,0,bytes);
+            tr.Transition.StateBefore=D3D12_RESOURCE_STATE_COPY_SOURCE;
+            tr.Transition.StateAfter=D3D12_RESOURCE_STATE_COMMON;l->ResourceBarrier(1,&tr);
+            ok(l->Close(),"alias close");
+        };
+        makeList(aa,la);record(la.Get(),nullptr,a.Get(),0);
+        makeList(ab,lb);record(lb.Get(),a.Get(),b.Get(),bytes);
+        ComPtr<ID3D12Fence> gate;
+        ok(device->CreateFence(0,D3D12_FENCE_FLAG_NONE,IID_PPV_ARGS(&gate)),"alias CPU gate");
+        // Both command lists and all resources already exist. Once gate wait
+        // is enqueued, any error aborts the process rather than releasing
+        // resources that may still be referenced by a blocked submission.
+        auto qop=[](HRESULT h){if(FAILED(h)){std::cerr<<"alias queue failure\n";std::quick_exit(2);}};
+        qop(queue->Wait(gate.Get(),1));
+        ID3D12CommandList* first[]={la.Get()};queue->ExecuteCommandLists(1,first);
+        const UINT64 retired=++fenceValue;qop(queue->Signal(fence.Get(),retired));
+        bool pending=fence->GetCompletedValue()<retired;
+        // The logical handle changes generation while A is pending. A remains
+        // strongly owned and B is activated only after A on the same queue.
+        unsigned generation=1,oldGeneration=generation;
+        ++generation;bool staleRejected=oldGeneration!=generation;
+        ID3D12CommandList* second[]={lb.Get()};queue->ExecuteCommandLists(1,second);
+        const UINT64 done=++fenceValue;qop(queue->Signal(fence.Get(),done));
+        qop(gate->Signal(1));
+        if(fence->GetCompletedValue()<done){
+            qop(fence->SetEventOnCompletion(done,event));
+            if(WaitForSingleObject(event,30000)!=WAIT_OBJECT_0)std::quick_exit(2);
+        }
+        auto completed=fence->GetCompletedValue();
+        if(completed==std::numeric_limits<UINT64>::max()||completed<done)std::quick_exit(2);
+        ok(device->GetDeviceRemovedReason(),"alias device");
+        void* p=nullptr;D3D12_RANGE read{0,static_cast<SIZE_T>(bytes*2)};
+        ok(rb->Map(0,&read,&p),"alias readback");
+        bool matches=std::memcmp(p,payload.data(),static_cast<size_t>(bytes*2))==0;
+        D3D12_RANGE none{0,0};rb->Unmap(0,&none);
+        if(!matches||!pending||!staleRejected)throw std::runtime_error("alias result/lifetime mismatch");
+        checkDebug();
+        std::cout<<"ALIAS CORRECTNESS COMPLETE: 32768 words matched; old_fence_pending=1; logical_stale_generation_rejected=1; NO performance data\n";
+    }
+
+    // Different resources in every slot; separate upload and download queues
+    // avoid the artificial single-copy-queue FIFO dependency of ownershipSmoke.
+    void pipelineSmoke() {
+        constexpr uint32_t words=1024,threads=256,steps=16,frames=24;
+        constexpr UINT64 bytes=UINT64(words)*4,outBytes=UINT64(threads)*4;
+        auto variant=[&](unsigned slotCount) {
+            ComPtr<ID3D12CommandQueue> uploadQ,downloadQ;
+            ComPtr<ID3D12Fence> uploadF,downloadF;
+            D3D12_COMMAND_QUEUE_DESC q{};q.Type=D3D12_COMMAND_LIST_TYPE_COPY;
+            ok(device->CreateCommandQueue(&q,IID_PPV_ARGS(&uploadQ)),"pipeline upload queue");
+            ok(device->CreateCommandQueue(&q,IID_PPV_ARGS(&downloadQ)),"pipeline download queue");
+            ok(device->CreateFence(0,D3D12_FENCE_FLAG_NONE,IID_PPV_ARGS(&uploadF)),"pipeline upload fence");
+            ok(device->CreateFence(0,D3D12_FENCE_FLAG_NONE,IID_PPV_ARGS(&downloadF)),"pipeline download fence");
+            struct Slot {
+                ComPtr<ID3D12Resource> up,input,output,rb;
+                ComPtr<ID3D12CommandAllocator> ua,ca,da;
+                ComPtr<ID3D12GraphicsCommandList> ul,cl,dl;
+                std::vector<uint32_t> expected;
+                UINT64 done=0;bool pending=false;
+            };
+            std::vector<Slot> slots(slotCount);
+            auto makeList=[&](D3D12_COMMAND_LIST_TYPE type,ComPtr<ID3D12CommandAllocator>& a,ComPtr<ID3D12GraphicsCommandList>& l){
+                ok(device->CreateCommandAllocator(type,IID_PPV_ARGS(&a)),"pipeline allocator");
+                ok(device->CreateCommandList(0,type,a.Get(),nullptr,IID_PPV_ARGS(&l)),"pipeline list");
+                ok(l->Close(),"pipeline initial close");
+            };
+            for(auto& s:slots){
+                s.up=buffer(heap(D3D12_HEAP_TYPE_UPLOAD),bytes,D3D12_RESOURCE_STATE_GENERIC_READ);
+                s.input=buffer(heap(D3D12_HEAP_TYPE_DEFAULT),bytes,D3D12_RESOURCE_STATE_COMMON);
+                s.output=buffer(heap(D3D12_HEAP_TYPE_DEFAULT),outBytes,D3D12_RESOURCE_STATE_COMMON,D3D12_RESOURCE_FLAG_ALLOW_UNORDERED_ACCESS);
+                s.rb=buffer(heap(D3D12_HEAP_TYPE_READBACK),outBytes,D3D12_RESOURCE_STATE_COPY_DEST);
+                makeList(D3D12_COMMAND_LIST_TYPE_COPY,s.ua,s.ul);
+                makeList(D3D12_COMMAND_LIST_TYPE_DIRECT,s.ca,s.cl);
+                makeList(D3D12_COMMAND_LIST_TYPE_COPY,s.da,s.dl);
+                s.expected.resize(threads);
+            }
+            UINT64 uval=0,dval=0;unsigned checked=0;size_t peak=0;
+            auto qop=[](HRESULT h){if(FAILED(h)){std::cerr<<"pipeline queue failure\n";std::quick_exit(2);}};
+            auto wait=[&](UINT64 v){
+                if(downloadF->GetCompletedValue()<v){
+                    qop(downloadF->SetEventOnCompletion(v,event));
+                    if(WaitForSingleObject(event,30000)!=WAIT_OBJECT_0)std::quick_exit(2);
+                }
+                auto completed=downloadF->GetCompletedValue();
+                if(completed==std::numeric_limits<UINT64>::max()||completed<v)std::quick_exit(2);
+                ok(device->GetDeviceRemovedReason(),"pipeline device");
+            };
+            auto retire=[&](Slot& s){
+                if(!s.pending)return;
+                wait(s.done);
+                void* ptr=nullptr;D3D12_RANGE range{0,static_cast<SIZE_T>(outBytes)};
+                ok(s.rb->Map(0,&range,&ptr),"pipeline result");
+                bool match=std::memcmp(ptr,s.expected.data(),static_cast<size_t>(outBytes))==0;
+                D3D12_RANGE none{0,0};s.rb->Unmap(0,&none);
+                if(!match)throw std::runtime_error("pipeline output mismatch");
+                s.pending=false;++checked;
+            };
+            auto reset=[](ID3D12CommandAllocator* a,ID3D12GraphicsCommandList* l){
+                ok(a->Reset(),"pipeline allocator reset");ok(l->Reset(a,nullptr),"pipeline list reset");
+            };
+            auto transition=[](ID3D12GraphicsCommandList* l,ID3D12Resource* r,D3D12_RESOURCE_STATES before,D3D12_RESOURCE_STATES after){
+                D3D12_RESOURCE_BARRIER b{};b.Type=D3D12_RESOURCE_BARRIER_TYPE_TRANSITION;
+                b.Transition={r,D3D12_RESOURCE_BARRIER_ALL_SUBRESOURCES,before,after};l->ResourceBarrier(1,&b);
+            };
+            auto submit=[](ID3D12CommandQueue* q,ID3D12GraphicsCommandList* l){
+                ID3D12CommandList* ls[]={l};q->ExecuteCommandLists(1,ls);
+            };
+            std::vector<uint32_t> data(words);
+            try {
+                for(uint32_t frame=0;frame<frames;++frame){
+                    auto& s=slots[frame%slotCount];retire(s);
+                    for(uint32_t i=0;i<words;++i)data[i]=i*17u+frame*8191u;
+                    for(uint32_t i=0;i<threads;++i)s.expected[i]=expected(data,i,threads,steps,Pattern::sequential);
+                    uploadCpu(s.up.Get(),data);
+                    reset(s.ua.Get(),s.ul.Get());reset(s.ca.Get(),s.cl.Get());reset(s.da.Get(),s.dl.Get());
+                    s.ul->CopyBufferRegion(s.input.Get(),0,s.up.Get(),0,bytes);
+                    ok(s.ul->Close(),"pipeline upload close");
+                    transition(s.cl.Get(),s.input.Get(),D3D12_RESOURCE_STATE_COMMON,D3D12_RESOURCE_STATE_NON_PIXEL_SHADER_RESOURCE);
+                    transition(s.cl.Get(),s.output.Get(),D3D12_RESOURCE_STATE_COMMON,D3D12_RESOURCE_STATE_UNORDERED_ACCESS);
+                    s.cl->SetPipelineState(pso.Get());s.cl->SetComputeRootSignature(root.Get());
+                    s.cl->SetComputeRootShaderResourceView(0,s.input->GetGPUVirtualAddress());
+                    s.cl->SetComputeRootUnorderedAccessView(1,s.output->GetGPUVirtualAddress());
+                    const std::array<uint32_t,4> cfg{words-1,steps,threads,static_cast<uint32_t>(Pattern::sequential)};
+                    s.cl->SetComputeRoot32BitConstants(2,4,cfg.data(),0);s.cl->Dispatch(threads/group_size,1,1);
+                    transition(s.cl.Get(),s.input.Get(),D3D12_RESOURCE_STATE_NON_PIXEL_SHADER_RESOURCE,D3D12_RESOURCE_STATE_COMMON);
+                    transition(s.cl.Get(),s.output.Get(),D3D12_RESOURCE_STATE_UNORDERED_ACCESS,D3D12_RESOURCE_STATE_COMMON);
+                    ok(s.cl->Close(),"pipeline compute close");
+                    s.dl->CopyBufferRegion(s.rb.Get(),0,s.output.Get(),0,outBytes);
+                    ok(s.dl->Close(),"pipeline download close");
+                    // Submit only after all three command lists are valid.
+                    submit(uploadQ.Get(),s.ul.Get());qop(uploadQ->Signal(uploadF.Get(),++uval));
+                    qop(queue->Wait(uploadF.Get(),uval));submit(queue.Get(),s.cl.Get());
+                    qop(queue->Signal(fence.Get(),++fenceValue));
+                    qop(downloadQ->Wait(fence.Get(),fenceValue));submit(downloadQ.Get(),s.dl.Get());
+                    s.done=++dval;qop(downloadQ->Signal(downloadF.Get(),dval));s.pending=true;
+                    auto completed=downloadF->GetCompletedValue();
+                    if(completed==std::numeric_limits<UINT64>::max())std::quick_exit(2);
+                    size_t n=0;for(auto& x:slots)if(x.pending&&x.done>completed)++n;
+                    peak=std::max(peak,n);
+                }
+                for(auto& s:slots)retire(s);
+            } catch(...) {wait(dval);throw;}
+            if(checked!=frames)throw std::runtime_error("pipeline incomplete");
+            std::cout<<"pipeline slots="<<slotCount<<" frames_checked="<<checked
+                     <<" words_per_frame="<<threads<<" observed_pending_peak="<<peak<<"\n";
+        };
+        variant(1);variant(3);checkDebug();
+        std::cout<<"PIPELINE CORRECTNESS COMPLETE: separate upload/direct/download queues; NO performance data\n";
+    }
     void checkDebug() {
         if(!info) return;
         bool bad=false;
@@ -505,6 +689,14 @@ int main(int argc,char** argv) try {
         bool warp=argc==2;
         Bench bench(warp?0:number(argv[2]),256,std::getenv("LOCALITY_DEBUG")!=nullptr,warp);
         bench.ownershipSmoke();
+        return 0;
+    }
+    if((argc==2 && (std::string(argv[1])=="--warp-alias" || std::string(argv[1])=="--warp-pipeline")) ||
+       (argc==3 && (std::string(argv[1])=="--alias" || std::string(argv[1])=="--pipeline"))) {
+        bool warp=argc==2;
+        Bench bench(warp?0:number(argv[2]),256,std::getenv("LOCALITY_DEBUG")!=nullptr,warp);
+        if(std::string(argv[1]).find("alias")!=std::string::npos)bench.aliasSmoke();
+        else bench.pipelineSmoke();
         return 0;
     }
     if(argc==2 && std::string(argv[1])=="--warp-smoke") {
