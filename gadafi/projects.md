@@ -1,6 +1,6 @@
 # Реестр
 - VIctory — https://github.com/Marvisak/VIctory — Xbox/Windows, нативный x86-64 и трансляция GPU; main доступна, 63bcca43c6a00a758510398fa43096ce7e4f7df0. Исторически E-001/E-007; текущий pinned README E-009: 3D-сцена и пролог видимы ~1 FPS, Windows 11 RX 6700 XT 12 GB RAM 32 GB; RT и стабильность ограничены, управление не доказано.
-- XCL — https://github.com/xcl-dev/xcl (бывший ivall/xcl, тот же repo ID 1465852099) — Xbox compatibility layer; main 08db8020d323bf478964fcc586152cce54959cfc. E-002 — внешний тест локального дерева; E-010 — текущий самоотчёт по неназванному retail title на NVIDIA integration branch #2057, RTX 5090 ~5 FPS неполный мир; E-011 — DXC merge. E-008 — перенос.
+- XCL — https://github.com/xcl-dev/xcl (бывший ivall/xcl, тот же repo ID 1465852099) — Xbox compatibility layer; main 08db8020d323bf478964fcc586152cce54959cfc. E-002 — внешний тест локального дерева; E-010 — текущий самоотчёт по неназванному retail title на NVIDIA integration branch #2057, RTX 5090 ~5 FPS неполный мир; E-011 — DXC merge. E-008 — перенос. Исторические данные; с 03.12 GitHub API отвечает 451 DMCA (E-018, https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-3.md); доступность дальнейшей разработки неизвестна.
 - Leonida — https://github.com/ItsNotRexed/Leonida — ранее API 404; DMCA Take-Two и обработка сети 3 007 репозиториев подтверждены первичным документом (уточнение E-004). Преемники не проверены.
 - CGBJ — закрытая Xbox-сборка; заявленное происхождение VIctory + XCL, SHA и железо неизвестны; E-006, результат заявлен PortWatch, не воспроизведён.
 - KytyPS5 — https://github.com/KytyPS5/KytyPS5 — открытый PS5 emulator, main 93cce66564bdced2fc7054ca9794451dfeef4d9d, README не подтверждает GTA VI; #2404/#2406 прочитаны, не доказательство запуска. Форк ZazaJr24/KytyPs5-GTA-VI остаётся непроверенным lead.
@@ -14,3 +14,6 @@
 - fxceless/victory-fork — текущая база VIctory-NVIDIA с 27.11, https://github.com/fxceless/victory-fork/commit/cd9355206de35baeab822ce9bb2bbac7e8354eb6; E-016 RT on 8–15 FPS, прежняя линия историческая.
 
 - E-017 (01.12): VIctory, VIctory-NVIDIA, fxceless — HTTP 451 DMCA; дальнейшая активность неизвестна. Предыдущие строки описывают исторические результаты. XCL, foxhound, KytyPS5 README доступны 02.12.
+
+- AnyXboxX — Xbox, portpolaris/Any и LooperSalty/AnyXboxX: оба адреса 451 DMCA с одним первичным уведомлением от 01.12 (E-019, https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-3.md). Независимые тесты и дальнейшая активность не подтверждены.
+- foxhound 0.8.3.5 — https://github.com/readmet3xt-lab/foxhound/blob/5e44415b46633791dbea30253105317d9b6e29e3/README.md; поправка к сравнению настроек (~20 → ~25 FPS не подтверждаются при сопоставимой нагрузке), без нового milestone; E-020.
