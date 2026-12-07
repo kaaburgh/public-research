@@ -13,3 +13,5 @@
 07.12 ~07:43 Europe/Berlin: обнаружены [LARP v1.2.1](https://github.com/larpcity/larp/releases/tag/v1.2.1) и [v1.2.2](https://github.com/larpcity/larp/releases/tag/v1.2.2), E-035; следующая цель — независимый длинный тест с FPS и настройками, не рейтинг трекера. Darner и AnyPS5 без подтверждённого нового рубежа; KytyPS5 HEAD прежний, Foxhound API 404 на том проходе. Rockstar VI/Take-Two IR проверены, Newswire без читаемого текста.
 
 07.12 ~08:40 Europe/Berlin: foxhound main снова доступен на прежнем SHA (E-036); отдельно следить за релизами, сейчас список пуст. Сравнение ранних LARP/Darner/foxhound (E-037) не заменяет свежие длительные прогоны. Darner и AnyPS5 без подтверждённого нового рубежа; KytyPS5 HEAD прежний. Rockstar VI/Take-Two IR проверены, Newswire без читаемого текста.
+
+07.12 около 09:44 Europe/Berlin: [дневная проверка](log/2026-12-07/heartbeat.md). LARP v1.2.3 для Windows/NVIDIA (E-038); проверять длительность, FPS и воспроизводимость исправлений. Foxhound доступен, список релизов пуст. Darner/KytyPS5/AnyPS5 без подтверждённого нового рубежа. Newswire без читаемого текста.
