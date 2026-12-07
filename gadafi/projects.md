@@ -9,7 +9,7 @@
 
   - Обновление fxceless/victory-fork E-013: pinned https://github.com/fxceless/victory-fork/blob/a20809de366186a5770cb9ff00019537fbcc9eda/README.md; измеренный автором прирост у лодки и переход к GPU bottleneck при экспериментальных настройках, прежний сюжетный milestone без изменений.
 
-- foxhound — https://github.com/readmet3xt-lab/foxhound/blob/b364baa702a7756652f9f0417cab5dddad8975c8/README.md; VIctory lineage, E-014, заявленный 26-минутный тест без RT/FG, 4070 SUPER; CPU copying bottleneck. Оригинальный GitHub недоступен при проверке 05.12 (API 404 и публичные страницы не открылись); не квалифицировано как DMCA или закрытие; последний подтверждённый HEAD 5e44415b46633791dbea30253105317d9b6e29e3, E-027.
+- foxhound — https://github.com/readmet3xt-lab/foxhound/blob/b364baa702a7756652f9f0417cab5dddad8975c8/README.md; VIctory lineage, E-014, заявленный 26-минутный тест без RT/FG, 4070 SUPER; CPU copying bottleneck. Оригинальный GitHub был недоступен 05.12 (E-027), снова открывается 07.12, HEAD прежний 5e44415b46633791dbea30253105317d9b6e29e3; релиз v0.8.3.5 не подтвердился, причина перебоя неизвестна (E-036).
 - VIctory-NVIDIA — https://github.com/trustno1-coder/VIctory-NVIDIA/blob/0cef07e9d766df48f0e95f13ce3bbbe2290fe9d3/README.md; база foxhound с 26.11, E-015, 26–30 rendered FPS RTX 5070, RT off, FG separately; заявлены releases, не проверены.
 - fxceless/victory-fork — текущая база VIctory-NVIDIA с 27.11, https://github.com/fxceless/victory-fork/commit/cd9355206de35baeab822ce9bb2bbac7e8354eb6; E-016 RT on 8–15 FPS, прежняя линия историческая.
 
@@ -33,3 +33,5 @@
 - Darner, E-034: два пользовательских отчёта о многочасовых сеансах v2026.12.03.02 с отключённым RT, оба закончились сбоями. 4 ч 22 мин на RTX 4070 Ti и 2 ч 31 мин на RTX 5060; результат свежей версии не установлен.
 
 - LARP — `larpcity/larp`, Xbox Series → Windows (также Proton для v1.2.1), производная VIctory по закреплённому README. [v1.2.1](https://github.com/larpcity/larp/releases/tag/v1.2.1) (`2d63cd7`) и [v1.2.2](https://github.com/larpcity/larp/releases/tag/v1.2.2) (`3a4c0c7829b8d07d7fb9cdcdf45763f685686468`), E-035: ускорение отдельного теста трансляции и правки пауз/отражений; в v1.2.2, только Windows/NVIDIA, исправление теней на повторном запуске через стабильный порядок статических сэмплеров. Тесты разработчиков/участников проекта, сравнительного FPS и длительной стабильности не установлено.
+
+- LARP / Darner / foxhound, E-037: отдельный тест ранних сборок на RTX 4060 Ti 8 ГБ. На одном 45-секундном маршруте без FG — 27,6 / 17,2 / 16,4 FPS соответственно. Разные разрешения, один прогон Darner без FG; не переносить результат на новые версии или длительную игру.
