@@ -11,3 +11,4 @@
 - ~14:47 — E-045: [AnyPS5: движение персонажа и камеры](https://github.com/boykopovar/AnyPS5/discussions/27523) на отдельном экспериментальном форке, RTX 4090 и около 0,5 FPS; самоотчёт, не играбельность.
 - ~15:47 — E-046: [LARP сократил повторную обработку кэша при тёплом старте](https://github.com/larpcity/larp/pull/2007); патч в main, замер финальной версии против базы не опубликован.
 - ~16:48 — дополнение E-043: [RTX 5080 с аппаратным RT](https://git.gtahub.st/TrustNo1/Darner/issues/797), игрок сообщил о 15–20 мин без вылета и 35 FPS в среднем, но регулярных фризах; методика FPS не уточнена.
+- ~17:44 — E-047: [LARP AMD исправляет один сбой компилятора на RX 9000](https://github.com/larpcity/larp/releases/tag/v1.2.3-amd.1), с частичным подтверждением участников; [тестовая Proton-сборка](https://github.com/larpcity/larp/releases/tag/v1.2.3-linux.1) меняет выбор Proton для FSR 4, без игрового теста на Radeon/Linux.

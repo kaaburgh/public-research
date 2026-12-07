@@ -49,3 +49,5 @@
 - AnyPS5 E-045: отдельная ветка `atinseau/AnyPS5 codex/ppsa38500-alpha1`, [коммит](https://github.com/atinseau/AnyPS5/commit/cc5cd40f3204f88e13457bd9da2050c902b2a7d0), прототип на базе `wip/compile-wall`. RTX 4090, 1080p: два прогона с движением камеры и выходом персонажа из комнаты по отчёту участника; около 0,5 FPS, один запуск 110 мин без указанной остановки по памяти/потери устройства. Не воспроизведение `perf/w3` и не статус upstream.
 
 - LARP E-046: в main вошёл [#2007](https://github.com/larpcity/larp/pull/2007) (`ecbd66eb0b5a7c6684629f2d8950623823d8e61c`), сокращающий повторную обработку D3D12-конвейеров с готовыми кэшами. Изолированного повторного A/B запуска финальной сборки и нового измерения FPS нет.
+
+- LARP E-047: [AMD Windows v1.2.3-amd.2](https://github.com/larpcity/larp/releases/tag/v1.2.3-amd.2) (`dfb8574`) сохраняет исправление одного сбоя компилятора RDNA 4 из amd.1; авторы не тестировали пакет на Radeon. [Proton v1.2.3-linux.1](https://github.com/larpcity/larp/releases/tag/v1.2.3-linux.1) (`2de66e0`) меняет выбор Proton для FSR 4 на AMD; игровой тест на Linux не подтверждён.
