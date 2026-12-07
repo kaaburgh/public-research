@@ -9,3 +9,4 @@
 - ~12:43 — E-041: [уточнение PS5-покрытия](https://github.com/boykopovar/AnyPS5/discussions/27523?sort=new), RTX 3070 8 ГБ отрисовала мир с дефектами при ~0,02–0,05 FPS, отчёт 04.12. E-042: [артефакты в помещениях LARP v1.2.3](https://github.com/larpcity/larp/issues/1994) остались при отключении FG в одном пользовательском повторе.
 - ~13:46 — E-043: [Darner test: 45 мин без вылета на RTX 4070 Ti с аппаратным RT](https://git.gtahub.st/TrustNo1/Darner/issues/720), 29,7 FPS до FG с просадками. E-044: опубликованы тестовые версии LARP для AMD Windows и Proton.
 - ~14:47 — E-045: [AnyPS5: движение персонажа и камеры](https://github.com/boykopovar/AnyPS5/discussions/27523) на отдельном экспериментальном форке, RTX 4090 и около 0,5 FPS; самоотчёт, не играбельность.
+- ~15:47 — E-046: [LARP сократил повторную обработку кэша при тёплом старте](https://github.com/larpcity/larp/pull/2007); патч в main, замер финальной версии против базы не опубликован.
