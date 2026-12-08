@@ -37,3 +37,5 @@
 08.12 около 01:42 Europe/Berlin: зарегистрирован форк Darner/CNF (E-058), отличать тесты по SHA. LarpCity и AnyPS5 без подтверждённых новых рубежей. VI прочитана, Newswire без текста, страницы Take-Two IR не открылись в этом проходе.
 
 08.12 около 03:41 Europe/Berlin: LarpCity v1.2.5 появился как pre-release (E-059), ждать длительного теста и продвижения в Latest. Darner stable без обновления, список issues не открылся; VI/IR прочитаны, Newswire без текста.
+
+08.12 около 05:42 Europe/Berlin: AnyPS5 E-060 добавил отдельный замер RTX 3090 на `jassycliq/wip/compile-wall`; искать повтор A/B и отдельно подтверждение управления. Darner Forgejo issues доступны, нового релиза нет. VI/IR прочитаны, Newswire без текста.
