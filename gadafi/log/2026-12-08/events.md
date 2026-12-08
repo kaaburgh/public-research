@@ -16,3 +16,4 @@
 - ~17:42 — E-075: [SlaktarnVI/Valhalla](https://git.gtahub.st/github/Slaktarn700--SlaktarnVI/releases) опубликовал замер под Proton на RX 9070 XT. Первичный отчёт не называет игру; результат не засчитан как прогресс GTA VI.
 - ~19:42 — E-076: [LarpCity #3951](https://github.com/larpcity/larp/pull/3951) в main. В коротком A/B на Windows/NVMe тяжёлая задержка запросов подгрузки снизилась с 329 до 89 мс; это метрика ввода-вывода, не FPS.
 - ~22:42 — E-077: [Darner #877](https://git.gtahub.st/TrustNo1/Darner/pulls/877) сообщил о базовом сеансе RTX 5080/Proton: 31 мин без вылета, 25,5 FPS без FG. После короткой прогулки сцена в основном статична.
+- ~23:42 — E-078: вышел [Darner v2026.12.08.01 Stable](https://git.gtahub.st/TrustNo1/Darner/releases) с переработкой памяти под RT. E-079/E-080: [новые RC LarpCity](https://github.com/larpcity/larp/releases), в тестовых 1.3.0 для Radeon и Proton новая схема кэша шейдеров.
