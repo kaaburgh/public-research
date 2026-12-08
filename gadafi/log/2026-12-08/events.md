@@ -15,3 +15,4 @@
 - ~16:42 — дополнение к E-073: [пользовательские логи Proton](https://github.com/larpcity/larp/pull/3445) подтверждают повторное использование конвейеров в v1.2.6-linux-rc.1. На RTX 4070 SUPER подготовка сократилась с 12:42 на 1.2.4-linux до ~12 с при тёплом кэше; это не весь запуск и не прирост FPS.
 - ~17:42 — E-075: [SlaktarnVI/Valhalla](https://git.gtahub.st/github/Slaktarn700--SlaktarnVI/releases) опубликовал замер под Proton на RX 9070 XT. Первичный отчёт не называет игру; результат не засчитан как прогресс GTA VI.
 - ~19:42 — E-076: [LarpCity #3951](https://github.com/larpcity/larp/pull/3951) в main. В коротком A/B на Windows/NVMe тяжёлая задержка запросов подгрузки снизилась с 329 до 89 мс; это метрика ввода-вывода, не FPS.
+- ~22:42 — E-077: [Darner #877](https://git.gtahub.st/TrustNo1/Darner/pulls/877) сообщил о базовом сеансе RTX 5080/Proton: 31 мин без вылета, 25,5 FPS без FG. После короткой прогулки сцена в основном статична.
