@@ -9,3 +9,4 @@
 - ~06:42 — E-090: [LarpCity на Thunderbolt 3](https://github.com/larpcity/larp/issues/4388) на одном ПК: 4,2 FPS штатно, 22,5 с локальной правкой размещения буферов. E-091: [Darner 08.01 на RTX 5070](https://git.gtahub.st/TrustNo1/Darner/issues/898) показал 20–35 FPS без FG при 1080p RT, два фриза за 15 мин.
 - ~07:42 — E-092: проверен [более ранний отчёт Darner](https://git.gtahub.st/TrustNo1/Darner/issues/683) о 117 мин в мире на RTX 5070 Ti без аппаратного RT/FG в локальной сборке; 33,7 FPS относится к отрезку, текстуры мерцали.
 - ~08:42 — E-093: [Darner на RTX 2070 SUPER](https://git.gtahub.st/TrustNo1/Darner/issues/899): длительный тест с FG 3× держался выше бюджета VRAM, увеличение резерва пока только предложено.
+- ~09:42 — E-094: [LarpCity main](https://github.com/larpcity/larp/pull/4434) уменьшил повторную компиляцию. Офлайн-тест: −14% времени CPU, −3,5% реального времени; не замер загрузки игры.
