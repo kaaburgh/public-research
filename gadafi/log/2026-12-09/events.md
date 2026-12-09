@@ -11,3 +11,4 @@
 - ~08:42 — E-093: [Darner на RTX 2070 SUPER](https://git.gtahub.st/TrustNo1/Darner/issues/899): длительный тест с FG 3× держался выше бюджета VRAM, увеличение резерва пока только предложено.
 - ~09:42 — E-094: [LarpCity main](https://github.com/larpcity/larp/pull/4434) уменьшил повторную компиляцию. Офлайн-тест: −14% времени CPU, −3,5% реального времени; не замер загрузки игры.
 - ~11:42 — E-095: [Darner #893](https://git.gtahub.st/TrustNo1/Darner/pulls/893) измерил провал при включении REBAR MEMORY: RTX 5080, 6,9 FPS штатно, 19 с правкой, 22,1 при выключенной опции. Правка ещё не в выпуске.
+- ~13:42 — E-096: [LarpCity 1.3.1 RC.1](https://github.com/larpcity/larp/releases/tag/v1.3.1-rc.1) включает правку чёрного мерцания; один пересчёт кэша. E-097: [AnyPS5](https://github.com/boykopovar/AnyPS5/discussions/27523?sort=new) сообщил 0 зависаний из 6 на своей ветке, всё ещё 0,35 FPS.
