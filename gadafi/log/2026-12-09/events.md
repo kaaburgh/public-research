@@ -1,3 +1,4 @@
 # События 2026-12-09 (Europe/Berlin)
 
 - ~00:42 — E-081: [LarpCity 1.3.0 RC.1 для Windows/NVIDIA](https://github.com/larpcity/larp/releases/tag/v1.3.0-rc.1) с разовой перетрансляцией шейдеров. E-082: [правка мерцания объектов](https://github.com/larpcity/larp/pull/2811) вошла в main; результат подтверждён на нескольких NVIDIA в тестовых сборках, не в проверенном релизе.
+- ~01:42 — E-083: [первый найденный подробный отчёт Darner 08.01](https://git.gtahub.st/TrustNo1/Darner/issues/889) на RTX 4070 Ti: прогрев уменьшил фризы, медиана ~21 FPS без FG, VRAM всё ещё переполнялась. E-084: [LarpCity AMD RC.2](https://github.com/larpcity/larp/releases/tag/v1.3.0-amd-rc.2) добавил экономию памяти на младших Radeon.
