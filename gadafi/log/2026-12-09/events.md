@@ -8,3 +8,4 @@
 - ~05:42 — E-089: [LarpCity Neo Test 2](https://github.com/larpcity/larpcity-neo/releases/tag/neo-t2) — отдельная гибридная ветка C++/Rust. На Test 1 у RTX 5090 FPS почти прежний, кадры заметно менее ровные; преимущества Test 2 ещё не измерены.
 - ~06:42 — E-090: [LarpCity на Thunderbolt 3](https://github.com/larpcity/larp/issues/4388) на одном ПК: 4,2 FPS штатно, 22,5 с локальной правкой размещения буферов. E-091: [Darner 08.01 на RTX 5070](https://git.gtahub.st/TrustNo1/Darner/issues/898) показал 20–35 FPS без FG при 1080p RT, два фриза за 15 мин.
 - ~07:42 — E-092: проверен [более ранний отчёт Darner](https://git.gtahub.st/TrustNo1/Darner/issues/683) о 117 мин в мире на RTX 5070 Ti без аппаратного RT/FG в локальной сборке; 33,7 FPS относится к отрезку, текстуры мерцали.
+- ~08:42 — E-093: [Darner на RTX 2070 SUPER](https://git.gtahub.st/TrustNo1/Darner/issues/899): длительный тест с FG 3× держался выше бюджета VRAM, увеличение резерва пока только предложено.
