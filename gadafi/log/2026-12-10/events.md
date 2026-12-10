@@ -11,3 +11,5 @@
 - 02:46 E-126: [Arc B580](https://github.com/larpcity/larp/issues/5252) — ~33 мин на Arc RC.3, затем потеря устройства.
 - 02:46 E-127: [RX 9070 XT](https://github.com/larpcity/larp/issues/5241) — паузы компиляции при тёплом кэше приложения.
 - 02:46 E-128: [RTX 3050 Laptop 4 ГБ](https://github.com/larpcity/larp/issues/5256) — мир виден в 720p, ~142–151 мс/кадр в контрольной точке.
+- 03:45 E-129: [RTX 5070/Wine](https://github.com/larpcity/larp/issues/5287) — локальный Linux RC.3 выдержал 40 мин; в A/B время кадра совпало с 1.3.0.
+- 03:45 E-130: [RTX 5060 Ti 16 ГБ](https://github.com/larpcity/larp/issues/5271) — на локальной сборке рывки до 382 мс, причина не установлена.
