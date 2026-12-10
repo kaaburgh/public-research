@@ -32,3 +32,4 @@
 - 13:42 E-147: [Neo Test 5 AMD](https://github.com/larpcity/larpcity-neo/issues/103) — 64 и 22 минуты на RX 9070 XT; тёплые конвейеры готовы за 14 с, фризы ещё есть.
 - 13:42 E-148: [Neo Test 5 на Arc B580](https://github.com/larpcity/larpcity-neo/issues/96) — локальная сборка не загрузила мир в четырёх попытках.
 - 14:39 E-149: [Darner Stable на RTX 4070](https://git.gtahub.st/TrustNo1/Darner/issues/959) — при входе в мир повторяется ошибка закрытия списка команд; предложенная проверка причины пока без результата.
+- 15:39 E-150: [CPU-профиль LarpCity на RTX 4080](https://github.com/larpcity/larp/issues/5554) — 11–12 мс ожидания отправки при кадре 37–38 мс; отдельный Tracy выделил привязку ресурсов и работу с дескрипторами на обычной Rust-ветке.
