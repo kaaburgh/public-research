@@ -21,3 +21,5 @@
 - 05:42 E-136: [список релизов](https://github.com/larpcity/larp/releases) пуст при доступных прямых страницах; удаление не подтверждено.
 - 06:38 E-137: [RTX 5060 Laptop](https://github.com/larpcity/larp/issues/5363) — 62 мин на RC.3 без вылета или устойчивого падения FPS.
 - 06:38 E-138: [RTX 2060 SUPER](https://github.com/larpcity/larp/issues/5372) — вылет 1.3.0 со всплеском отказов стриминга; причина не подтверждена.
+- 07:47 E-139: [RTX 5070](https://github.com/larpcity/larp/issues/5384) — 21,7 базового FPS по 33 минутным отсчётам на RC.3, 3440×1440.
+- 07:47 E-140: [RTX 4070 Ti SUPER](https://github.com/larpcity/larp/issues/5379) — 30 FPS возвращались в лёгких сценах, хотя превышение бюджета VRAM сохранялось.
