@@ -19,3 +19,5 @@
 - 05:42 E-134: [RX 7600](https://github.com/larpcity/larp/issues/5357) — Radeon RC.3, 22 мин с FSR FG без вылета.
 - 05:42 E-135: [RTX 5070 Laptop](https://github.com/larpcity/larp/issues/5352) — 4 из 5 запусков 1.3.0 завершились после одинаковых ошибок распаковки.
 - 05:42 E-136: [список релизов](https://github.com/larpcity/larp/releases) пуст при доступных прямых страницах; удаление не подтверждено.
+- 06:38 E-137: [RTX 5060 Laptop](https://github.com/larpcity/larp/issues/5363) — 62 мин на RC.3 без вылета или устойчивого падения FPS.
+- 06:38 E-138: [RTX 2060 SUPER](https://github.com/larpcity/larp/issues/5372) — вылет 1.3.0 со всплеском отказов стриминга; причина не подтверждена.
