@@ -23,3 +23,5 @@
 - 06:38 E-138: [RTX 2060 SUPER](https://github.com/larpcity/larp/issues/5372) — вылет 1.3.0 со всплеском отказов стриминга; причина не подтверждена.
 - 07:47 E-139: [RTX 5070](https://github.com/larpcity/larp/issues/5384) — 21,7 базового FPS по 33 минутным отсчётам на RC.3, 3440×1440.
 - 07:47 E-140: [RTX 4070 Ti SUPER](https://github.com/larpcity/larp/issues/5379) — 30 FPS возвращались в лёгких сценах, хотя превышение бюджета VRAM сохранялось.
+- 08:46 E-141: [Arc B570](https://github.com/larpcity/larp/issues/5422) — ~17–22 базовых FPS и сеансы дольше 30 минут на Arc RC.3 с изменёнными настройками.
+- 08:46 Дополнение E-128: [RTX 3050 4 ГБ](https://github.com/larpcity/larp/issues/5425) — меньший потоковый бюджет не удержал одновременно VRAM и целую картинку.
