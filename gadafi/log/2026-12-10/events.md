@@ -13,3 +13,6 @@
 - 02:46 E-128: [RTX 3050 Laptop 4 ГБ](https://github.com/larpcity/larp/issues/5256) — мир виден в 720p, ~142–151 мс/кадр в контрольной точке.
 - 03:45 E-129: [RTX 5070/Wine](https://github.com/larpcity/larp/issues/5287) — локальный Linux RC.3 выдержал 40 мин; в A/B время кадра совпало с 1.3.0.
 - 03:45 E-130: [RTX 5060 Ti 16 ГБ](https://github.com/larpcity/larp/issues/5271) — на локальной сборке рывки до 382 мс, причина не установлена.
+- 04:38 E-131: [RTX 3080/Proton](https://github.com/larpcity/larp/issues/5311) — 78 мин, 19,9 FPS без FG при снижении текстур; четыре других запуска неудачны.
+- 04:38 E-132: [RTX 3080/Windows](https://github.com/larpcity/larp/issues/5320) — визуальные дефекты воды в пользовательском сравнении общего пула памяти.
+- 04:38 E-133: [Darner на RTX 3070](https://git.gtahub.st/TrustNo1/Darner/issues/947) — повторные вылеты в городе на сборке с суффиксом -4, без подтверждения Stable.
