@@ -39,3 +39,7 @@
 - 18:42 E-154: [LarpCity Proton на RTX 4070 Ti](https://github.com/larpcity/larp/pull/5655) — черновой патч убрал Xid в коротких авторских прогонах; требуется независимый повтор.
 - 19:44 E-155: [Darner .10.05 Stable](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.10.05) — после .04 с D3D12 и переиспользованием прогрева исправлено меню F1.
 - 19:44 E-156: [LarpCity RC.4](https://github.com/larpcity/larp/releases/tag/v1.3.1-rc.4) — четыре тестовых канала; часть шейдеров пересобирается даже после RC.3.
+- 20:45 E-157: [Neo Test 6](https://github.com/larpcity/larpcity-neo/releases/tag/neo-t6) — исправления лаунчера; игровая графика осталась на Rust.
+- 20:45 E-158: [Neo Test 5 на RTX 5070 Ti](https://github.com/larpcity/larpcity-neo/issues/183) — чередующийся тест приоритета записи: 28,0 → 31,2 базового FPS на одном ПК, небольшой рост перепадов соседних интервалов.
+- 20:45 E-159: [Профиль обычного RC.2](https://github.com/larpcity/larpcity-neo/issues/159) — RTX 3080 Ti занята ~42 мс из 46 мс; пять потоков возвращают async compute, но замедляют полный кадр.
+- 20:45 E-160: [XeSS на Arc B580](https://github.com/larpcity/larp/issues/5724) — 10,3 → 11,8 базового FPS в одной сцене через сторонний апскейлер; не встроенный режим.

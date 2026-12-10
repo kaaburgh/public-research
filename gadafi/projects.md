@@ -127,3 +127,5 @@
 
 - Darner E-155: [Stable .10.05](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.10.05) `4c2f121`; .04 добавила D3D12 runtime и переиспользование прогрева, .05 исправила меню F1. Новых игровых замеров нет.
 - LarpCity E-156: [1.3.1 RC.4](https://github.com/larpcity/larp/releases/tag/v1.3.1-rc.4) на четырёх тестовых каналах, main `dd35cab6` по заметкам; NVIDIA/Proton частично пересобирают шейдеры после RC.3. Latest остаётся 1.3.0.
+- LarpCity Neo E-157/E-158: [Test 6](https://github.com/larpcity/larpcity-neo/releases/tag/neo-t6) `40744ef`, игровой GPU-слой Rust как в Test 5. В одном игровом A/B Test 5 приоритет потока записи ускорил базовые кадры на RTX 5070 Ti; не сравнение языков и не замер Test 6.
+- LarpCity E-159/E-160: обычный NVIDIA RC.2 ограничен GPU в одном профиле RTX 3080 Ti; на Arc B580 замена апскейлера ускорила одну сцену RC.3, не встроенная возможность RC.4.
