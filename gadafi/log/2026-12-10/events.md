@@ -7,3 +7,7 @@
 - 01:47 E-122: [RTX 3070/Proton](https://github.com/larpcity/larp/issues/5227) — проход теней волос занял 7,93–12,66 мс в приведённых замерах.
 - 01:47 E-123: [RX 6600 XT](https://github.com/larpcity/larp/issues/5226) — падение до 8,5–11,5 FPS после ~48 мин.
 - 01:47 E-124: [RTX 5080](https://github.com/larpcity/larp/issues/5223) — рост кэша совпал с вылетами; причина не изолирована.
+- 02:46 E-125: [RTX 5070](https://github.com/larpcity/larp/issues/5235) — >60 мин на RC.3, обычно 28–40 FPS без FG по отчёту.
+- 02:46 E-126: [Arc B580](https://github.com/larpcity/larp/issues/5252) — ~33 мин на Arc RC.3, затем потеря устройства.
+- 02:46 E-127: [RX 9070 XT](https://github.com/larpcity/larp/issues/5241) — паузы компиляции при тёплом кэше приложения.
+- 02:46 E-128: [RTX 3050 Laptop 4 ГБ](https://github.com/larpcity/larp/issues/5256) — мир виден в 720p, ~142–151 мс/кадр в контрольной точке.
