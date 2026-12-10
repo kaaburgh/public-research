@@ -16,3 +16,6 @@
 - 04:38 E-131: [RTX 3080/Proton](https://github.com/larpcity/larp/issues/5311) — 78 мин, 19,9 FPS без FG при снижении текстур; четыре других запуска неудачны.
 - 04:38 E-132: [RTX 3080/Windows](https://github.com/larpcity/larp/issues/5320) — визуальные дефекты воды в пользовательском сравнении общего пула памяти.
 - 04:38 E-133: [Darner на RTX 3070](https://git.gtahub.st/TrustNo1/Darner/issues/947) — повторные вылеты в городе на сборке с суффиксом -4, без подтверждения Stable.
+- 05:42 E-134: [RX 7600](https://github.com/larpcity/larp/issues/5357) — Radeon RC.3, 22 мин с FSR FG без вылета.
+- 05:42 E-135: [RTX 5070 Laptop](https://github.com/larpcity/larp/issues/5352) — 4 из 5 запусков 1.3.0 завершились после одинаковых ошибок распаковки.
+- 05:42 E-136: [список релизов](https://github.com/larpcity/larp/releases) пуст при доступных прямых страницах; удаление не подтверждено.
