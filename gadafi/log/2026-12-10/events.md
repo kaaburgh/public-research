@@ -49,3 +49,4 @@
 - 22:44 E-164: [одежда под Proton](https://github.com/larpcity/larp/issues/4615) — обход повторён на RTX 5090 и 5070 Ti; не общий фикс.
 - 22:44 E-165: [Neo Test 6, RTX 5090](https://github.com/larpcity/larpcity-neo/issues/226) — очередь DirectStorage короче в повторе на другом ПК, длинные кадры остались.
 - 22:44 E-166: [Darner .10.03 на RTX 2060 Laptop](https://git.gtahub.st/TrustNo1/Darner/issues/976) — 16–19 базовых FPS в двух игровых срезах, не вся геометрия отрисовывалась, оба сеанса упали.
+- 23:46 E-167: [Darner main](https://git.gtahub.st/TrustNo1/Darner/commit/ae8fc2c699b096e6f1185de10be9987e05390ea0) — разделён прогрев конвейеров; 64 тяжёлых скомпилировались за 44 с на 4 процессах против 55 с на 16 в авторском тесте. Не релиз и не замер полного старта.
