@@ -27,3 +27,5 @@
 - 08:46 Дополнение E-128: [RTX 3050 4 ГБ](https://github.com/larpcity/larp/issues/5425) — меньший потоковый бюджет не удержал одновременно VRAM и целую картинку.
 - 09:43 E-142/E-143: [два отчёта AnyPS5](https://github.com/boykopovar/AnyPS5/discussions/27523?sort=new) — профили не подтвердили полезность сокращения CPU-работы; VRAM ускорила реплей, не игру. Четыре сопоставимых прогона второго форка дали 2,49–3,18 с/кадр.
 - 11:47 E-144: [RTX 5070 / Proton](https://github.com/larpcity/larp/issues/5424) — на штатном RC.3 высокий GI убрал мерцание стены в повторе одной сцены; стоимость не измерена за пределами лимита 30 FPS.
+- 12:40 E-145: [Darner Stable на RTX 4070 Ti](https://git.gtahub.st/TrustNo1/Darner/issues/963) — 76 минут с аппаратным RT до сброса драйвера, одиночный тест; причина не установлена.
+- 12:40 E-146: [GTX 1050 Ti](https://git.gtahub.st/TrustNo1/Darner/issues/967) — точный Darner Stable дошёл до выбора языка, но не до игры: ошибка barycentrics.
