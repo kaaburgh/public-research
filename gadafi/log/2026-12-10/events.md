@@ -37,3 +37,5 @@
 - 17:42 E-152: [Darner .10.03 Stable](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.10.03) — переработанное ядро, сброс настроек и пересчёт кэша; два хотфикса старта и журналов.
 - 17:42 E-153: [Darner A/B на RTX 5070 Ti](https://git.gtahub.st/TrustNo1/Darner/issues/974) — −27% VRAM в нативном 1440p RT, FPS в пределах разброса; тест веток, не пакета .10.03.
 - 18:42 E-154: [LarpCity Proton на RTX 4070 Ti](https://github.com/larpcity/larp/pull/5655) — черновой патч убрал Xid в коротких авторских прогонах; требуется независимый повтор.
+- 19:44 E-155: [Darner .10.05 Stable](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.10.05) — после .04 с D3D12 и переиспользованием прогрева исправлено меню F1.
+- 19:44 E-156: [LarpCity RC.4](https://github.com/larpcity/larp/releases/tag/v1.3.1-rc.4) — четыре тестовых канала; часть шейдеров пересобирается даже после RC.3.
