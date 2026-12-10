@@ -131,3 +131,6 @@
 - LarpCity E-159/E-160: обычный NVIDIA RC.2 ограничен GPU в одном профиле RTX 3080 Ti; на Arc B580 замена апскейлера ускорила одну сцену RC.3, не встроенная возможность RC.4.
 - BareMetalVI E-161 — [Apple Silicon/Metal](https://github.com/BareMetalVI/BareMetalVI), main stable и beta для PR; авторские ~12 FPS headless в одной сцене на M5 Max, первичная атрибуция GTA VI не подтверждена.
 - Boxon E-162 — [Boxon 0.6.0](https://github.com/CaullenOmdahl/Boxon/releases/tag/v0.6.0), D3D12.X → Vulkan на Rust/Linux, авторские измерения RX 6800 без явно названной игры; неподтверждённый лид GTA VI.
+- LarpCity E-164: обход дефекта одежды под Proton повторён на RTX 5090 и RTX 5070 Ti; не подтверждение исправления в RC.4.
+- Neo E-165: Test 6 на RTX 5090 повторил уменьшение ожидания DirectStorage из E-158, не устранил >100 мс кадры.
+- Darner E-166: на старом .10.03 RTX 2060 Laptop 6 ГБ вышла в мир, два сеанса с пропадающими объектами закончились вылетом.

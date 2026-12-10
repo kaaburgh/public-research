@@ -46,3 +46,6 @@
 - 21:40 E-161: [BareMetalVI](https://github.com/BareMetalVI/BareMetalVI/issues/1023) — снята заморозка, ~12 FPS в авторском headless-тесте M5 Max; игра не атрибутирована первичным источником.
 - 21:40 E-162: [Boxon 0.6.0](https://github.com/CaullenOmdahl/Boxon/releases/tag/v0.6.0) — Direct Vulkan без host D3D12, авторские цифры RX 6800 без явной атрибуции игры.
 - 21:40 E-163: [LarpCity Linux 1.3.0](https://github.com/larpcity/larp/issues/5716) — на одном RTX 3080 холодный прогрев падает в компиляторе SPIR-V с двумя драйверами.
+- 22:44 E-164: [одежда под Proton](https://github.com/larpcity/larp/issues/4615) — обход повторён на RTX 5090 и 5070 Ti; не общий фикс.
+- 22:44 E-165: [Neo Test 6, RTX 5090](https://github.com/larpcity/larpcity-neo/issues/226) — очередь DirectStorage короче в повторе на другом ПК, длинные кадры остались.
+- 22:44 E-166: [Darner .10.03 на RTX 2060 Laptop](https://git.gtahub.st/TrustNo1/Darner/issues/976) — 16–19 базовых FPS в двух игровых срезах, не вся геометрия отрисовывалась, оба сеанса упали.
