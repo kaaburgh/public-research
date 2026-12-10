@@ -129,3 +129,5 @@
 - LarpCity E-156: [1.3.1 RC.4](https://github.com/larpcity/larp/releases/tag/v1.3.1-rc.4) на четырёх тестовых каналах, main `dd35cab6` по заметкам; NVIDIA/Proton частично пересобирают шейдеры после RC.3. Latest остаётся 1.3.0.
 - LarpCity Neo E-157/E-158: [Test 6](https://github.com/larpcity/larpcity-neo/releases/tag/neo-t6) `40744ef`, игровой GPU-слой Rust как в Test 5. В одном игровом A/B Test 5 приоритет потока записи ускорил базовые кадры на RTX 5070 Ti; не сравнение языков и не замер Test 6.
 - LarpCity E-159/E-160: обычный NVIDIA RC.2 ограничен GPU в одном профиле RTX 3080 Ti; на Arc B580 замена апскейлера ускорила одну сцену RC.3, не встроенная возможность RC.4.
+- BareMetalVI E-161 — [Apple Silicon/Metal](https://github.com/BareMetalVI/BareMetalVI), main stable и beta для PR; авторские ~12 FPS headless в одной сцене на M5 Max, первичная атрибуция GTA VI не подтверждена.
+- Boxon E-162 — [Boxon 0.6.0](https://github.com/CaullenOmdahl/Boxon/releases/tag/v0.6.0), D3D12.X → Vulkan на Rust/Linux, авторские измерения RX 6800 без явно названной игры; неподтверждённый лид GTA VI.

@@ -43,3 +43,6 @@
 - 20:45 E-158: [Neo Test 5 на RTX 5070 Ti](https://github.com/larpcity/larpcity-neo/issues/183) — чередующийся тест приоритета записи: 28,0 → 31,2 базового FPS на одном ПК, небольшой рост перепадов соседних интервалов.
 - 20:45 E-159: [Профиль обычного RC.2](https://github.com/larpcity/larpcity-neo/issues/159) — RTX 3080 Ti занята ~42 мс из 46 мс; пять потоков возвращают async compute, но замедляют полный кадр.
 - 20:45 E-160: [XeSS на Arc B580](https://github.com/larpcity/larp/issues/5724) — 10,3 → 11,8 базового FPS в одной сцене через сторонний апскейлер; не встроенный режим.
+- 21:40 E-161: [BareMetalVI](https://github.com/BareMetalVI/BareMetalVI/issues/1023) — снята заморозка, ~12 FPS в авторском headless-тесте M5 Max; игра не атрибутирована первичным источником.
+- 21:40 E-162: [Boxon 0.6.0](https://github.com/CaullenOmdahl/Boxon/releases/tag/v0.6.0) — Direct Vulkan без host D3D12, авторские цифры RX 6800 без явной атрибуции игры.
+- 21:40 E-163: [LarpCity Linux 1.3.0](https://github.com/larpcity/larp/issues/5716) — на одном RTX 3080 холодный прогрев падает в компиляторе SPIR-V с двумя драйверами.
