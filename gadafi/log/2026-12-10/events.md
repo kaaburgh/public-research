@@ -36,3 +36,4 @@
 - 16:42 E-151: [RTX 4070 SUPER / Proton](https://github.com/larpcity/larp/issues/5555) — RC.3 вылетел после миссии; долгие прогоны между переходами не исключили сбои.
 - 17:42 E-152: [Darner .10.03 Stable](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.10.03) — переработанное ядро, сброс настроек и пересчёт кэша; два хотфикса старта и журналов.
 - 17:42 E-153: [Darner A/B на RTX 5070 Ti](https://git.gtahub.st/TrustNo1/Darner/issues/974) — −27% VRAM в нативном 1440p RT, FPS в пределах разброса; тест веток, не пакета .10.03.
+- 18:42 E-154: [LarpCity Proton на RTX 4070 Ti](https://github.com/larpcity/larp/pull/5655) — черновой патч убрал Xid в коротких авторских прогонах; требуется независимый повтор.
