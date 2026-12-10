@@ -31,3 +31,4 @@
 - 12:40 E-146: [GTX 1050 Ti](https://git.gtahub.st/TrustNo1/Darner/issues/967) — точный Darner Stable дошёл до выбора языка, но не до игры: ошибка barycentrics.
 - 13:42 E-147: [Neo Test 5 AMD](https://github.com/larpcity/larpcity-neo/issues/103) — 64 и 22 минуты на RX 9070 XT; тёплые конвейеры готовы за 14 с, фризы ещё есть.
 - 13:42 E-148: [Neo Test 5 на Arc B580](https://github.com/larpcity/larpcity-neo/issues/96) — локальная сборка не загрузила мир в четырёх попытках.
+- 14:39 E-149: [Darner Stable на RTX 4070](https://git.gtahub.st/TrustNo1/Darner/issues/959) — при входе в мир повторяется ошибка закрытия списка команд; предложенная проверка причины пока без результата.
