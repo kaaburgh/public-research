@@ -29,3 +29,5 @@
 - 11:47 E-144: [RTX 5070 / Proton](https://github.com/larpcity/larp/issues/5424) — на штатном RC.3 высокий GI убрал мерцание стены в повторе одной сцены; стоимость не измерена за пределами лимита 30 FPS.
 - 12:40 E-145: [Darner Stable на RTX 4070 Ti](https://git.gtahub.st/TrustNo1/Darner/issues/963) — 76 минут с аппаратным RT до сброса драйвера, одиночный тест; причина не установлена.
 - 12:40 E-146: [GTX 1050 Ti](https://git.gtahub.st/TrustNo1/Darner/issues/967) — точный Darner Stable дошёл до выбора языка, но не до игры: ошибка barycentrics.
+- 13:42 E-147: [Neo Test 5 AMD](https://github.com/larpcity/larpcity-neo/issues/103) — 64 и 22 минуты на RX 9070 XT; тёплые конвейеры готовы за 14 с, фризы ещё есть.
+- 13:42 E-148: [Neo Test 5 на Arc B580](https://github.com/larpcity/larpcity-neo/issues/96) — локальная сборка не загрузила мир в четырёх попытках.
