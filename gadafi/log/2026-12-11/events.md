@@ -34,3 +34,4 @@
 - 18:43 E-198: [VODKA 0.5.5 на RTX 4060 Laptop](https://github.com/skuza-oss/vodka/issues/498) — базовый кадр стал длиннее в одном тесте с внешним FG.
 - 19:45 E-199: [Darner main](https://git.gtahub.st/TrustNo1/Darner/commit/1a15691a4c2087b8ebd30ad813b1621c56479dd3) — в авторском тесте исчезли квадраты на небе при отключённом затемнении краёв; не Stable.
 - 20:39 E-200: [Darner .11.01 Stable](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.11.01) — правка неба попала в релиз; авторы заявили более быстрый прогрев и изменения тайминга кадров, независимых замеров нет.
+- 21:41 E-201: [Darner .11.02 Stable](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.11.02) — исправления заявлены для RX 6000 и карт с 6–8 ГБ; квадраты у крон ещё числятся известной проблемой.
