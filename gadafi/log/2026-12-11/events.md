@@ -8,3 +8,5 @@
 - 02:44 E-173: [NVIDIA RC.4/RTX 4060 Ti](https://github.com/larpcity/larp/issues/5799) — неполные текстуры и сбой меню после смены DLSS на одном ПК с 8 ГБ VRAM.
 - 03:44 E-174: [Neo на Forgejo](https://git.larpcity.xyz/larpcity/larpcity-neo) — подтверждены отдельный репозиторий и Test 6; GitHub остаётся доступен, синхронность не установлена.
 - 03:44 E-175: [Linux RC.3 на RX 9070 XT](https://github.com/larpcity/larp/issues/5474) — 41,75 против 41,5 FPS в четырёх сопоставимых прогонах ходьбы, без FG; не замер RC.4.
+- 04:40 E-176: [Neo Test 5, RX 9060 XT 8 ГБ](https://github.com/larpcity/larpcity-neo/issues/133) — один игрок повторил просадку длинного сеанса; рестарт восстановил FPS, причина неизвестна.
+- 04:40 E-177: [GitHub](https://github.com/larpcity/larp) и [Forgejo](https://git.larpcity.xyz/larpcity/larp) доступны, но описания расходятся об основном upstream; наблюдаемые main имеют разные SHA.
