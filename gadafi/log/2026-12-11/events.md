@@ -15,3 +15,4 @@
 - 06:41 E-180: [Darner .10.05, RTX 5080](https://git.gtahub.st/TrustNo1/Darner/issues/1003) — 5 ранних отказов на Proton 11.0-3; Experimental на том же ПК дошёл до игры.
 - 06:41 E-181: [LarpCity 1.3.0 под GE-Proton, RTX 3090](https://github.com/larpcity/larp/issues/5809) — одна проблемная кат-сцена прошла 3/3 с включённым измерением таймингов, причина не установлена.
 - 08:42 E-182: [VODKA 0.5.5](https://git.gtahub.st/skuza/vodka/releases/tag/v0.5.5) — зарегистрирован отдельный NVIDIA-форк LarpCity с тёплым индексом; игровые A/B относятся к старым версиям.
+- 09:45 E-183: [VODKA 0.5.5](https://github.com/skuza-oss/vodka/issues/279) — на одной RTX 3080 Ti старт по-прежнему прерывается после успешного прогрева; отдельно сообщена просадка при смене DLSS на RTX 5060.
