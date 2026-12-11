@@ -19,3 +19,5 @@
 - 10:44 E-184: [VODKA 0.5.5, 3440×1440](https://github.com/skuza-oss/vodka/issues/299) — Series X падает при включённом Ultrawide на одном ПК, Series S запускается.
 - 11:41 E-185: [LarpCity Linux RC.4/RX 7800 XT](https://github.com/larpcity/larp/issues/5881) — на одном ПК VRAM приблизилась к лимиту за 3,5 часа; длинные кадры до 634 мс.
 - 11:41 E-186: [Darner .10.05/RTX 5080 под Proton](https://git.gtahub.st/TrustNo1/Darner/issues/1016) — две серии смены апскейлера совпали с зависанием ПК; причина не установлена.
+- 12:43 E-187: [LarpCity #5667](https://github.com/larpcity/larp/issues/5667) — команда оставляет GitHub основной площадкой, Forgejo будет резервной.
+- 12:43 E-188: [LarpCity RC.3 на RTX 5070](https://github.com/larpcity/larp/discussions/5457) — тёплый запуск 33,3 с против 21:30 холодного по одному отчёту; не RC.4.
