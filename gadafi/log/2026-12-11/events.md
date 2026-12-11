@@ -29,3 +29,4 @@
 - 15:47 E-193: [VODKA 0.5.5 на RTX 4070](https://github.com/skuza-oss/vodka/issues/448) — счётчик периодически падает с лимита 30 до 15; одиночный сравнительный отчёт.
 - 16:40 E-194: [Форк Larp RC.4 на RTX 4060 Laptop](https://github.com/larpcity/larp/discussions/5898) — 26,6 FPS медиана без FG в коротком авторском прогоне, без A/B со штатным релизом.
 - 16:40 E-195: [LarpCity RC.3 на RTX 3060](https://github.com/larpcity/larp/discussions/5704) — 2 ч 51 мин и нормальный выход в одном сеансе; не RC.4.
+- 17:39 E-196: [AnyPS5](https://github.com/boykopovar/AnyPS5/discussions/27523) — в трёх локальных прогонах одной сцены ~2,05 с/кадр против прежних 2,4–2,5 с; исправлены стены и освещение, код ещё не опубликован.
