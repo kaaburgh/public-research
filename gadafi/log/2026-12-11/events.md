@@ -6,3 +6,5 @@
 - 02:44 E-171: [Radeon RC.4](https://github.com/larpcity/larp/issues/5795) — один 145-минутный сеанс и повторяемый стопор поздней миссии, не полное прохождение.
 - 02:44 E-172: [Linux RC.4/RX 7800 XT](https://github.com/larpcity/larp/issues/5802) — ранние вылеты не повторились в одном двухчасовом прогоне с отключённым кэшем таблиц.
 - 02:44 E-173: [NVIDIA RC.4/RTX 4060 Ti](https://github.com/larpcity/larp/issues/5799) — неполные текстуры и сбой меню после смены DLSS на одном ПК с 8 ГБ VRAM.
+- 03:44 E-174: [Neo на Forgejo](https://git.larpcity.xyz/larpcity/larpcity-neo) — подтверждены отдельный репозиторий и Test 6; GitHub остаётся доступен, синхронность не установлена.
+- 03:44 E-175: [Linux RC.3 на RX 9070 XT](https://github.com/larpcity/larp/issues/5474) — 41,75 против 41,5 FPS в четырёх сопоставимых прогонах ходьбы, без FG; не замер RC.4.
