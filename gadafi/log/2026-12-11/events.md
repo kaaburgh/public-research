@@ -35,3 +35,6 @@
 - 19:45 E-199: [Darner main](https://git.gtahub.st/TrustNo1/Darner/commit/1a15691a4c2087b8ebd30ad813b1621c56479dd3) — в авторском тесте исчезли квадраты на небе при отключённом затемнении краёв; не Stable.
 - 20:39 E-200: [Darner .11.01 Stable](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.11.01) — правка неба попала в релиз; авторы заявили более быстрый прогрев и изменения тайминга кадров, независимых замеров нет.
 - 21:41 E-201: [Darner .11.02 Stable](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.11.02) — исправления заявлены для RX 6000 и карт с 6–8 ГБ; квадраты у крон ещё числятся известной проблемой.
+- 22:40 E-202: [Boxon 0.8.0](https://github.com/CaullenOmdahl/Boxon/releases/tag/v0.8.0) — автор сообщает о меньших задержках стриминга; игра не названа.
+- 22:40 E-203: [VIctory-xmem](https://github.com/lobomfz/VIctory-xmem#how-it-runs-here-2026-12-11) — сопоставимые городские прогоны на одном AMD/Linux ПК; первичный отчёт игру не называет.
+- 22:40 E-204: [MiniXS RC.6](https://github.com/Androtim/MiniXS/issues/592) — два сеанса на RX 6750 XT после отказа входа в мир на 2.1.1; один пользователь, игра не названа.
