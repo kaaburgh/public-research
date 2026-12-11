@@ -33,3 +33,4 @@
 - 18:43 E-197: [Intel Arc RC.4 на B580](https://github.com/larpcity/larp/issues/5981) — тёплый час без вылета; холодный сеанс хуже по отчёту, но его полный журнал не сохранился.
 - 18:43 E-198: [VODKA 0.5.5 на RTX 4060 Laptop](https://github.com/skuza-oss/vodka/issues/498) — базовый кадр стал длиннее в одном тесте с внешним FG.
 - 19:45 E-199: [Darner main](https://git.gtahub.st/TrustNo1/Darner/commit/1a15691a4c2087b8ebd30ad813b1621c56479dd3) — в авторском тесте исчезли квадраты на небе при отключённом затемнении краёв; не Stable.
+- 20:39 E-200: [Darner .11.01 Stable](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.11.01) — правка неба попала в релиз; авторы заявили более быстрый прогрев и изменения тайминга кадров, независимых замеров нет.
