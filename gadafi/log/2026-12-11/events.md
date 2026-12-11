@@ -38,3 +38,6 @@
 - 22:40 E-202: [Boxon 0.8.0](https://github.com/CaullenOmdahl/Boxon/releases/tag/v0.8.0) — автор сообщает о меньших задержках стриминга; игра не названа.
 - 22:40 E-203: [VIctory-xmem](https://github.com/lobomfz/VIctory-xmem#how-it-runs-here-2026-12-11) — сопоставимые городские прогоны на одном AMD/Linux ПК; первичный отчёт игру не называет.
 - 22:40 E-204: [MiniXS RC.6](https://github.com/Androtim/MiniXS/issues/592) — два сеанса на RX 6750 XT после отказа входа в мир на 2.1.1; один пользователь, игра не названа.
+- 23:41 E-205: [Darner #1030](https://git.gtahub.st/TrustNo1/Darner/issues/1030) — повторная компиляция с неизменными настройками на Proton; [локальная правка](https://git.gtahub.st/TrustNo1/Darner/pulls/1031) помогла в четырёх стартах, ещё не релиз.
+- 23:41 E-206: [LarpCity Linux RC.4](https://github.com/larpcity/larp/issues/5964) — на одном RX 6600 больше кадров длиннее 50 мс, но меньше кадров длиннее 100 мс; локальные сборки.
+- 23:41 E-207: [VODKA 0.5.5](https://github.com/skuza-oss/vodka/issues/488) — меньше базовых FPS в плотной городской сцене; причина не изолирована.
