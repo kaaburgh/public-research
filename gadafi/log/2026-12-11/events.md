@@ -17,3 +17,5 @@
 - 08:42 E-182: [VODKA 0.5.5](https://git.gtahub.st/skuza/vodka/releases/tag/v0.5.5) — зарегистрирован отдельный NVIDIA-форк LarpCity с тёплым индексом; игровые A/B относятся к старым версиям.
 - 09:45 E-183: [VODKA 0.5.5](https://github.com/skuza-oss/vodka/issues/279) — на одной RTX 3080 Ti старт по-прежнему прерывается после успешного прогрева; отдельно сообщена просадка при смене DLSS на RTX 5060.
 - 10:44 E-184: [VODKA 0.5.5, 3440×1440](https://github.com/skuza-oss/vodka/issues/299) — Series X падает при включённом Ultrawide на одном ПК, Series S запускается.
+- 11:41 E-185: [LarpCity Linux RC.4/RX 7800 XT](https://github.com/larpcity/larp/issues/5881) — на одном ПК VRAM приблизилась к лимиту за 3,5 часа; длинные кадры до 634 мс.
+- 11:41 E-186: [Darner .10.05/RTX 5080 под Proton](https://git.gtahub.st/TrustNo1/Darner/issues/1016) — две серии смены апскейлера совпали с зависанием ПК; причина не установлена.
