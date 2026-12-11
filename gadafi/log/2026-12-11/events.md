@@ -23,3 +23,5 @@
 - 12:43 E-188: [LarpCity RC.3 на RTX 5070](https://github.com/larpcity/larp/discussions/5457) — тёплый запуск 33,3 с против 21:30 холодного по одному отчёту; не RC.4.
 - 13:46 E-189: [LarpCity 1.3.0-amd/RX 9060 XT](https://github.com/larpcity/larp/issues/5860) — рост draw calls на два порядка совпал с просадкой до ~7–9 FPS на одном ПК; текущая RC.4 не проверена.
 - 13:46 E-190: [Boxon 0.7.0](https://github.com/CaullenOmdahl/Boxon/releases/tag/v0.7.0) — автор измерил более короткий Present и улучшение 1% low в профиле Series X; GTA VI в источнике не названа.
+- 14:40 E-191: [NVIDIA RC.4 на RTX 5070](https://github.com/larpcity/larp/discussions/5867) — 35 мин без вылета и 22,5–28,1 базового FPS с FG 3×; один прогон.
+- 14:40 E-192: [NVIDIA RC.3 на i9-12900K](https://github.com/larpcity/larp/discussions/5791) — несколько изменённых настроек совпали с ростом базового FPS; вклад привязки к P-ядрам не выделен.
