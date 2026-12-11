@@ -123,3 +123,5 @@
 11.12 около 05:44 Europe/Berlin: E-178 — ждать однозначного объявления владельца LarpCity, проверять GitHub и Forgejo раздельно; E-179 — искать независимый повтор Darner .10.05 на RX 6600 и сравнение с прежней сборкой. VI/IR прочитаны, Newswire без текста.
 
 11.12 около 06:41 Europe/Berlin: E-180 — искать независимый A/B Proton 11.0-3 и Experimental на .10.05; E-181 — искать повтор кат-сцены на RC.4 и отделение влияния таймингов от причины сбоя. VI/IR прочитаны, Newswire без текста.
+
+11.12 около 08:42 Europe/Berlin: E-182 — добавлены [GitHub skuza](https://github.com/skuza-oss/vodka) и [релизы Forgejo](https://git.gtahub.st/skuza/vodka/releases); проверить свежий тёплый запуск и независимый A/B с текущим LarpCity, не принимать рейтинги за повтор. VI/IR прочитаны, Newswire без текста.
