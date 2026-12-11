@@ -21,3 +21,5 @@
 - 11:41 E-186: [Darner .10.05/RTX 5080 под Proton](https://git.gtahub.st/TrustNo1/Darner/issues/1016) — две серии смены апскейлера совпали с зависанием ПК; причина не установлена.
 - 12:43 E-187: [LarpCity #5667](https://github.com/larpcity/larp/issues/5667) — команда оставляет GitHub основной площадкой, Forgejo будет резервной.
 - 12:43 E-188: [LarpCity RC.3 на RTX 5070](https://github.com/larpcity/larp/discussions/5457) — тёплый запуск 33,3 с против 21:30 холодного по одному отчёту; не RC.4.
+- 13:46 E-189: [LarpCity 1.3.0-amd/RX 9060 XT](https://github.com/larpcity/larp/issues/5860) — рост draw calls на два порядка совпал с просадкой до ~7–9 FPS на одном ПК; текущая RC.4 не проверена.
+- 13:46 E-190: [Boxon 0.7.0](https://github.com/CaullenOmdahl/Boxon/releases/tag/v0.7.0) — автор измерил более короткий Present и улучшение 1% low в профиле Series X; GTA VI в источнике не названа.
