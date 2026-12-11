@@ -12,3 +12,5 @@
 - 04:40 E-177: [GitHub](https://github.com/larpcity/larp) и [Forgejo](https://git.larpcity.xyz/larpcity/larp) доступны, но описания расходятся об основном upstream; наблюдаемые main имеют разные SHA.
 - 05:44 E-178: [LarpCity #5667](https://github.com/larpcity/larp/issues/5667) — участник сообщает о восстановлении аккаунта владельца; перенос снова описан как открытый вопрос.
 - 05:44 E-179: [Darner .10.05, RX 6600](https://git.gtahub.st/TrustNo1/Darner/issues/1009) — 13 попыток одного тестера закончились потерей устройства на первом кадре мира.
+- 06:41 E-180: [Darner .10.05, RTX 5080](https://git.gtahub.st/TrustNo1/Darner/issues/1003) — 5 ранних отказов на Proton 11.0-3; Experimental на том же ПК дошёл до игры.
+- 06:41 E-181: [LarpCity 1.3.0 под GE-Proton, RTX 3090](https://github.com/larpcity/larp/issues/5809) — одна проблемная кат-сцена прошла 3/3 с включённым измерением таймингов, причина не установлена.
