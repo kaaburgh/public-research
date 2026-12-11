@@ -10,3 +10,5 @@
 - 03:44 E-175: [Linux RC.3 на RX 9070 XT](https://github.com/larpcity/larp/issues/5474) — 41,75 против 41,5 FPS в четырёх сопоставимых прогонах ходьбы, без FG; не замер RC.4.
 - 04:40 E-176: [Neo Test 5, RX 9060 XT 8 ГБ](https://github.com/larpcity/larpcity-neo/issues/133) — один игрок повторил просадку длинного сеанса; рестарт восстановил FPS, причина неизвестна.
 - 04:40 E-177: [GitHub](https://github.com/larpcity/larp) и [Forgejo](https://git.larpcity.xyz/larpcity/larp) доступны, но описания расходятся об основном upstream; наблюдаемые main имеют разные SHA.
+- 05:44 E-178: [LarpCity #5667](https://github.com/larpcity/larp/issues/5667) — участник сообщает о восстановлении аккаунта владельца; перенос снова описан как открытый вопрос.
+- 05:44 E-179: [Darner .10.05, RX 6600](https://git.gtahub.st/TrustNo1/Darner/issues/1009) — 13 попыток одного тестера закончились потерей устройства на первом кадре мира.
