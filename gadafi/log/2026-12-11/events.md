@@ -25,3 +25,5 @@
 - 13:46 E-190: [Boxon 0.7.0](https://github.com/CaullenOmdahl/Boxon/releases/tag/v0.7.0) — автор измерил более короткий Present и улучшение 1% low в профиле Series X; GTA VI в источнике не названа.
 - 14:40 E-191: [NVIDIA RC.4 на RTX 5070](https://github.com/larpcity/larp/discussions/5867) — 35 мин без вылета и 22,5–28,1 базового FPS с FG 3×; один прогон.
 - 14:40 E-192: [NVIDIA RC.3 на i9-12900K](https://github.com/larpcity/larp/discussions/5791) — несколько изменённых настроек совпали с ростом базового FPS; вклад привязки к P-ядрам не выделен.
+- 15:47 E-184 (дополнение): [VODKA 0.5.5 на RTX 3080 Ti](https://github.com/skuza-oss/vodka/issues/428) — отдельный повтор отказа Series X с Ultrawide и 2560×1440; у автора помогло разрешение Default.
+- 15:47 E-193: [VODKA 0.5.5 на RTX 4070](https://github.com/skuza-oss/vodka/issues/448) — счётчик периодически падает с лимита 30 до 15; одиночный сравнительный отчёт.
