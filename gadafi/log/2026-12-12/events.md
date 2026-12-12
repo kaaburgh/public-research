@@ -32,3 +32,6 @@
 - 20:44 E-237: [vodka-rdna 1.2.3](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.2.3) — правки отражений/RT; унаследовано изменение FSR FG из 1.2.1 с авторским тестом 42→60 базовых FPS на RX 7900 XTX.
 - 21:45 E-238: [LarpCity Arc Stable](https://github.com/larpcity/larp/issues/6161) — на B580 есть сеанс ~40–50 мин до сбоя; другой тестер не прошёл первый ролик. Причины не сведены к одной.
 - 21:45 E-239: [LarpCity RTX 5060 8 ГБ](https://github.com/larpcity/larp/issues/6254) — два сбоя GPU на Stable и ещё два на RC у одного тестера, без общего триггера.
+- 22:39 E-240: [VODKA 0.7.0](https://git.gtahub.st/skuza/vodka/releases/tag/v0.7.0) — экспериментальные Radeon RDNA 2+, графические правки и фоновая запись сохранений.
+- 22:39 E-241: [pascalvodka 0.7.0](https://github.com/CheatoOfficial/pascalvodka/releases/tag/v0.7.0) — отдельный форк на VODKA 0.6.1; GTX 1080 Ti: 20,3 базовых FPS за пять минут по словам автора.
+- 22:39 E-242: [larp-amd 4.7](https://github.com/iceboerg00/larp-amd/releases/tag/amd-4.7) — новый транслятор, маршрутный бенчмарк и правки AMD; сопоставимых результатов пока нет.
