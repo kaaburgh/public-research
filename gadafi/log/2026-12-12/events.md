@@ -25,3 +25,5 @@
 - 15:46 E-230: [AnyPS5](https://github.com/boykopovar/AnyPS5/discussions/27523) — публичный форк и поправка к 2,05 с/кадр: без нестабильного режима 2,14–2,24 с; резидентная VRAM пока план.
 - 16:49 E-231: [Darner .12.01 Stable](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.12.01) — RT выключен по умолчанию на RX 6000; заявлена правка повторной компиляции Proton.
 - 17:41 E-232: [Darner .12.02 Stable](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.12.02) — изменён бюджет стриминга для 8 ГБ, заявлена правка полос в отражениях RR; независимого A/B нет.
+- 18:46 E-233: [AnyPS5 #30411](https://github.com/boykopovar/AnyPS5/issues/30411) — предложены новые GPU-дескрипторы, таблица адресов и параллельная CPU-подготовка; результата пока нет.
+- 18:46 E-234: [MiniXS 2.2.0-rc.2](https://github.com/Androtim/MiniXS/releases/tag/v2.2.0-rc.2) — снижение автобюджета в 4K с RT на 8 ГБ; в тесте автора 13,28→14,97 FPS.
