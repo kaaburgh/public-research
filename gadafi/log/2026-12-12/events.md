@@ -29,3 +29,4 @@
 - 18:46 E-234: [MiniXS 2.2.0-rc.2](https://github.com/Androtim/MiniXS/releases/tag/v2.2.0-rc.2) — снижение автобюджета в 4K с RT на 8 ГБ; в тесте автора 13,28→14,97 FPS.
 - 19:47 E-235: [Darner .12.03 Stable](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.12.03) — четыре уровня плотности отражений RR и заявленное сокращение работы CPU; строгих замеров нет.
 - 19:47 E-236: [VODKA 0.6.3](https://github.com/skuza-oss/vodka/issues/1041) — два отчёта о паузах и текстурах при быстрой езде; причина не подтверждена.
+- 20:44 E-237: [vodka-rdna 1.2.3](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.2.3) — правки отражений/RT; унаследовано изменение FSR FG из 1.2.1 с авторским тестом 42→60 базовых FPS на RX 7900 XTX.
