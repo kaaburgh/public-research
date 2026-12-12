@@ -21,3 +21,4 @@
 - 12:40 E-226: [Самоотчёт о завершении сюжета](https://www.reddit.com/r/pcmasterrace/comments/1yip8g6/just_finished_gta_vi_on_my_mid_pc/) — на RTX 5060 со сменой сборок, без логов и независимого повтора.
 - 13:43 E-227: [Neo Test 6 AMD](https://github.com/larpcity/larpcity-neo/issues/300) — на RX 6750 XT автор сообщил о 42 мин игры; отдельный сеанс с модами потерял GPU.
 - 13:43 E-228: [LarpCity Stable](https://github.com/larpcity/larp/issues/6207) — в одном тесте RTX 4050 Laptop экран мерцал с обоими апскейлерами и не мерцал при нативном 720p.
+- 14:46 E-229: [Neo Test 6 под Proton](https://github.com/larpcity/larpcity-neo/issues/299) — на RTX 5070 после ~30 мин в мире лог отметил чтение ранее освобождённой памяти; повтор не подтверждён.
