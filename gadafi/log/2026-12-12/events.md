@@ -7,3 +7,4 @@
 - 02:40 E-212: [Darner #1034](https://git.gtahub.st/TrustNo1/Darner/issues/1034) — пользователь RTX 4070 SUPER сообщил о длинных паузах после прогрева; причина не установлена.
 - 03:39 E-213: [Darner .11.02 на RX 6800](https://git.gtahub.st/TrustNo1/Darner/issues/1035) — повторяющаяся потеря устройства через 45–55 с в мире даже без FSR и FG; не тот же первый кадр RX 6600.
 - 04:45 E-214: [VODKA 0.6.1 Stable](https://git.gtahub.st/skuza/vodka/releases/tag/v0.6.1) — заявлены исправления света в клубе и пауз при прицеливании, независимых замеров нет.
+- 05:44 E-215: [LarpCity Neo Test 7](https://github.com/larpcity/larpcity-neo/releases/tag/neo-t7) — C++ теперь рисует игру на NVIDIA; подготовка слоя ~10→7 мс в замере авторов, FPS прежний.
