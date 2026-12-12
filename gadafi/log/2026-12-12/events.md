@@ -17,3 +17,5 @@
 - 10:44 E-222: [VODKA 0.6.3](https://git.gtahub.st/skuza/vodka/releases/tag/v0.6.3) — заявлены исправления ввода в меню до окончания прогрева и полос в отражениях.
 - 10:44 E-223: [vodka-rdna](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.1.0) — отдельный AMD-форк, авторские 41,6 FPS в стартовой сцене на RX 7900 XTX; Anti-Lag 2 добавлен без замера задержки.
 - 11:40 E-224: [vodka-rdna 1.2.0](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.2.0) — перешёл на базу VODKA 0.6.1; унаследовал правку, после которой 3/3 холодных старта RX 7900 XTX прошли без потери GPU в тесте автора 1.1.1.
+- 12:40 E-225: [Neo Test 7](https://github.com/larpcity/larpcity-neo/issues/302) — внешний отчёт: отдельный аудиопоток помог со звуком; выигрыш FPS против Stable не показан.
+- 12:40 E-226: [Самоотчёт о завершении сюжета](https://www.reddit.com/r/pcmasterrace/comments/1yip8g6/just_finished_gta_vi_on_my_mid_pc/) — на RTX 5060 со сменой сборок, без логов и независимого повтора.
