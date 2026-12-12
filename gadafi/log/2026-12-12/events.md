@@ -30,3 +30,5 @@
 - 19:47 E-235: [Darner .12.03 Stable](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.12.03) — четыре уровня плотности отражений RR и заявленное сокращение работы CPU; строгих замеров нет.
 - 19:47 E-236: [VODKA 0.6.3](https://github.com/skuza-oss/vodka/issues/1041) — два отчёта о паузах и текстурах при быстрой езде; причина не подтверждена.
 - 20:44 E-237: [vodka-rdna 1.2.3](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.2.3) — правки отражений/RT; унаследовано изменение FSR FG из 1.2.1 с авторским тестом 42→60 базовых FPS на RX 7900 XTX.
+- 21:45 E-238: [LarpCity Arc Stable](https://github.com/larpcity/larp/issues/6161) — на B580 есть сеанс ~40–50 мин до сбоя; другой тестер не прошёл первый ролик. Причины не сведены к одной.
+- 21:45 E-239: [LarpCity RTX 5060 8 ГБ](https://github.com/larpcity/larp/issues/6254) — два сбоя GPU на Stable и ещё два на RC у одного тестера, без общего триггера.
