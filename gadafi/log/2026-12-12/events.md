@@ -19,3 +19,5 @@
 - 11:40 E-224: [vodka-rdna 1.2.0](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.2.0) — перешёл на базу VODKA 0.6.1; унаследовал правку, после которой 3/3 холодных старта RX 7900 XTX прошли без потери GPU в тесте автора 1.1.1.
 - 12:40 E-225: [Neo Test 7](https://github.com/larpcity/larpcity-neo/issues/302) — внешний отчёт: отдельный аудиопоток помог со звуком; выигрыш FPS против Stable не показан.
 - 12:40 E-226: [Самоотчёт о завершении сюжета](https://www.reddit.com/r/pcmasterrace/comments/1yip8g6/just_finished_gta_vi_on_my_mid_pc/) — на RTX 5060 со сменой сборок, без логов и независимого повтора.
+- 13:43 E-227: [Neo Test 6 AMD](https://github.com/larpcity/larpcity-neo/issues/300) — на RX 6750 XT автор сообщил о 42 мин игры; отдельный сеанс с модами потерял GPU.
+- 13:43 E-228: [LarpCity Stable](https://github.com/larpcity/larp/issues/6207) — в одном тесте RTX 4050 Laptop экран мерцал с обоими апскейлерами и не мерцал при нативном 720p.
