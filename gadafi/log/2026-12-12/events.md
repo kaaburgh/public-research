@@ -5,3 +5,4 @@
 - 01:42 E-210: [VODKA 0.6.0 Stable](https://git.gtahub.st/skuza/vodka/releases/tag/v0.6.0) — больше конвейеров готовится на загрузке, чтобы уменьшить паузы в игре; парных замеров нет.
 - 02:40 E-211: [VODKA #645](https://github.com/skuza-oss/vodka/issues/645) — артефакты на RTX 5070 остались при переходе с 0.5.5 на 0.6.0.
 - 02:40 E-212: [Darner #1034](https://git.gtahub.st/TrustNo1/Darner/issues/1034) — пользователь RTX 4070 SUPER сообщил о длинных паузах после прогрева; причина не установлена.
+- 03:39 E-213: [Darner .11.02 на RX 6800](https://git.gtahub.st/TrustNo1/Darner/issues/1035) — повторяющаяся потеря устройства через 45–55 с в мире даже без FSR и FG; не тот же первый кадр RX 6600.
