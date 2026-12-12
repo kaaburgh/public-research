@@ -24,3 +24,4 @@
 - 14:46 E-229: [Neo Test 6 под Proton](https://github.com/larpcity/larpcity-neo/issues/299) — на RTX 5070 после ~30 мин в мире лог отметил чтение ранее освобождённой памяти; повтор не подтверждён.
 - 15:46 E-230: [AnyPS5](https://github.com/boykopovar/AnyPS5/discussions/27523) — публичный форк и поправка к 2,05 с/кадр: без нестабильного режима 2,14–2,24 с; резидентная VRAM пока план.
 - 16:49 E-231: [Darner .12.01 Stable](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.12.01) — RT выключен по умолчанию на RX 6000; заявлена правка повторной компиляции Proton.
+- 17:41 E-232: [Darner .12.02 Stable](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.12.02) — изменён бюджет стриминга для 8 ГБ, заявлена правка полос в отражениях RR; независимого A/B нет.
