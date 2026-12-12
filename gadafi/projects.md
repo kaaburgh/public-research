@@ -162,3 +162,4 @@
 - [VODKA 0.6.1 Stable](https://git.gtahub.st/skuza/vodka/releases/tag/v0.6.1), `a3afc7a`, E-214: прежний шейдер освещения клуба и изменения стриминга при прицеливании; нет независимого повтора или замера плавности.
 - [LarpCity Neo Test 7](https://github.com/larpcity/larpcity-neo/releases/tag/neo-t7), Windows/NVIDIA `aa60a1f`, E-215: первый используемый в игре GPU/шейдерный C++ слой вместо Rust. Авторский замер подготовки ~10→7 мс, 17–19 FPS без подтверждённого прироста на RTX 3070 Ti; не независимый A/B. AMD остаётся на Test 6.
 - [PortWatch VI](https://github.com/4lwayz/portwatch-vi), E-216: трекер, не проект эмуляции. Репозиторий заархивирован владельцем 11.12; связь с предполагаемой жалобой и судьба сайта не подтверждены.
+- Darner E-217: [коммит отключает автоматический RT на RDNA 2](https://git.gtahub.st/TrustNo1/Darner/commit/8e1206e111ede802233da4f05be5684f33124b5c); не установлен релиз с правкой и не подтверждён повтор без RT.

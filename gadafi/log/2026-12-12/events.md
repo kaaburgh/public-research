@@ -9,3 +9,5 @@
 - 04:45 E-214: [VODKA 0.6.1 Stable](https://git.gtahub.st/skuza/vodka/releases/tag/v0.6.1) — заявлены исправления света в клубе и пауз при прицеливании, независимых замеров нет.
 - 05:44 E-215: [LarpCity Neo Test 7](https://github.com/larpcity/larpcity-neo/releases/tag/neo-t7) — C++ теперь рисует игру на NVIDIA; подготовка слоя ~10→7 мс в замере авторов, FPS прежний.
 - 06:45 E-216: [PortWatch VI](https://github.com/4lwayz/portwatch-vi) — владелец архивировал репозиторий трекера 11 декабря; причина неизвестна.
+- 07:39 E-217: [Darner](https://git.gtahub.st/TrustNo1/Darner/commit/8e1206e111ede802233da4f05be5684f33124b5c) — в коммите RT для RDNA 2 отключён по умолчанию; подтверждённого исправления вылета пока нет.
+- 07:39 E-218: [VODKA 0.6.1](https://github.com/skuza-oss/vodka/issues/740) — на одной RTX 4060 остаются квадраты возле ночных источников света; не тот же дефект дыма.
