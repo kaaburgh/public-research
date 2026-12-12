@@ -35,3 +35,5 @@
 - 22:39 E-240: [VODKA 0.7.0](https://git.gtahub.st/skuza/vodka/releases/tag/v0.7.0) — экспериментальные Radeon RDNA 2+, графические правки и фоновая запись сохранений.
 - 22:39 E-241: [pascalvodka 0.7.0](https://github.com/CheatoOfficial/pascalvodka/releases/tag/v0.7.0) — отдельный форк на VODKA 0.6.1; GTX 1080 Ti: 20,3 базовых FPS за пять минут по словам автора.
 - 22:39 E-242: [larp-amd 4.7](https://github.com/iceboerg00/larp-amd/releases/tag/amd-4.7) — новый транслятор, маршрутный бенчмарк и правки AMD; сопоставимых результатов пока нет.
+- 23:43 E-243: [Neo Test 9](https://github.com/larpcity/larpcity-neo/releases/tag/neo-t9) — пакеты C++ GPU/шейдеров для обеих Windows-платформ; тесты сборки есть, игровая проверка отсутствует.
+- 23:43 E-244: [larp-amd 4.7.1](https://github.com/iceboerg00/larp-amd/releases/tag/amd-4.7.1) — заявлена правка вылета RX 6000; предварительная сборка вошла в мир 5/5 раз у одного тестера по заметкам автора.
