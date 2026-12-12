@@ -16,3 +16,4 @@
 - 09:40 E-221: [LarpCity 1.3.1 AMD](https://github.com/larpcity/larp/issues/6102) — на RX 6900 XT одна сцена держалась на 7–8 FPS около 10 мин; причина не доказана.
 - 10:44 E-222: [VODKA 0.6.3](https://git.gtahub.st/skuza/vodka/releases/tag/v0.6.3) — заявлены исправления ввода в меню до окончания прогрева и полос в отражениях.
 - 10:44 E-223: [vodka-rdna](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.1.0) — отдельный AMD-форк, авторские 41,6 FPS в стартовой сцене на RX 7900 XTX; Anti-Lag 2 добавлен без замера задержки.
+- 11:40 E-224: [vodka-rdna 1.2.0](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.2.0) — перешёл на базу VODKA 0.6.1; унаследовал правку, после которой 3/3 холодных старта RX 7900 XTX прошли без потери GPU в тесте автора 1.1.1.
