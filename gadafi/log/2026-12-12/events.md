@@ -13,3 +13,4 @@
 - 07:39 E-218: [VODKA 0.6.1](https://github.com/skuza-oss/vodka/issues/740) — на одной RTX 4060 остаются квадраты возле ночных источников света; не тот же дефект дыма.
 - 08:44 E-219: [LarpCity 1.3.1 Stable](https://github.com/larpcity/larp/releases/tag/v1.3.1) — четыре платформы, первый стабильный Arc B; кэш RC.4 остаётся, 1.3.0 пересчитывается.
 - 08:44 E-220: [VODKA 0.6.2 Stable](https://git.gtahub.st/skuza/vodka/releases/tag/v0.6.2) — в замере разработчиков максимум при приближении прицела 73→49 мс, не общий прирост FPS.
+- 09:40 E-221: [LarpCity 1.3.1 AMD](https://github.com/larpcity/larp/issues/6102) — на RX 6900 XT одна сцена держалась на 7–8 FPS около 10 мин; причина не доказана.
