@@ -17,3 +17,4 @@
 - 10:39 E-257: [vodka-rdna 1.4.0](https://github.com/VGLALALA/vodka-rdna/issues/84) — один RX 9070 XT вошёл в мир, но тестер сообщил о сбросе GPU примерно через 15 мин; это не повтор прежнего сбоя первого кадра.
 - 10:39 E-254 (уточнение): [RX 5700 XT](https://github.com/VGLALALA/vodka-rdna/issues/85) в основном VODKA 0.7.0 повторяет смещение раннего assert на неподдерживаемой RDNA 1; общая причина с GTX не доказана.
 - 11:41 E-258: [LarpCity #6234](https://github.com/larpcity/larp/pull/6234) — создание трёх RT-конвейеров на RTX 4090 быстрее в стенде; [RX 9070 XT](https://github.com/larpcity/larp/issues/6442) в форке с тем же изменением падает при компиляции.
+- 12:40 E-259: [RX 6600 VODKA 0.7.0](https://github.com/skuza-oss/vodka/issues/1300) — 4,5–8,8 FPS в отдельных состояниях мира; внутренний пул заполнен, счётчик бюджета VRAM нет.

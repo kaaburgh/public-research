@@ -203,3 +203,4 @@
 - vodka-rdna E-256: [1.4.0](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.4.0) `8be93df` — быстрая FP-арифметика по разным правилам для RDNA 4 и RDNA 2/3; заявлено исправление первого кадра мира, точный тег независимо не проверен.
 - vodka-rdna E-257: [#84](https://github.com/VGLALALA/vodka-rdna/issues/84) — RX 9070 XT на 1.4.0 доиграл до отдельного вылета в мире примерно через 15 мин; не повтор первого кадра из E-250.
 - LarpCity E-258: [#6234](https://github.com/larpcity/larp/pull/6234) 15,21→9,39 с на трёх холодных PSO в RTX 4090-стенде; [#6442](https://github.com/larpcity/larp/issues/6442) 5/5 потерь GPU на RX 9070 XT в локальном AMD-форке. Не FPS и не регрессия штатной Stable.
+- VODKA E-259: [#1300](https://github.com/skuza-oss/vodka/issues/1300) RX 6600/0.7.0 — низкий FPS с насыщенным внутренним пулом, не доказанное исчерпание VRAM; [#1299](https://github.com/skuza-oss/vodka/issues/1299) субъективная задержка при FG 4× без замера input-to-display.
