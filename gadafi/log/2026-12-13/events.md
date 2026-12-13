@@ -10,3 +10,6 @@
 - 05:44 E-251: [Neo Test 10](https://github.com/larpcity/larpcity-neo/releases/tag/neo-t10) — точечные правки компиляции и тестовый прогрев; [RX 9070 XT #324](https://github.com/larpcity/larpcity-neo/issues/324) подтверждает прогресс в компиляции на локальной сборке, не вход в мир или прирост FPS.
 - 06:39 E-252: [LarpCity 1.3.1 Linux](https://github.com/larpcity/larp/issues/6401) — RTX 4090, два сеанса в мире без вылета, но до 737 мс паузы при тёплом кэше.
 - 06:39 E-253: [VODKA 0.7.0](https://github.com/skuza-oss/vodka/issues/1236) — падение базового FPS у границы бюджета VRAM на RTX 4070 SUPER; [отдельный отчёт](https://github.com/skuza-oss/vodka/issues/1223) о частых рывках на RTX 4080 Laptop без доказанной общей причины.
+- 07:44 E-251 (уточнение): [Neo Test 10 на RX 9070 XT](https://github.com/larpcity/larpcity-neo/issues/324) прошёл прежний сбой компилятора, но затем потерял GPU.
+- 07:44 E-254: [VODKA 0.7.0](https://github.com/skuza-oss/vodka/issues/1317) вылетела 7/7 до меню на одной GTX 1050 Ti, откат на 0.6.3 помог в трёх запусках.
+- 07:44 E-255: [LarpCity Stable AMD](https://github.com/larpcity/larp/issues/6400), RX 7800 XT — повторные потери GPU в мире с адресами вне view heap, причина не установлена.

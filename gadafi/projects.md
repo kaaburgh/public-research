@@ -197,3 +197,6 @@
 - Neo E-251: [Test 10](https://github.com/larpcity/larpcity-neo/releases/tag/neo-t10) `b80b21f`, C++ AMD/NVIDIA. [#324](https://github.com/larpcity/larpcity-neo/issues/324) — локальная правка на RX 9070 XT позволила продолжить прогрев, не проверено в мире; SDK/R2 экспериментальны, нет парного FPS.
 - LarpCity E-252: [#6401](https://github.com/larpcity/larp/issues/6401) Linux Stable на RTX 4090: 45,5/55,9 FPS без FG в разных маршрутах, максимум паузы 737 мс на тёплом кэше.
 - VODKA E-253: [#1236](https://github.com/skuza-oss/vodka/issues/1236) ~32–36→8–13 базовых FPS у границы VRAM на RTX 4070 SUPER/Proton; [#1223](https://github.com/skuza-oss/vodka/issues/1223) отдельные рывки RTX 4080 Laptop, общего триггера нет.
+- Neo E-251 (уточнение): [#324](https://github.com/larpcity/larpcity-neo/issues/324) — точный Test 10 на RX 9070 XT миновал падение компилятора, затем потерял GPU; управляемый мир не показан.
+- VODKA E-254: [#1317](https://github.com/skuza-oss/vodka/issues/1317) GTX 1050 Ti, 7/7 ранних остановок на 0.7.0, откат на 0.6.3 помог в 3/3 на одном ПК.
+- LarpCity E-255: [#6400](https://github.com/larpcity/larp/issues/6400) RX 7800 XT, AMD Stable — 6/6 потерь GPU в мире у одного тестера; точная причина неизвестна.
