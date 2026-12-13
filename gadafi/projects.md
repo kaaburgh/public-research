@@ -200,3 +200,4 @@
 - Neo E-251 (уточнение): [#324](https://github.com/larpcity/larpcity-neo/issues/324) — точный Test 10 на RX 9070 XT миновал падение компилятора, затем потерял GPU; управляемый мир не показан.
 - VODKA E-254: [#1317](https://github.com/skuza-oss/vodka/issues/1317) GTX 1050 Ti, 7/7 ранних остановок на 0.7.0, откат на 0.6.3 помог в 3/3 на одном ПК.
 - LarpCity E-255: [#6400](https://github.com/larpcity/larp/issues/6400) RX 7800 XT, AMD Stable — 6/6 потерь GPU в мире у одного тестера; точная причина неизвестна.
+- vodka-rdna E-256: [1.4.0](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.4.0) `8be93df` — быстрая FP-арифметика по разным правилам для RDNA 4 и RDNA 2/3; заявлено исправление первого кадра мира, точный тег независимо не проверен.

@@ -13,3 +13,4 @@
 - 07:44 E-251 (уточнение): [Neo Test 10 на RX 9070 XT](https://github.com/larpcity/larpcity-neo/issues/324) прошёл прежний сбой компилятора, но затем потерял GPU.
 - 07:44 E-254: [VODKA 0.7.0](https://github.com/skuza-oss/vodka/issues/1317) вылетела 7/7 до меню на одной GTX 1050 Ti, откат на 0.6.3 помог в трёх запусках.
 - 07:44 E-255: [LarpCity Stable AMD](https://github.com/larpcity/larp/issues/6400), RX 7800 XT — повторные потери GPU в мире с адресами вне view heap, причина не установлена.
+- 08:46 E-256: [vodka-rdna 1.4.0](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.4.0) вернула быструю арифметику на RX 9000 в ответ на сбой входа в мир; независимый тест релиза пока не найден.
