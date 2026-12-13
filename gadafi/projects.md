@@ -212,3 +212,4 @@
 - vodka-rdna E-264: [#86](https://github.com/VGLALALA/vodka-rdna/issues/86) — RX 6800 / 1.4.0: один запуск с игрой около часа, затем повторяемый ранний assert; связь с кэшем не установлена.
 - VODKA E-265: [#1568](https://github.com/skuza-oss/vodka/issues/1568) / [#1182](https://github.com/skuza-oss/vodka/issues/1182) — RX 7900 XTX, точная 0.7.0 и одинаковый драйвер, но на одном ПК сбой первого кадра, на другом 36,7 базовых FPS в миссии с дефектами теней.
 - VODKA E-266: [#1656](https://github.com/skuza-oss/vodka/issues/1656) — переключение DLSS с RR на RTX 4070 Ti SUPER вызвало кратковременный обвал; причина и резидентность VRAM не проверены.
+- Darner E-267: [v2026.12.13.01](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.13.01) `229cf1c` перераспределяет лучи отражений при RR; автор заявляет +11% FPS в одном режиме на RTX 5070 Ti, без независимого повтора.

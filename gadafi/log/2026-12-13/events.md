@@ -26,3 +26,4 @@
 - 18:41 E-264: [vodka-rdna 1.4.0 на RX 6800](https://github.com/VGLALALA/vodka-rdna/issues/86) — после одного холодного запуска в мир повторяется ранний assert; причина не установлена.
 - 19:48 E-265: [VODKA 0.7.0 RX 7900 XTX](https://github.com/skuza-oss/vodka/issues/1568) — первый кадр падает у одного тестера, другой проходит миссию с [36,7 FPS без FG](https://github.com/skuza-oss/vodka/issues/1182) и дефектами теней.
 - 19:48 E-266: [VODKA и DLSS](https://github.com/skuza-oss/vodka/issues/1656) — смена пресета с RR на RTX 4070 Ti SUPER дала временный обвал базового FPS и аллокации сверх бюджета по счётчику.
+- 20:42 E-267: [Darner .12.13.01](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.13.01) перераспределяет лучи RR; в замере автора на RTX 5070 Ti около +11% FPS при 4K DLSS Performance и Medium, независимого повтора нет.
