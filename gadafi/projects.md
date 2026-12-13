@@ -204,3 +204,5 @@
 - vodka-rdna E-257: [#84](https://github.com/VGLALALA/vodka-rdna/issues/84) — RX 9070 XT на 1.4.0 доиграл до отдельного вылета в мире примерно через 15 мин; не повтор первого кадра из E-250.
 - LarpCity E-258: [#6234](https://github.com/larpcity/larp/pull/6234) 15,21→9,39 с на трёх холодных PSO в RTX 4090-стенде; [#6442](https://github.com/larpcity/larp/issues/6442) 5/5 потерь GPU на RX 9070 XT в локальном AMD-форке. Не FPS и не регрессия штатной Stable.
 - VODKA E-259: [#1300](https://github.com/skuza-oss/vodka/issues/1300) RX 6600/0.7.0 — низкий FPS с насыщенным внутренним пулом, не доказанное исчерпание VRAM; [#1299](https://github.com/skuza-oss/vodka/issues/1299) субъективная задержка при FG 4× без замера input-to-display.
+- LarpCity E-260: [#6441](https://github.com/larpcity/larp/issues/6441) — Darner вдохновил локальный RC4-эксперимент Arc B580; на 39,5% меньше вызовов декодирования индексов внутри RT-батча, 16,18→16,38 FPS, независимого повтора нет.
+- VODKA E-261: [#1429](https://github.com/skuza-oss/vodka/issues/1429) — отдельный RX 6600/0.7.0, 1 ч 43 мин без вылета и превышение бюджета Windows; связь с пропавшими тенями/отражениями не доказана.
