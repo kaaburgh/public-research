@@ -21,3 +21,4 @@
 - 13:47 E-260: [LarpCity на Arc B580](https://github.com/larpcity/larp/issues/6441) — взяли идею у Darner, сократили повторную декодировку индексов; убедительного прироста FPS пока нет.
 - 13:47 E-261: [VODKA RX 6600](https://github.com/skuza-oss/vodka/issues/1429) — другой тестер превысил бюджет карты и сообщил о пропавших отражениях и тенях; причинность не установлена.
 - 14:42 E-262: [LarpCity DLSS FG 2× на Proton](https://github.com/larpcity/larp/issues/6429) — midframe pacer выровнял интервалы на RTX 4090 в одной сцене без прироста базовых FPS.
+- 15:42 E-263: [LarpCity на RX 6700 XT/Proton](https://github.com/larpcity/larp/issues/6497) — пакет из четырёх предложенных изменений поднял медиану у марины с 34,70 до 42,45–42,85 FPS у автора; не слит и независимо не повторён.
