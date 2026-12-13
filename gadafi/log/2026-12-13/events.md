@@ -7,3 +7,4 @@
 - 02:43 E-248: в LarpCity main слит [парный бенчмарк A/B/B/A](https://github.com/larpcity/larp/pull/4787), без изменения игрового кода.
 - 03:47 E-249: [vodka-rdna 1.3.3](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.3.3) заявляет исправления потери GPU на RX 9070 XT/RX 7000; [5/5 загрузок и ~5 мин](https://github.com/VGLALALA/vodka-rdna/pull/64) относятся к отдельному эксперименту на 1.3.1, не к релизу.
 - 04:44 E-250: [RX 9070 XT #65](https://github.com/VGLALALA/vodka-rdna/issues/65) — точный vodka-rdna 1.3.3 всё ещё теряет GPU при входе в мир; три версии 1.2.x на том же ПК работали часами. В других отчётах общий триггер не установлен.
+- 05:44 E-251: [Neo Test 10](https://github.com/larpcity/larpcity-neo/releases/tag/neo-t10) — точечные правки компиляции и тестовый прогрев; [RX 9070 XT #324](https://github.com/larpcity/larpcity-neo/issues/324) подтверждает прогресс в компиляции на локальной сборке, не вход в мир или прирост FPS.
