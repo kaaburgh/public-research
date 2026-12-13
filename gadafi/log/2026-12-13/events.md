@@ -23,3 +23,4 @@
 - 14:42 E-262: [LarpCity DLSS FG 2× на Proton](https://github.com/larpcity/larp/issues/6429) — midframe pacer выровнял интервалы на RTX 4090 в одной сцене без прироста базовых FPS.
 - 15:42 E-263: [LarpCity на RX 6700 XT/Proton](https://github.com/larpcity/larp/issues/6497) — пакет из четырёх предложенных изменений поднял медиану у марины с 34,70 до 42,45–42,85 FPS у автора; не слит и независимо не повторён.
 - 17:44 E-258 (уточнение): [исправление LarpCity](https://git.larpcity.xyz/larpcity/larp/commit/0cae1a75be3a63a410de614f94fe148d5f85a09d) убрало невстроенные вызовы из трёх RT-шейдеров после сбоя компилятора AMD; общий код и 16-битный путь оставлены.
+- 18:41 E-264: [vodka-rdna 1.4.0 на RX 6800](https://github.com/VGLALALA/vodka-rdna/issues/86) — после одного холодного запуска в мир повторяется ранний assert; причина не установлена.
