@@ -24,3 +24,5 @@
 - 15:42 E-263: [LarpCity на RX 6700 XT/Proton](https://github.com/larpcity/larp/issues/6497) — пакет из четырёх предложенных изменений поднял медиану у марины с 34,70 до 42,45–42,85 FPS у автора; не слит и независимо не повторён.
 - 17:44 E-258 (уточнение): [исправление LarpCity](https://git.larpcity.xyz/larpcity/larp/commit/0cae1a75be3a63a410de614f94fe148d5f85a09d) убрало невстроенные вызовы из трёх RT-шейдеров после сбоя компилятора AMD; общий код и 16-битный путь оставлены.
 - 18:41 E-264: [vodka-rdna 1.4.0 на RX 6800](https://github.com/VGLALALA/vodka-rdna/issues/86) — после одного холодного запуска в мир повторяется ранний assert; причина не установлена.
+- 19:48 E-265: [VODKA 0.7.0 RX 7900 XTX](https://github.com/skuza-oss/vodka/issues/1568) — первый кадр падает у одного тестера, другой проходит миссию с [36,7 FPS без FG](https://github.com/skuza-oss/vodka/issues/1182) и дефектами теней.
+- 19:48 E-266: [VODKA и DLSS](https://github.com/skuza-oss/vodka/issues/1656) — смена пресета с RR на RTX 4070 Ti SUPER дала временный обвал базового FPS и аллокации сверх бюджета по счётчику.
