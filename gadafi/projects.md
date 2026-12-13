@@ -192,3 +192,4 @@
 - LarpCity, уточнение E-238: тот же автор [#6143](https://github.com/larpcity/larp/issues/6143) после перезагрузки прошёл первый ролик и управлял Люсией при 9–10 FPS по своему отчёту; сравнимые настройки и кэш не подтверждены.
 - vodka-rdna E-247: [1.3.0](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.3.0) `8d3218d`; заявлены исправления остановки прогрева RDNA 2, дефектов света и потерь GPU, первый запуск пересобирает шейдеры. Длительных независимых прогонов нет.
 - LarpCity E-248: [#4787](https://github.com/larpcity/larp/pull/4787) слит в main; парные замеры A/B/B/A под POSIX по логам, не изменение движка и не замер стабильной версии.
+- vodka-rdna E-249: [1.3.3](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.3.3) `345db28` заявляет исправление части потерь GPU на RX 9070 XT/RX 7000. [#64](https://github.com/VGLALALA/vodka-rdna/pull/64) — отдельный эксперимент на 1.3.1, не валидация тега.
