@@ -206,3 +206,4 @@
 - VODKA E-259: [#1300](https://github.com/skuza-oss/vodka/issues/1300) RX 6600/0.7.0 — низкий FPS с насыщенным внутренним пулом, не доказанное исчерпание VRAM; [#1299](https://github.com/skuza-oss/vodka/issues/1299) субъективная задержка при FG 4× без замера input-to-display.
 - LarpCity E-260: [#6441](https://github.com/larpcity/larp/issues/6441) — Darner вдохновил локальный RC4-эксперимент Arc B580; на 39,5% меньше вызовов декодирования индексов внутри RT-батча, 16,18→16,38 FPS, независимого повтора нет.
 - VODKA E-261: [#1429](https://github.com/skuza-oss/vodka/issues/1429) — отдельный RX 6600/0.7.0, 1 ч 43 мин без вылета и превышение бюджета Windows; связь с пропавшими тенями/отражениями не доказана.
+- LarpCity E-262: [#6429](https://github.com/larpcity/larp/issues/6429) — RTX 4090/GE-Proton, DLSS FG 2×: существующий midframe pacer выровнял интервалы между кадрами по отметкам GPU, базовые ~32 FPS не изменились; один тестер, изменение умолчания не слито.

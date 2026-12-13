@@ -20,3 +20,4 @@
 - 12:40 E-259: [RX 6600 VODKA 0.7.0](https://github.com/skuza-oss/vodka/issues/1300) — 4,5–8,8 FPS в отдельных состояниях мира; внутренний пул заполнен, счётчик бюджета VRAM нет.
 - 13:47 E-260: [LarpCity на Arc B580](https://github.com/larpcity/larp/issues/6441) — взяли идею у Darner, сократили повторную декодировку индексов; убедительного прироста FPS пока нет.
 - 13:47 E-261: [VODKA RX 6600](https://github.com/skuza-oss/vodka/issues/1429) — другой тестер превысил бюджет карты и сообщил о пропавших отражениях и тенях; причинность не установлена.
+- 14:42 E-262: [LarpCity DLSS FG 2× на Proton](https://github.com/larpcity/larp/issues/6429) — midframe pacer выровнял интервалы на RTX 4090 в одной сцене без прироста базовых FPS.
