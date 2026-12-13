@@ -125,3 +125,5 @@
 13.12 около 14:42 Europe/Berlin: E-262 — искать повтор с движением на NVIDIA/Proton и отдельно native Windows; отметки GPU не равны измерению дисплея. VI/IR прочитаны, Newswire без текста, Forgejo LarpCity доступен.
 
 13.12 около 15:42 Europe/Berlin: E-263 — искать независимый A/B пакета на RX 6700 XT и изолированные замеры на том же main; проверить пересечения PR и статус compute-замен из VODKA. VI/IR прочитаны, Newswire без текста, Forgejo LarpCity доступен.
+
+13.12 около 17:44 Europe/Berlin: E-258 — найдено удаление noinline в main; ждать повтора точного коммита на RX 9070 XT и нового парного замера компиляции на NVIDIA. VI/IR прочитаны, Newswire без текста, Forgejo LarpCity доступен.
