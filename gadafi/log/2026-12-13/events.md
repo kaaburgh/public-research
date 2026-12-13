@@ -29,3 +29,4 @@
 - 20:42 E-267: [Darner .12.13.01](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.13.01) перераспределяет лучи RR; в замере автора на RTX 5070 Ti около +11% FPS при 4K DLSS Performance и Medium, независимого повтора нет.
 - 21:47 E-251 (уточнение): [Neo RX 6800 XT](https://github.com/larpcity/larpcity-neo/issues/354) — Test 10 и SDK потеряли GPU до мира; зависание R2 отнесено к другой категории.
 - 21:47 E-268: [VODKA RTX 5070 Ti](https://github.com/skuza-oss/vodka/issues/1687) — у одного тестера сеанс длился около 8 ч до потери устройства, причина не установлена.
+- 22:42 E-267 (уточнение): [Darner #1062](https://git.gtahub.st/TrustNo1/Darner/pulls/1062) — на RTX 5070 Ti отдельная оптимизация RR дала около +3–4% у воды, без прироста среднего FPS у машины. Это не сравнение полных релизов.
