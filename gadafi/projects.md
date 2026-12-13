@@ -213,3 +213,5 @@
 - VODKA E-265: [#1568](https://github.com/skuza-oss/vodka/issues/1568) / [#1182](https://github.com/skuza-oss/vodka/issues/1182) — RX 7900 XTX, точная 0.7.0 и одинаковый драйвер, но на одном ПК сбой первого кадра, на другом 36,7 базовых FPS в миссии с дефектами теней.
 - VODKA E-266: [#1656](https://github.com/skuza-oss/vodka/issues/1656) — переключение DLSS с RR на RTX 4070 Ti SUPER вызвало кратковременный обвал; причина и резидентность VRAM не проверены.
 - Darner E-267: [v2026.12.13.01](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.13.01) `229cf1c` перераспределяет лучи отражений при RR; автор заявляет +11% FPS в одном режиме на RTX 5070 Ti, без независимого повтора.
+- Neo E-251 (уточнение): [#354](https://github.com/larpcity/larpcity-neo/issues/354) — RX 6800 XT потеряла GPU до мира на Test 10 и SDK (разные профили), R2 завис с тёплым кэшем без зафиксированной потери устройства.
+- VODKA E-268: [#1687](https://github.com/skuza-oss/vodka/issues/1687) — на RTX 5070 Ti/Win10 один сеанс 0.7.0 продержался около 8 ч до потери устройства; общий триггер не найден.
