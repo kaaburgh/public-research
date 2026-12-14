@@ -35,3 +35,6 @@
 - 17:40 E-297: [RX 9070 XT](https://github.com/skuza-oss/vodka/issues/2020) и [RX 9060 XT](https://github.com/skuza-oss/vodka/issues/2059) — VODKA 0.7.1 под Proton с RT без FG; первый сравнил похожие, но не одинаковые сцены с LarpCity 1.3.1.
 - 18:42 E-298: [RX 6650 XT/Windows](https://github.com/larpcity/larp/issues/6780) — разбор ожиданий сохранённых PSO до ~2,1 с в Neo; причина не установлена.
 - 18:42 E-296 (уточнение): [RTX 4070 SUPER](https://github.com/skuza-oss/vodka/issues/2173) — пользователь сообщил о чёрных квадратах с FG 2× на 0.7.2, контроль 0.7.1 отсутствует.
+- 19:47 E-299: [VODKA 0.7.3](https://github.com/skuza-oss/vodka/releases/tag/v0.7.3) — исправление плиток RTX 40 по релизным заметкам; кэш 0.7.2 остаётся.
+- 19:47 E-300: [Darner .12.14.01](https://git.gtahub.st/TrustNo1/Darner/releases) — Upscaler Off на поддерживаемых режимах теперь меняет фактическое разрешение до нативного.
+- 19:47 E-269 (уточнение): [AnyKyty](https://github.com/boykopovar/AnyPS5/discussions/27523) — 3,1 FPS в статике на RTX 3090; отдельно два получасовых сеанса в движении без потери GPU.
