@@ -1,0 +1,9 @@
+# Operational contract
+
+Weekly GitHub Actions: Monday 06:17 UTC. The pull request runs offline unit tests and baseline analysis. After merge to default branch, weekly/manual runs collect the public Indeed Hiring Lab data (DE/US total and software postings) and Eurostat German unemployment and selected quarterly national-account series. Partial failures are recorded explicitly and make the workflow fail after retaining successfully fetched data. All-source failure produces no snapshot. A direct push requires repository settings to allow the workflow token to write to main; if branch protection rejects it, switch to reviewed data PRs.
+
+The FRED collector is retained only for local personal use; do not commit raw restricted FRED data. Direct Indeed data are CC BY 4.0 with attribution. Eurostat snapshots retain filters and provenance. Raw inputs and snapshots are not equivalent to validated cross-series causal indicators. The quarterly output collector is exploratory; do not compare quarter-on-quarter rates with year-on-year employment. BA/Destatis direct ingestion, comparable quarterly volume levels, hours and labour-income history remain backlog.
+
+Weekly ChatGPT research: inspect the latest snapshot/manifest, verify new company events and papers, track contradictory evidence, report data gaps and review hypotheses. On the first weekly run of each month add a monthly synthesis; compare the previous month's evidence and revisions. Write findings via a separate branch/PR when access permits; never merge independently or claim writes succeeded without confirmation. No personal information in public repo. Do not treat announcements as departures. Do not assume every job loss is caused by AI.
+
+The system is an observatory, not a crisis predictor. The minimum acceptable review includes a passing test run, a live collection with no missing core feeds, confirmed snapshot persistence, and a first research report. Until then label the system incomplete.
