@@ -255,3 +255,5 @@
 - VODKA E-295: [#2077](https://github.com/skuza-oss/vodka/issues/2077) и [#2073](https://github.com/skuza-oss/vodka/issues/2073) — два отчёта Radeon на 0.7.1: новые паузы RX 9070 XT и снижение FPS RX 6800. Разные контроли, общая причина не установлена.
 
 - VODKA E-296: [0.7.2](https://github.com/skuza-oss/vodka/releases/tag/v0.7.2) `eeb86ae` — прямые привязки шейдеров, изменения стриминга и RT. На RTX 3070 автор замерил предварительные +8,4–13,2% в прологе; совпадение рендера не подтверждено, пиковая RAM заметно выше. Независимого парного теста и подтверждения исправления Radeon E-295 нет.
+
+- VODKA E-297: [RX 9070 XT](https://github.com/skuza-oss/vodka/issues/2020) и [RX 9060 XT](https://github.com/skuza-oss/vodka/issues/2059) — два независимых пользовательских отчёта 0.7.1/GE-Proton 11-17 с RT и без FG; первый дал 40,9 FPS медианы против 27,4 у LarpCity 1.3.1 в похожих сценах. Не одинаковый маршрут, не сравнение с VODKA 0.7.0/0.7.2 и не опровержение проблем Windows E-295.
