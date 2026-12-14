@@ -240,3 +240,5 @@
 
 - LarpCity E-285: [#6667](https://github.com/larpcity/larp/issues/6667) — эксперимент обработки legacy multiply на RTX 3070/Proton, +5,9% в одной сцене, особые значения и другие драйверы требуют проверки; не слит.
 - Port Gellhorn — https://github.com/luannzin/port-gellhorn — активный Xbox/Windows вариант. 0.13.1 `fc1aaca` меняет бюджет текстур для 8 ГБ (E-286); точное происхождение двигателя здесь не проверено. Тест 0.12.2 на RX 7600/Win11 подтверждает запуск миссий и просадки, исправление на том же ПК не подтверждено.
+
+- LarpCity Neo E-287: [#392](https://github.com/larpcity/larpcity-neo/issues/392) Test 12 NVIDIA `ff5b25a`, RTX 5070 Ti/1440p без FG, медиана 28,2 FPS, обе сессии окончились штатно; тени и вода с дефектами, паузы ~1,1 с. [#393](https://github.com/larpcity/larpcity-neo/issues/393) отдельно сообщает об AMD-вылете; точный SHA и сигнатура не проверены.

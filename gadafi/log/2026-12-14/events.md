@@ -19,3 +19,4 @@
 - 07:38 E-284: [vodka-rdna 1.4.1-pre.2](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.4.1-pre.2) — правки RDNA 2/3 и FSR, проверок исходных сбоев пока нет.
 - 08:47 E-285: [LarpCity #6667](https://github.com/larpcity/larp/issues/6667) — 21,87→23,15 FPS в одной сцене RTX 3070/Proton; патч экспериментальный.
 - 08:47 E-286: [Port Gellhorn 0.13.1](https://github.com/luannzin/port-gellhorn/releases/tag/v0.13.1) — динамический лимит текстур для карт 8 ГБ, повтор на исходной RX 7600/Win11 не подтверждён.
+- 09:39 E-287: [Neo Test 12 на RTX 5070 Ti](https://github.com/larpcity/larpcity-neo/issues/392) — медиана 28,2 FPS без FG, тёплый старт ~40 с; тени мерцают и есть паузы ~1,1 с. [Отдельный вылет RX 9070 XT](https://github.com/larpcity/larpcity-neo/issues/393) ещё не локализован.
