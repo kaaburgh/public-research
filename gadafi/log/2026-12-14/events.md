@@ -2,3 +2,6 @@
 
 - 00:38 E-270: [LarpCity Neo Test 11](https://github.com/larpcity/larpcity-neo/releases/tag/neo-t11) обновил подготовку PSO, стриминг и диагностику; физическая проверка релиза только на RTX 3070 Ti.
 - 00:38 E-271: [Darner .12.13.02](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.13.02) заявляет меньше пауз на 6 ГБ и совместимый DLSS 5 для RTX 20/30; независимого замера нет.
+- 01:44 E-272: [LarpCity RTX 3060/Proton](https://github.com/larpcity/larp/issues/6581) — обнуление текстур стоило около 3,6 мс GPU в одном диагностическом тесте, исправление не измерено.
+- 01:44 E-273: [VODKA RTX 5080](https://github.com/skuza-oss/vodka/issues/1704) — задокументированы регулярные паузы 0.7.0 и их исчезновение после чистой 0.6.3 на одном ПК.
+- 01:44 E-274: [LarpCity RX 9070 GRE](https://github.com/larpcity/larp/issues/6585) — повторяемый сбой в одной точке миссии, снизить нагрузку недостаточно; причина не установлена.
