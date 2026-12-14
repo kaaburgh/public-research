@@ -245,3 +245,5 @@
 
 - LarpCity E-288: [#2593](https://github.com/larpcity/larp/pull/2593) — открытая правка COPY queue для AMD/Windows; разные отчёты о сбоях и прогоны с ранней правкой, чистого сравнения нет.
 - Tequila — https://github.com/recompdev/tequila — вариант для NVIDIA/Windows на базе VODKA/LarpCity по заявлению автора. v0.2.0 `94e3ef8` (E-289): авторский замер 33,4 базовых FPS на RTX 4080 SUPER при 3440×1440; независимого парного сравнения нет.
+
+- LarpCity E-291: [v1.4-rc.1](https://github.com/larpcity/larp/releases/tag/v1.4-rc.1) `5bbbfdb6` (AMD `82da929b`) — тестовый кандидат NVIDIA, AMD, Arc и Proton, содержит #6659. Отдельные [NVIDIA](https://github.com/larpcity/larp/issues/6695) и [AMD](https://github.com/larpcity/larp/issues/6669) отчёты о вылетах; Stable 1.3.1 остаётся обычным релизом. Radicle отдельно от GitHub/Forgejo (E-292).

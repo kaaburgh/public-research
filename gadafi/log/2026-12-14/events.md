@@ -24,3 +24,5 @@
 - 10:42 E-289: [Tequila v0.2.0](https://github.com/recompdev/tequila/releases/tag/v0.2.0) — 33,4 базовых FPS на RTX 4080 SUPER по отчёту автора; нет парного сравнения с VODKA.
 - 11:42 E-290: [VODKA 0.7.1, RTX 5070](https://github.com/skuza-oss/vodka/issues/1961) — один ранний сбой подготовки шейдеров после обновления; точной контрольной версии нет.
 - 11:42 E-282 (дополнение): [отдельная просадка RX 6750 XT](https://github.com/VGLALALA/vodka-rdna/issues/112) возникла после покупки предмета, не при смене FSR.
+- 12:39 E-291: [LarpCity v1.4-rc.1](https://github.com/larpcity/larp/releases/tag/v1.4-rc.1) — тестовый кандидат четырёх платформ с исправлением фризов стриминга, но ранние отчёты о вылетах уже есть.
+- 12:39 E-292: [Radicle](https://github.com/larpcity/larp/issues/6704) — по отчёту оператора дополнительное зеркало отстало; GitHub и Forgejo доступны.
