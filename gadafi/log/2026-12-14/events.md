@@ -11,3 +11,4 @@
 - 03:38 E-277: [Neo Test 12](https://github.com/larpcity/larpcity-neo/releases/tag/neo-t12) меняет управление памятью и шейдеры; подтверждённого исправления сбоев AMD пока нет.
 - 04:37 E-278: [VODKA 0.7.0 на RTX 4090/Proton](https://github.com/skuza-oss/vodka/issues/1840) — 98 минут без вылета, но пауза до 767 мс после стартового прогрева.
 - 04:37 E-276 (уточнение): [RX 9060 XT](https://github.com/VGLALALA/vodka-rdna/issues/84) — поздняя потеря устройства на 1.4.1-pre.1, причина не проверена.
+- 05:47 E-279: [larp-amd 21:9 stable 9](https://github.com/Jarvis-69/larp-amd-21x9-custom/releases/tag/amd-4.6.1-stable.9) — RX 6900 XT, 34,8 отрисованных FPS и 25 мин без вылета; длинных пауз меньше, маршруты различались.
