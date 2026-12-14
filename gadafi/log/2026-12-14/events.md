@@ -29,3 +29,5 @@
 - 13:43 E-293: [MiniXS 2.2.0](https://github.com/Androtim/MiniXS/releases/tag/v2.2.0) и [2.2.1](https://github.com/Androtim/MiniXS/releases/tag/v2.2.1) — изменения RT, резидентности и DirectStorage; парного замера точных тегов пока нет.
 - 14:43 E-294: [LarpCity VR 0.9.7](https://github.com/egaliTechnology/larp-vr/releases/tag/v0.9.7) — экспериментальные руки 6DoF, проверка гарнитуры впереди.
 - 14:43 E-291 (уточнение): [переучёт issues](https://github.com/larpcity/larp/issues/6615) LarpCity перед 1.4 RC1, старые закрытия не считать исправлениями.
+- 15:47 E-295: [RX 9070 XT](https://github.com/skuza-oss/vodka/issues/2077) — новые паузы GPU на VODKA 0.7.1; [RX 6800](https://github.com/skuza-oss/vodka/issues/2073) — отдельное снижение FPS относительно более раннего коммита.
+- 15:47 E-277 (уточнение): [Neo Test 12 AMD](https://github.com/larpcity/larpcity-neo/issues/390) — добавлен 20-минутный прогон Series S на RX 6800 XT, данные мощности не подтверждены.

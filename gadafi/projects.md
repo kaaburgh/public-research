@@ -251,3 +251,5 @@
 - MiniXS E-293: [2.2.0 Stable](https://github.com/Androtim/MiniXS/releases/tag/v2.2.0) `3a61c34` и [2.2.1](https://github.com/Androtim/MiniXS/releases/tag/v2.2.1) `4265fff` — новый RT/VRAM-пакет, затем очистка слотов и настройка DirectStorage; независимого повтора точных тегов нет. Отдельный отчёт RX 6750 XT относится к 2.1.2.
 
 - LarpCity VR — https://github.com/egaliTechnology/larp-vr — отдельный Windows/OpenXR форк LarpCity, 0.9.7 `ff3f9ef`: экспериментальные руки 6DoF, тест поз в симуляции, реальная гарнитура ещё не подтверждена (E-294).
+
+- VODKA E-295: [#2077](https://github.com/skuza-oss/vodka/issues/2077) и [#2073](https://github.com/skuza-oss/vodka/issues/2073) — два отчёта Radeon на 0.7.1: новые паузы RX 9070 XT и снижение FPS RX 6800. Разные контроли, общая причина не установлена.
