@@ -9,3 +9,5 @@
 - 02:42 E-276: [vodka-rdna 1.4.1-pre.1](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.4.1-pre.1) — заявлены исправления RT и памяти, на двух RX 9070 XT ещё есть поздние сбои.
 - 03:38 E-269 (уточнение): [AnyKyty RTX 3090](https://github.com/boykopovar/AnyPS5/discussions/27523) — 1,4→2,5 FPS в той же статичной сцене; короткий эксперимент, не 30 минут игры.
 - 03:38 E-277: [Neo Test 12](https://github.com/larpcity/larpcity-neo/releases/tag/neo-t12) меняет управление памятью и шейдеры; подтверждённого исправления сбоев AMD пока нет.
+- 04:37 E-278: [VODKA 0.7.0 на RTX 4090/Proton](https://github.com/skuza-oss/vodka/issues/1840) — 98 минут без вылета, но пауза до 767 мс после стартового прогрева.
+- 04:37 E-276 (уточнение): [RX 9060 XT](https://github.com/VGLALALA/vodka-rdna/issues/84) — поздняя потеря устройства на 1.4.1-pre.1, причина не проверена.

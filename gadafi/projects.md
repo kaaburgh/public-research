@@ -226,3 +226,5 @@
 - vodka-rdna E-276: [1.4.1-pre.1](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.4.1-pre.1) `9cd83d07bdcd`: правки RT-сбоев и памяти; в [#84](https://github.com/VGLALALA/vodka-rdna/issues/84) два RX 9070 XT ещё сообщают о вылетах, в одном случае и с FG выкл.
 - AnyKyty E-269 (уточнение): [RTX 3090](https://github.com/boykopovar/AnyPS5/discussions/27523) — 0,73→0,40 с/кадр в той же сцене с экспериментальными правками; не измерение длительной игры.
 - Neo E-277: [Test 12](https://github.com/larpcity/larpcity-neo/releases/tag/neo-t12) `ff5b25a`, изменения памяти NVIDIA ≤8 ГиБ и совместимости шейдеров Radeon; [короткий отчёт #390](https://github.com/larpcity/larpcity-neo/issues/390) без точной модели, длительности или FPS. Устранение Radeon GPU loss не доказано.
+- VODKA E-278: [#1840](https://github.com/skuza-oss/vodka/issues/1840) — RTX 4090/Proton, 0.7.0: 98 мин без вылета, 57,8 FPS при лимите 60 и паузы до 767 мс в мире после прогрева очереди PSO; не тест 0.7.1.
+- vodka-rdna E-276 (уточнение): [#84](https://github.com/VGLALALA/vodka-rdna/issues/84) — RX 9060 XT также сообщил о поздней потере GPU на точном pre.1; роль FG не доказана.
