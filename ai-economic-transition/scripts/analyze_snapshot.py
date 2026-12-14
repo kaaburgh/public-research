@@ -7,12 +7,8 @@ from pathlib import Path
 from analyze import per_worker
 
 ROOT = Path(__file__).resolve().parents[1]
-FEEDS = ("DE_total", "DE_software", "US_total", "US_software", "unemployment", "employment", "output")
-EURO = {
-    "unemployment": {"freq":"M","s_adj":"SA","age":"TOTAL","sex":"T","unit":"PC_ACT","geo":"DE"},
-    "employment": {"freq":"Q","s_adj":"NSA","unit":"THS_PER","na_item":"EMP_DC","nace_r2":"J","geo":"DE"},
-    "output": {"freq":"Q","s_adj":"NSA","unit":"CLV_PCH_SM","na_item":"B1G","nace_r2":"J","geo":"DE"},
-}
+from series_config import FEEDS, CORE, INDEED, EURO_SPECS, PAIRS, pair_names, quality
+EURO = {k:{a:b for a,b in f.items() if a!='sinceTimePeriod'} for k,(_,f) in EURO_SPECS.items()}
 
 def number(v):
     if isinstance(v, bool) or not isinstance(v, (int,float)) or not math.isfinite(v):
@@ -101,7 +97,7 @@ def quarterly(series):
 
 def summarize(series):
     indeed={}
-    for name in FEEDS[:4]:
+    for name in INDEED:
         s=series.get(name)
         if not s: continue
         t=max(s)
@@ -131,14 +127,41 @@ def compare(current, previous):
         changes[name]={"current_available":False}
     return changes
 
+def comparisons(series):
+    panels={}
+    for key in PAIRS:
+        e,o=pair_names(key)
+        q=quarterly({"employment":series.get(e,{}),"output":series.get(o,{})})
+        h=q["history"]
+        before=[r for r in h if r["period"]<"2023-Q1"]
+        after=[r for r in h if r["period"]>="2023-Q1"]
+        def frequency(rows):
+            return {"n":len(rows),"divergence_count":sum(r["output_up_employment_down"] for r in rows)}
+        panels[key]={"history":h,"streak":q["consecutive_latest_divergence_quarters"],
+                     "pre_2023":frequency(before),"since_2023":frequency(after)}
+    # Compare only common quarters, not individually latest releases.
+    base={r["period"]:r for r in panels["DE_J"]["history"]}
+    contrasts={}
+    for key,p in panels.items():
+        if key=="DE_J":continue
+        rows={r["period"]:r for r in p["history"]}
+        common=sorted(set(base)&set(rows))
+        contrasts[key]={"common_quarters":len(common),"latest":None if not common else {
+            "period":common[-1],"DE_J":base[common[-1]],"comparator":rows[common[-1]],
+            "employment_yoy_gap_pp":base[common[-1]]["employment_yoy_pct"]-rows[common[-1]]["employment_yoy_pct"],
+            "gva_yoy_gap_pp":base[common[-1]]["real_gva_yoy_pct"]-rows[common[-1]]["real_gva_yoy_pct"]}}
+    return {"panels":panels,"contrasts":contrasts,"note":"Descriptive controls, not matched causal estimates; EU aggregate includes Germany."}
+
 def report(path, prior=None):
     m,s=load(path)
     pm,ps=load(prior) if prior else (None,{})
     return {"retrieved_utc":m["retrieved_utc"],"previous_retrieved_utc":pm["retrieved_utc"] if pm else None,
+            "quality":quality(s,date.fromisoformat(m["retrieved_utc"][:4]+"-"+m["retrieved_utc"][4:6]+"-"+m["retrieved_utc"][6:8])) if len(m["retrieved_utc"])>=8 else {},
+            "comparisons":comparisons(s),
             "missing_feeds":sorted(set(FEEDS)-set(s)),"collection_errors":m["errors"],
             "period_counts":{k:len(v) for k,v in s.items()},
             "indicators":summarize(s),"changes_since_previous_snapshot":compare(s,ps) if pm else None,
-            "limitations":["Descriptive, not causal.","Indeed total and sector indices may differ in seasonal adjustment.",
+            "limitations":["Descriptive, not causal.","Indeed series are separately seasonally adjusted; see Hiring Lab methodology.",
                            "No revision inference without a previous snapshot.","ICT is an industry, not a profession."]}
 
 def main():
@@ -156,6 +179,8 @@ def main():
                       "missing_feeds":r["missing_feeds"],"indeed":i["indeed"],"unemployment":i["unemployment"],
                       "latest_ict":i["quarterly_ict"]["history"][-1:] ,
                       "divergence_quarters":i["quarterly_ict"]["consecutive_latest_divergence_quarters"],
+                      "quality_states":{k:v["state"] for k,v in r["quality"].items()},
+                      "comparative_latest":{k:v["latest"] for k,v in r["comparisons"]["contrasts"].items()},
                       "previous_retrieved_utc":r["previous_retrieved_utc"]},indent=2))
 
 if __name__=="__main__":

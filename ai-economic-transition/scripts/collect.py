@@ -12,11 +12,7 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parents[1]
 API = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
 INDEED = "https://raw.githubusercontent.com/hiring-lab/job_postings_tracker/master/"
-EURO = {
-    "unemployment": ("une_rt_m", dict(freq="M", s_adj="SA", age="TOTAL", sex="T", unit="PC_ACT", geo="DE", sinceTimePeriod="2015-01")),
-    "employment": ("namq_10_a10_e", dict(freq="Q", s_adj="NSA", unit="THS_PER", na_item="EMP_DC", nace_r2="J", geo="DE", sinceTimePeriod="2015")),
-    "output": ("namq_10_a10", dict(freq="Q", s_adj="NSA", unit="CLV_PCH_SM", na_item="B1G", nace_r2="J", geo="DE", sinceTimePeriod="2015")),
-}
+from series_config import EURO_SPECS as EURO
 # Output is YoY; employment is a level. Pair only after validating coverage.
 
 def download(url):

@@ -1,4 +1,4 @@
-# Methodology v0.1
+# Methodology v0.2
 
 ## Competing hypotheses
 H1: pandemic overhiring normalization; expect openings and employment to converge toward pre-pandemic trend.
@@ -20,3 +20,5 @@ Record model autonomy benchmark changes separately. Human time horizon at 50% su
 ## Provenance
 Each observation: country, scope, period, metric, value, unit, source_id, vintage (retrieval date), note. Keep source publication date when known and separate it from retrieval date; provisional values can change. Add revised vintages rather than replacing originals. Never splice series with different coverage or seasonal adjustments. Preserve raw snapshots where redistribution is allowed; otherwise keep URL, date and checksum/derived values. FRED live downloads are not historical vintage data. ALFRED is a candidate for historical vintages.
 Next ingestion: BA monthly occupation data and flows, Destatis quarterly GVA and employment, IAB hours, Eurostat labour force survey, US BLS/JOLTS. Validate each source before automation. Start with manual/reviewed commits; scheduled workflow and data retention policy to be implemented after validating endpoints.
+
+See [hypothesis protocol](hypothesis-protocol.md) for discriminating evidence, comparator design and weekly ledger. Freshness budgets are conservative lag thresholds, not exact calendars: 21 days for Indeed, 75 for monthly unemployment, 155 for quarterly national accounts. Explicit quality states flag missing, stale, invalid and gapped data. Shared series_config defines comparable coverage; validate actual release schedules before tightening thresholds. Eurostat and Destatis often share underlying statistics, so agreement is a transcription/definition check, not independent corroboration.

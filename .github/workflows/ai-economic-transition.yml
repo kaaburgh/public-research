@@ -40,7 +40,7 @@ jobs:
           if-no-files-found: error
       - name: Require all core feeds
         run: |
-          python -c 'import json,pathlib,sys; p=max(pathlib.Path("ai-economic-transition/data/snapshots").glob("*/manifest.json")); sys.exit(bool(json.loads(p.read_text())["errors"]))'
+          python ai-economic-transition/scripts/check_quality.py
   collect:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: check
@@ -54,6 +54,11 @@ jobs:
           python-version: '3.11'
       - run: python ai-economic-transition/scripts/collect.py
       - run: python ai-economic-transition/scripts/analyze_snapshot.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: economic-snapshot-scheduled
+          path: ai-economic-transition/data/snapshots/
+          if-no-files-found: error
       - name: Commit snapshots
         run: |
           git config user.name 'github-actions[bot]'
@@ -63,4 +68,4 @@ jobs:
           git push origin HEAD:main
       - name: Flag partial collection
         run: |
-          python -c 'import json,pathlib,sys; p=max(pathlib.Path("ai-economic-transition/data/snapshots").glob("*/manifest.json")); sys.exit(bool(json.loads(p.read_text())["errors"]))'
+          python ai-economic-transition/scripts/check_quality.py
