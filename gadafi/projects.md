@@ -234,3 +234,6 @@
 - LarpCity E-280: [#6643](https://github.com/larpcity/larp/issues/6643) — RTX 4090/Windows, 1.3.1 NVIDIA `01a5913`, 316 минут в мире без вылета, 39,7 базовых FPS; профиль heap 2048 МиБ, контрольного теста нет.
 - LarpCity E-281: [#6646](https://github.com/larpcity/larp/issues/6646) — RX 7900 XT, четыре однотипных GPU page fault на сборках поверх `eab552e`, чистый main не проверен.
 - vodka-rdna E-282: [#107](https://github.com/VGLALALA/vodka-rdna/issues/107) — RX 6750 XT, 1.4.1-pre.1, ~6 базовых FPS после смены режима FSR до рестарта, причина не проверена.
+
+- LarpCity E-283: [#6659](https://github.com/larpcity/larp/pull/6659) слит в main; head `d544034b`, парный RTX 3070 тест двух маршрутов против `7ad8040`: 11→0 и 2→0 пауз >0,5 с, независимого повтора нет.
+- vodka-rdna E-284: [1.4.1-pre.2](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.4.1-pre.2) `20b03d55a2f4`: правки RDNA 2/3 и FSR/FG, диагностика; исправление E-276/E-282 на точном теге не подтверждено.

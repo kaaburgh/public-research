@@ -15,3 +15,5 @@
 - 06:41 E-280: [LarpCity Stable RTX 4090](https://github.com/larpcity/larp/issues/6643) — 316 минут в мире, 39,7 базовых FPS в среднем, без вылета; роль shader heap не изолирована.
 - 06:41 E-281: [RX 7900 XT](https://github.com/larpcity/larp/issues/6646) — четыре GPU page fault на двух локальных сборках, не подтверждено на чистом main.
 - 06:41 E-282: [RX 6750 XT](https://github.com/VGLALALA/vodka-rdna/issues/107) — смена режима FSR на vodka-rdna pre.1 роняла FPS до ~6 до рестарта.
+- 07:38 E-283: [LarpCity #6659](https://github.com/larpcity/larp/pull/6659) — на RTX 3070 в точном PR 11→0 пауз >0,5 с на первом маршруте; слито в main.
+- 07:38 E-284: [vodka-rdna 1.4.1-pre.2](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.4.1-pre.2) — правки RDNA 2/3 и FSR, проверок исходных сбоев пока нет.
