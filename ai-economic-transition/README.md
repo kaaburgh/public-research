@@ -10,6 +10,7 @@ cd ai-economic-transition
 python -m unittest discover -s tests
 python scripts/analyze.py
 python scripts/collect.py
+python scripts/analyze_snapshot.py
 ```
 Live collection uses current UTC time; historical vintage retrieval is not implemented. The notebook uses the same analysis module. Open it with Jupyter from this directory.
 
@@ -22,3 +23,5 @@ Live collection uses current UTC time; historical vintage retrieval is not imple
 - findings/2026-12-14.md: initial evidence and limits.
 
 No private information. Preserve release/vintage history; no silent overwrites. See operations.md for scheduled collection, limits and activation after merge.
+
+The scheduled pipeline analyzes the collected snapshot, not the manual baseline. Each snapshot contains analysis.json; on first run revisions are unavailable. The original analyze.py remains a baseline check.
