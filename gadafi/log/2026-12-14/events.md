@@ -17,3 +17,5 @@
 - 06:41 E-282: [RX 6750 XT](https://github.com/VGLALALA/vodka-rdna/issues/107) — смена режима FSR на vodka-rdna pre.1 роняла FPS до ~6 до рестарта.
 - 07:38 E-283: [LarpCity #6659](https://github.com/larpcity/larp/pull/6659) — на RTX 3070 в точном PR 11→0 пауз >0,5 с на первом маршруте; слито в main.
 - 07:38 E-284: [vodka-rdna 1.4.1-pre.2](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.4.1-pre.2) — правки RDNA 2/3 и FSR, проверок исходных сбоев пока нет.
+- 08:47 E-285: [LarpCity #6667](https://github.com/larpcity/larp/issues/6667) — 21,87→23,15 FPS в одной сцене RTX 3070/Proton; патч экспериментальный.
+- 08:47 E-286: [Port Gellhorn 0.13.1](https://github.com/luannzin/port-gellhorn/releases/tag/v0.13.1) — динамический лимит текстур для карт 8 ГБ, повтор на исходной RX 7600/Win11 не подтверждён.

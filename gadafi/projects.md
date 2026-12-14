@@ -237,3 +237,6 @@
 
 - LarpCity E-283: [#6659](https://github.com/larpcity/larp/pull/6659) слит в main; head `d544034b`, парный RTX 3070 тест двух маршрутов против `7ad8040`: 11→0 и 2→0 пауз >0,5 с, независимого повтора нет.
 - vodka-rdna E-284: [1.4.1-pre.2](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.4.1-pre.2) `20b03d55a2f4`: правки RDNA 2/3 и FSR/FG, диагностика; исправление E-276/E-282 на точном теге не подтверждено.
+
+- LarpCity E-285: [#6667](https://github.com/larpcity/larp/issues/6667) — эксперимент обработки legacy multiply на RTX 3070/Proton, +5,9% в одной сцене, особые значения и другие драйверы требуют проверки; не слит.
+- Port Gellhorn — https://github.com/luannzin/port-gellhorn — активный Xbox/Windows вариант. 0.13.1 `fc1aaca` меняет бюджет текстур для 8 ГБ (E-286); точное происхождение двигателя здесь не проверено. Тест 0.12.2 на RX 7600/Win11 подтверждает запуск миссий и просадки, исправление на том же ПК не подтверждено.
