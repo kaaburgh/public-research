@@ -15,10 +15,9 @@ INDEED = "https://raw.githubusercontent.com/hiring-lab/job_postings_tracker/mast
 EURO = {
     "unemployment": ("une_rt_m", dict(freq="M", s_adj="SA", age="Y15-74", sex="T", unit="PC_ACT", geo="DE", sinceTimePeriod="2015")),
     "employment": ("namq_10_a10_e", dict(freq="Q", s_adj="NSA", unit="THS_PER", na_item="EMP_DC", nace_r2="J", geo="DE", sinceTimePeriod="2015")),
-    "output": ("namq_10_a10", dict(freq="Q", s_adj="NSA", unit="CLV_PCH_PRE", na_item="B1G", nace_r2="J", geo="DE", sinceTimePeriod="2015")),
+    "output": ("namq_10_a10", dict(freq="Q", s_adj="NSA", unit="CLV_PCH_SM", na_item="B1G", nace_r2="J", geo="DE", sinceTimePeriod="2015")),
 }
-# Output quarter-on-previous-quarter change is not used for YoY pairing.
-# Collect separately until the appropriate volume-level series is validated.
+# Output is YoY; employment is a level. Pair only after validating coverage.
 
 def download(url):
     with urlopen(Request(url, headers={"User-Agent":"public-research/1.0"}), timeout=90) as response:
@@ -32,7 +31,7 @@ def parse_indeed(raw, country, sector):
         raise ValueError("Indeed schema changed")
     rows = {}
     for r in reader:
-        if r["jobcountry"].upper() != country or r["variable"].strip().lower() != "total":
+        if r["jobcountry"].upper() != country or r["variable"].strip().lower() not in {"total", "total postings"}:
             continue
         if sector and r["display_name"].strip().casefold() != "software development":
             continue
