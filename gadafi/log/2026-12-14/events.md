@@ -40,3 +40,4 @@
 - 19:47 E-269 (уточнение): [AnyKyty](https://github.com/boykopovar/AnyPS5/discussions/27523) — 3,1 FPS в статике на RTX 3090; отдельно два получасовых сеанса в движении без потери GPU.
 - 20:44 E-296/E-299 (уточнение): [RTX 4080 SUPER](https://github.com/skuza-oss/vodka/issues/2249) — артефакты на 0.7.2 оставались без RR и FG; нет повтора 0.7.3.
 - 21:42 E-301: [RTX 4080 SUPER](https://github.com/skuza-oss/vodka/issues/2381) — тёплый 0.7.1→0.7.3 26,5→27,9 мс на том же маршруте. [RTX 5070 Ti](https://github.com/skuza-oss/vodka/issues/2371) — пики почти 100 мс на 0.7.3 с FG 2×, без парной базы.
+- 22:47 E-302: [Darner .12.14.02](https://git.gtahub.st/TrustNo1/Darner/releases) — заявлен обход раннего вылета RX 9000 и восстановлен пул стриминга на 8 ГБ; независимого повтора нет.
