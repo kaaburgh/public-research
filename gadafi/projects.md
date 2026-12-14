@@ -230,3 +230,7 @@
 - vodka-rdna E-276 (уточнение): [#84](https://github.com/VGLALALA/vodka-rdna/issues/84) — RX 9060 XT также сообщил о поздней потере GPU на точном pre.1; роль FG не доказана.
 
 - Jarvis-69/larp-amd-21x9-custom — https://github.com/Jarvis-69/larp-amd-21x9-custom — активный Xbox/Windows форк larp-amd 4.6.1 для RX 6000 и 21:9; stable 9 `8def576c32770fd7c395c84879638eca40d74e06` (E-279). Автор на RX 6900 XT: 25 мин в мире при 3440×1440, 34,8 отрисованных FPS среднее, одна пауза >100 мс; разный маршрут с stable 8, независимого сравнения нет, дефекты воды/теней остаются.
+
+- LarpCity E-280: [#6643](https://github.com/larpcity/larp/issues/6643) — RTX 4090/Windows, 1.3.1 NVIDIA `01a5913`, 316 минут в мире без вылета, 39,7 базовых FPS; профиль heap 2048 МиБ, контрольного теста нет.
+- LarpCity E-281: [#6646](https://github.com/larpcity/larp/issues/6646) — RX 7900 XT, четыре однотипных GPU page fault на сборках поверх `eab552e`, чистый main не проверен.
+- vodka-rdna E-282: [#107](https://github.com/VGLALALA/vodka-rdna/issues/107) — RX 6750 XT, 1.4.1-pre.1, ~6 базовых FPS после смены режима FSR до рестарта, причина не проверена.
