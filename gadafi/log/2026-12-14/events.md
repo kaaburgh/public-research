@@ -26,3 +26,4 @@
 - 11:42 E-282 (дополнение): [отдельная просадка RX 6750 XT](https://github.com/VGLALALA/vodka-rdna/issues/112) возникла после покупки предмета, не при смене FSR.
 - 12:39 E-291: [LarpCity v1.4-rc.1](https://github.com/larpcity/larp/releases/tag/v1.4-rc.1) — тестовый кандидат четырёх платформ с исправлением фризов стриминга, но ранние отчёты о вылетах уже есть.
 - 12:39 E-292: [Radicle](https://github.com/larpcity/larp/issues/6704) — по отчёту оператора дополнительное зеркало отстало; GitHub и Forgejo доступны.
+- 13:43 E-293: [MiniXS 2.2.0](https://github.com/Androtim/MiniXS/releases/tag/v2.2.0) и [2.2.1](https://github.com/Androtim/MiniXS/releases/tag/v2.2.1) — изменения RT, резидентности и DirectStorage; парного замера точных тегов пока нет.

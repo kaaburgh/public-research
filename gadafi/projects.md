@@ -247,3 +247,5 @@
 - Tequila — https://github.com/recompdev/tequila — вариант для NVIDIA/Windows на базе VODKA/LarpCity по заявлению автора. v0.2.0 `94e3ef8` (E-289): авторский замер 33,4 базовых FPS на RTX 4080 SUPER при 3440×1440; независимого парного сравнения нет.
 
 - LarpCity E-291: [v1.4-rc.1](https://github.com/larpcity/larp/releases/tag/v1.4-rc.1) `5bbbfdb6` (AMD `82da929b`) — тестовый кандидат NVIDIA, AMD, Arc и Proton, содержит #6659. Отдельные [NVIDIA](https://github.com/larpcity/larp/issues/6695) и [AMD](https://github.com/larpcity/larp/issues/6669) отчёты о вылетах; Stable 1.3.1 остаётся обычным релизом. Radicle отдельно от GitHub/Forgejo (E-292).
+
+- MiniXS E-293: [2.2.0 Stable](https://github.com/Androtim/MiniXS/releases/tag/v2.2.0) `3a61c34` и [2.2.1](https://github.com/Androtim/MiniXS/releases/tag/v2.2.1) `4265fff` — новый RT/VRAM-пакет, затем очистка слотов и настройка DirectStorage; независимого повтора точных тегов нет. Отдельный отчёт RX 6750 XT относится к 2.1.2.
