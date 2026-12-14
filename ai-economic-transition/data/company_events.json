@@ -1,0 +1,46 @@
+{
+  "as_of": "2026-12-14",
+  "events": [
+    {
+      "company": "Mercedes-Benz",
+      "country": "DE",
+      "period": "2025-04/2026-03",
+      "kind": "voluntary_exit",
+      "stage": "reported_departures",
+      "count": 5500,
+      "source_id": "MB_EXIT",
+      "evidence": "media_report",
+      "note": "Reported departures, not necessarily registered unemployment."
+    },
+    {
+      "company": "Mercedes-Benz",
+      "country": "DE",
+      "period": "2025",
+      "kind": "severance_spending",
+      "amount_eur": 1600000000,
+      "source_id": "MB_COST",
+      "evidence": "media_report",
+      "note": "Do not divide by departures without matching scope and period."
+    },
+    {
+      "company": "Mercedes-Benz",
+      "country": "DE",
+      "period": "2026-Q1/Q3",
+      "kind": "severance_spending",
+      "amount_eur": 405000000,
+      "source_id": "MB_COST",
+      "evidence": "media_report"
+    },
+    {
+      "company": "Volkswagen",
+      "country": "DE",
+      "period": "2026-12",
+      "kind": "mixed_exit_mechanisms",
+      "stage": "reported",
+      "count": null,
+      "source_id": "VW_EXIT",
+      "evidence": "media_report",
+      "note": "Altersteilzeit, regular retirement and natural attrition reported as major mechanisms; quantitative breakdown pending."
+    }
+  ]
+}
