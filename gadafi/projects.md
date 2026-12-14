@@ -253,3 +253,5 @@
 - LarpCity VR — https://github.com/egaliTechnology/larp-vr — отдельный Windows/OpenXR форк LarpCity, 0.9.7 `ff3f9ef`: экспериментальные руки 6DoF, тест поз в симуляции, реальная гарнитура ещё не подтверждена (E-294).
 
 - VODKA E-295: [#2077](https://github.com/skuza-oss/vodka/issues/2077) и [#2073](https://github.com/skuza-oss/vodka/issues/2073) — два отчёта Radeon на 0.7.1: новые паузы RX 9070 XT и снижение FPS RX 6800. Разные контроли, общая причина не установлена.
+
+- VODKA E-296: [0.7.2](https://github.com/skuza-oss/vodka/releases/tag/v0.7.2) `eeb86ae` — прямые привязки шейдеров, изменения стриминга и RT. На RTX 3070 автор замерил предварительные +8,4–13,2% в прологе; совпадение рендера не подтверждено, пиковая RAM заметно выше. Независимого парного теста и подтверждения исправления Radeon E-295 нет.

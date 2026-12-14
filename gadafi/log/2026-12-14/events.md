@@ -31,3 +31,4 @@
 - 14:43 E-291 (уточнение): [переучёт issues](https://github.com/larpcity/larp/issues/6615) LarpCity перед 1.4 RC1, старые закрытия не считать исправлениями.
 - 15:47 E-295: [RX 9070 XT](https://github.com/skuza-oss/vodka/issues/2077) — новые паузы GPU на VODKA 0.7.1; [RX 6800](https://github.com/skuza-oss/vodka/issues/2073) — отдельное снижение FPS относительно более раннего коммита.
 - 15:47 E-277 (уточнение): [Neo Test 12 AMD](https://github.com/larpcity/larpcity-neo/issues/390) — добавлен 20-минутный прогон Series S на RX 6800 XT, данные мощности не подтверждены.
+- 16:40 E-296: [VODKA 0.7.2](https://github.com/skuza-oss/vodka/releases/tag/v0.7.2) — прямые привязки и правки RT/памяти; авторский тест RTX 3070 показал +8–13% FPS с непроверенной эквивалентностью рендера и ростом пиковой RAM.
