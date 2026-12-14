@@ -27,3 +27,5 @@
 - 12:39 E-291: [LarpCity v1.4-rc.1](https://github.com/larpcity/larp/releases/tag/v1.4-rc.1) — тестовый кандидат четырёх платформ с исправлением фризов стриминга, но ранние отчёты о вылетах уже есть.
 - 12:39 E-292: [Radicle](https://github.com/larpcity/larp/issues/6704) — по отчёту оператора дополнительное зеркало отстало; GitHub и Forgejo доступны.
 - 13:43 E-293: [MiniXS 2.2.0](https://github.com/Androtim/MiniXS/releases/tag/v2.2.0) и [2.2.1](https://github.com/Androtim/MiniXS/releases/tag/v2.2.1) — изменения RT, резидентности и DirectStorage; парного замера точных тегов пока нет.
+- 14:43 E-294: [LarpCity VR 0.9.7](https://github.com/egaliTechnology/larp-vr/releases/tag/v0.9.7) — экспериментальные руки 6DoF, проверка гарнитуры впереди.
+- 14:43 E-291 (уточнение): [переучёт issues](https://github.com/larpcity/larp/issues/6615) LarpCity перед 1.4 RC1, старые закрытия не считать исправлениями.
