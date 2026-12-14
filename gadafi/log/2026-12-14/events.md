@@ -22,3 +22,5 @@
 - 09:39 E-287: [Neo Test 12 на RTX 5070 Ti](https://github.com/larpcity/larpcity-neo/issues/392) — медиана 28,2 FPS без FG, тёплый старт ~40 с; тени мерцают и есть паузы ~1,1 с. [Отдельный вылет RX 9070 XT](https://github.com/larpcity/larpcity-neo/issues/393) ещё не локализован.
 - 10:42 E-288: [LarpCity #2593](https://github.com/larpcity/larp/pull/2593) — обход одной сигнатуры COPY queue на AMD/Windows, PR открыт, точный новый head не проверен на исходной машине.
 - 10:42 E-289: [Tequila v0.2.0](https://github.com/recompdev/tequila/releases/tag/v0.2.0) — 33,4 базовых FPS на RTX 4080 SUPER по отчёту автора; нет парного сравнения с VODKA.
+- 11:42 E-290: [VODKA 0.7.1, RTX 5070](https://github.com/skuza-oss/vodka/issues/1961) — один ранний сбой подготовки шейдеров после обновления; точной контрольной версии нет.
+- 11:42 E-282 (дополнение): [отдельная просадка RX 6750 XT](https://github.com/VGLALALA/vodka-rdna/issues/112) возникла после покупки предмета, не при смене FSR.
