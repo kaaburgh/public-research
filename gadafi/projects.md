@@ -224,3 +224,5 @@
 - LarpCity E-274: [#6585](https://github.com/larpcity/larp/issues/6585) — RX 9070 GRE/1.3.1 AMD повторяет потерю GPU в одном месте миссии, проверялся тёплый кэш; причина не установлена.
 - VODKA E-275: [0.7.1](https://git.gtahub.st/skuza/vodka/releases/tag/v0.7.1) `0585b40`: экспериментальный Linux-лаунчер, подготовка шейдеров, частицы и вода; нет парных замеров стабильной сборки.
 - vodka-rdna E-276: [1.4.1-pre.1](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.4.1-pre.1) `9cd83d07bdcd`: правки RT-сбоев и памяти; в [#84](https://github.com/VGLALALA/vodka-rdna/issues/84) два RX 9070 XT ещё сообщают о вылетах, в одном случае и с FG выкл.
+- AnyKyty E-269 (уточнение): [RTX 3090](https://github.com/boykopovar/AnyPS5/discussions/27523) — 0,73→0,40 с/кадр в той же сцене с экспериментальными правками; не измерение длительной игры.
+- Neo E-277: [Test 12](https://github.com/larpcity/larpcity-neo/releases/tag/neo-t12) `ff5b25a`, изменения памяти NVIDIA ≤8 ГиБ и совместимости шейдеров Radeon; [короткий отчёт #390](https://github.com/larpcity/larpcity-neo/issues/390) без точной модели, длительности или FPS. Устранение Radeon GPU loss не доказано.

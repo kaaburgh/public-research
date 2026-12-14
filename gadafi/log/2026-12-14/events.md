@@ -7,3 +7,5 @@
 - 01:44 E-274: [LarpCity RX 9070 GRE](https://github.com/larpcity/larp/issues/6585) — повторяемый сбой в одной точке миссии, снизить нагрузку недостаточно; причина не установлена.
 - 02:42 E-275: [VODKA 0.7.1](https://git.gtahub.st/skuza/vodka/releases/tag/v0.7.1) — частицы, стриминг, экспериментальный Linux-лаунчер, независимых замеров нет.
 - 02:42 E-276: [vodka-rdna 1.4.1-pre.1](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.4.1-pre.1) — заявлены исправления RT и памяти, на двух RX 9070 XT ещё есть поздние сбои.
+- 03:38 E-269 (уточнение): [AnyKyty RTX 3090](https://github.com/boykopovar/AnyPS5/discussions/27523) — 1,4→2,5 FPS в той же статичной сцене; короткий эксперимент, не 30 минут игры.
+- 03:38 E-277: [Neo Test 12](https://github.com/larpcity/larpcity-neo/releases/tag/neo-t12) меняет управление памятью и шейдеры; подтверждённого исправления сбоев AMD пока нет.
