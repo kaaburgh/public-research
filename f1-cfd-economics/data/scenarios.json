@@ -1,0 +1,83 @@
+{
+  "as_of": "2026-12-14",
+  "regulation": {
+    "base_auh_per_period": 6000000,
+    "periods_per_year": 6,
+    "base_geometries_per_period": 2000,
+    "champion_multiplier": 0.7,
+    "tail_multiplier": 1.15,
+    "tdp_cap_kw": 125,
+    "accelerator_weight": 1,
+    "source": "S02; check future revisions and TDPL"
+  },
+  "assumptions": {
+    "clock_ghz": [
+      2.4,
+      3
+    ],
+    "cpu_rate_usd_core_h": [
+      0.01,
+      0.03,
+      0.044,
+      0.1,
+      0.14
+    ],
+    "gpu_host_cpu_tdp_kw": 0.5,
+    "annual_hours": 8760,
+    "utilization": [
+      0.5,
+      0.8,
+      1
+    ],
+    "illustrative_cost_cap_gbp": 170000000,
+    "illustrative_cost_cap_usd": 215000000,
+    "teams": 11,
+    "attributable_fraction": null
+  },
+  "team_solver_scenarios": [
+    {
+      "name": "small",
+      "fte": 2,
+      "loaded_gbp_per_fte": 80000,
+      "test_compute_gbp": 30000,
+      "external_gbp": 30000
+    },
+    {
+      "name": "developed",
+      "fte": 5,
+      "loaded_gbp_per_fte": 105000,
+      "test_compute_gbp": 100000,
+      "external_gbp": 100000
+    },
+    {
+      "name": "hpc_leader",
+      "fte": 10,
+      "loaded_gbp_per_fte": 130000,
+      "test_compute_gbp": 200000,
+      "external_gbp": 300000
+    }
+  ],
+  "cfd_budget_gbp": {
+    "operations_personnel": [
+      1000000,
+      2000000,
+      3000000
+    ],
+    "methodology_personnel": [
+      600000,
+      1200000,
+      1800000
+    ],
+    "hpc": [
+      400000,
+      1000000,
+      1600000
+    ],
+    "licenses_external": [
+      200000,
+      700000,
+      1200000
+    ]
+  },
+  "status": "All monetary inputs and staffing estimates are scenarios unless explicitly sourced; no distribution or confidence interval implied."
+}

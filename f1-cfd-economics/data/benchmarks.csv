@@ -1,0 +1,5 @@
+id,cpu_cores,cpu_sockets,gpus,gpu_model,memory_gib_or_gb,memory_unit,time_2025_s,time_2026_s,device_tdp_kw,host_cpu_tdp_kw,rate_usd_per_unit_h,rate_unit,timing_source,tdp_source,rate_source
+cpu128,128,4,0,none,502,GiB_RAM,18817,18587,1,0,0.044,physical_core,S01,S12_pending,S09_scenario
+cpu512,512,16,0,none,2008,GiB_RAM,4850,4798,4,0,0.044,physical_core,S01,S12_pending,S09_scenario
+h100x4,0,0,4,H100_PCIe,320,GB_VRAM,1967,1755,1.4,0.5,3.79,GPU,S01,S11_assumed,S07
+h200x4,0,0,4,H200_NVL,564,GB_VRAM,1852,1652,2.4,0.5,3.95,GPU,S01,S06,S_pending_scenario
