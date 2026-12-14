@@ -222,3 +222,5 @@
 - LarpCity E-272: [#6581](https://github.com/larpcity/larp/issues/6581) — ~3,6 мс GPU на обнуление текстур в локальном тесте RTX 3060/Proton; отключение диагностическое, замена ещё не проверена.
 - VODKA E-273: [#1704](https://github.com/skuza-oss/vodka/issues/1704) — периодические паузы RTX 5080/0.7.0; исчезли у автора после чистой 0.6.3, контролируемого повтора нет.
 - LarpCity E-274: [#6585](https://github.com/larpcity/larp/issues/6585) — RX 9070 GRE/1.3.1 AMD повторяет потерю GPU в одном месте миссии, проверялся тёплый кэш; причина не установлена.
+- VODKA E-275: [0.7.1](https://git.gtahub.st/skuza/vodka/releases/tag/v0.7.1) `0585b40`: экспериментальный Linux-лаунчер, подготовка шейдеров, частицы и вода; нет парных замеров стабильной сборки.
+- vodka-rdna E-276: [1.4.1-pre.1](https://github.com/VGLALALA/vodka-rdna/releases/tag/v1.4.1-pre.1) `9cd83d07bdcd`: правки RT-сбоев и памяти; в [#84](https://github.com/VGLALALA/vodka-rdna/issues/84) два RX 9070 XT ещё сообщают о вылетах, в одном случае и с FG выкл.
