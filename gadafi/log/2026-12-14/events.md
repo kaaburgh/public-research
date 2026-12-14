@@ -38,3 +38,4 @@
 - 19:47 E-299: [VODKA 0.7.3](https://github.com/skuza-oss/vodka/releases/tag/v0.7.3) — исправление плиток RTX 40 по релизным заметкам; кэш 0.7.2 остаётся.
 - 19:47 E-300: [Darner .12.14.01](https://git.gtahub.st/TrustNo1/Darner/releases) — Upscaler Off на поддерживаемых режимах теперь меняет фактическое разрешение до нативного.
 - 19:47 E-269 (уточнение): [AnyKyty](https://github.com/boykopovar/AnyPS5/discussions/27523) — 3,1 FPS в статике на RTX 3090; отдельно два получасовых сеанса в движении без потери GPU.
+- 20:44 E-296/E-299 (уточнение): [RTX 4080 SUPER](https://github.com/skuza-oss/vodka/issues/2249) — артефакты на 0.7.2 оставались без RR и FG; нет повтора 0.7.3.
