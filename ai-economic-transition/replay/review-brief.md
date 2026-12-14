@@ -1,0 +1,5 @@
+# Review brief — independent methodological critique
+
+Review experiment-plan.md as a proposed design, not an implementation. Assume no known correct answer about the 2026 AI/economy relationship. Identify where the design could mislead even with perfect code, especially hindsight in model weights and corpus, historical-vintage integrity, comparability of arms, judge bias, overengineering and cost. Check that a non-specialist owner can make a defensible go/no-go decision without certifying scientific validity. Challenge whether the proposed minimal pilot actually tests the important properties. Suggest the smallest adequate alternative.
+
+Return findings grouped as blockers before pilot, material improvements, and optional extensions. For each provide location, mechanism of failure, concrete counterexample or test, and a proportional fix. State uncertainties and what requires specialist review. Do not assume the present methodology or any economic hypothesis is correct. Do not implement changes, run the full experiment, or merge. No reviewer assignment implied.
