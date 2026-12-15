@@ -40,3 +40,6 @@
 
 - 19:43 E-335: [VODKA 0.7.5](https://github.com/skuza-oss/vodka/issues/2897) — зависание очереди RTX 4090 после ~3 ч; лог показывает 14 незавершённых отправок.
 - 19:43 E-336: [Darner под Proton](https://git.gtahub.st/TrustNo1/Darner/issues/1106) — автор измерил 1,74 ГБ кэша NVIDIA после preload; строгого A/B запуска нет.
+
+- 20:43 E-337: [VODKA #3027](https://github.com/skuza-oss/vodka/issues/3027) — на RTX 5070 зарегистрирован интервал ~6,7 с при быстрой езде, без парного контроля.
+- 20:43 E-338: [VODKA #3054](https://github.com/skuza-oss/vodka/issues/3054) — на RTX 3080 медиана host FPS 24,9→20,55 в разных частях одной сессии, росло потребление VRAM.
