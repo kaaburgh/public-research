@@ -10,3 +10,5 @@
 - 03:41 E-304 (уточнение): [вторая RTX 4050 Laptop](https://github.com/skuza-oss/vodka/issues/2501) — на 0.7.3 16,8 базовых FPS и пропадание объектов при езде; причина не установлена.
 - 04:43 E-312: [Neo Test 13](https://github.com/larpcity/larpcity-neo/releases/tag/neo-t13) — устранена часть повторной работы с дескрипторами; первый [отчёт RX 6800 XT](https://github.com/larpcity/larpcity-neo/issues/461) сообщает о фризах, не контроль Test 12/13.
 - 05:41 E-313: [Darner](https://git.gtahub.st/TrustNo1/Darner/pulls/1087) — в авторском A/B правка убрала тёмные следы за движущимися объектами при RT off в сумерках; отдельный случай от E-308.
+- 06:46 E-314: [LarpCity RTX 4070](https://github.com/larpcity/larp/issues/6874) — экспериментальная передача данных шейдерам сократила кадр на 6,31 мс по авторскому A/B.
+- 06:46 E-315: [LarpCity RX 6700 XT/Proton](https://github.com/larpcity/larp/issues/6840) — 70→20 с до мира при выключении удержания PSO в одном сравнении.

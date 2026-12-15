@@ -285,3 +285,6 @@
 - LarpCity Neo E-312: [Test 13](https://github.com/larpcity/larpcity-neo/releases/tag/neo-t13) `1789769` — работа с дескрипторами, настройки кэша и аудио, изменения AMD. [RX 6800 XT](https://github.com/larpcity/larpcity-neo/issues/461): ~20 мин с фризами; нет чистого сравнения Test 12/13.
 
 - Darner E-313: [#1086](https://git.gtahub.st/TrustNo1/Darner/issues/1086) и [#1087](https://git.gtahub.st/TrustNo1/Darner/pulls/1087) — тёмные остаточные контуры в сумерках с RT off; A/B автора на RTX 3070 Ti, не релизное подтверждение.
+
+- LarpCity E-314: [#6874](https://github.com/larpcity/larp/issues/6874) — две экспериментальные ветки с изменённой передачей данных шейдерам, −6,31 мс кадра в парных тестах RTX 4070; не релиз.
+- LarpCity E-315: [#6840](https://github.com/larpcity/larp/issues/6840) — RX 6700 XT/Proton, 70→20 с до мира с отключённым удержанием PSO на том же модифицированном бинарнике; один прогон выкл.
