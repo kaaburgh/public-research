@@ -1,12 +1,13 @@
-# Review brief — independent methodological critique
+# Review brief — independent critique of point-in-time replay v0.4
 
-Review [experiment-plan.md](experiment-plan.md) as a proposed design, not an implementation. The research question is open; assume no known correct answer about the 2026 AI/economy relationship. Identify where the design could mislead even with perfect code. The goal is a useful, economical research workflow for prospective observation, not proving a particular economic narrative.
+Review experiment-plan.md and review-response.md as a design proposal, not an implementation. The prior v0.3 review identified arm-confound, no-noise-floor, designer-hindsight, rubric/baseline and pilot-exercise blockers; v0.4 claims to address them. Check whether the revisions actually do so, and identify any new contradictions or overengineering.
 
-Priorities:
-- Do A/B/C isolate useful differences? Could the shared report contract or ordinary retained notes erase the contrast? Is the revised B-start adaptive arm the right comparison?
-- Can the as-of corpus and runner leak later information through vintages, archives, metadata, rankings, summaries, model weights or judge context? Are claims and limitations proportionate?
-- Could the rubric reward verbosity or procedure rather than evidence and insight? Can the proposed judge checks, matched comparisons and uncertainty reporting catch that? Challenge selection bias, serial dependence and any implication of causal identification.
-- Does the six-week pilot test the important properties without requiring a positive economic result? Is there a smaller adequate design, and which unresolved P0 facts genuinely block it?
-- Can a non-specialist owner make a responsible go/no-go decision without certifying scientific validity? Check cost, reproducibility, failure handling and transfer to the live workflow.
+Focus especially on:
+- Whether A, B, B′ and C now measure interpretable differences; whether the shared state and common output contract still leak procedure; whether one B′ replicate is useful enough for its cost.
+- Whether the outcome-independent broad panel and generic calculations genuinely reduce hindsight, and whether excluding the existing bespoke analyzer makes the experiment answer a useful question.
+- Whether D0, the single rubric, neutral claim rendering, judge evidence bundle, calibration cases and arm-guessing test reduce evaluation bias without rewarding verbosity or merely safe non-answers.
+- Whether the six-week operational pilot plus compaction sidecars and revision fixtures exercise the required mechanisms; whether the 12–16 checkpoint futility rule is defensible.
+- Whether model/provider date context, source availability, vintage integrity, search indexes and legal constraints are handled realistically.
+- Whether the stated transfer to the 2027 live workflow is testable and whether the owner go/no-go checklist is usable by a non-specialist.
 
-Return findings grouped as blockers before pilot, material improvements, and optional extensions. For each provide location, mechanism of failure, concrete counterexample or test, and a proportional fix. Distinguish objections to the design from facts that need source/model feasibility checks at P0. Identify what would require specialist review; state uncertainties. Do not assume the present methodology or any economic hypothesis is correct. Do not implement changes, run the experiment, or merge. No reviewer assignment implied.
+Return findings grouped as blockers before pilot, material improvements, and optional extensions. For each, provide the exact section, failure mechanism, concrete counterexample/test and proportional fix. Distinguish design defects from P0 facts that require external verification. State where specialist review is essential. Do not assume a correct economic conclusion. Do not implement, run, or merge anything.
