@@ -46,3 +46,6 @@
 
 - 21:38 E-339: [VODKA #3068](https://github.com/skuza-oss/vodka/issues/3068) — RX 6600M: 4/4 потери GPU на входе в мир в 0.7.5, 17+ минут на 0.7.0.
 - 21:38 E-340: [VODKA #3073](https://github.com/skuza-oss/vodka/issues/3073) — на ноутбуке с 16 ГБ старт ограничил компиляцию одним потоком; сравнение объёма RAM смешивает разные метрики.
+
+- 22:41 E-341: [VODKA #3087](https://github.com/skuza-oss/vodka/issues/3087) — RTX 4060 Ti 8 ГБ: 122 мин без вылета при периодическом превышении бюджета GPU.
+- 22:41 E-342: [Darner #1115](https://git.gtahub.st/TrustNo1/Darner/issues/1115) — ночное мерцание без RT и первый тест частичной правки на локальной сборке.
