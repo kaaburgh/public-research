@@ -49,3 +49,5 @@ The review itself did not verify candidate external archives or measure model la
 - The judge bundle includes the prior checkpoint ledger as well as the current evidence delta; this supports a fair update-discipline assessment. D0 is compared on descriptive coverage, correctness, timeliness and cost, not on inference dimensions it does not attempt.
 - The interim futility rule now defines its descriptive noise envelope (90th percentile of B–B′ absolute paired differences) and explicitly handles a degenerate zero-variation replicate. This is not a significance test.
 - Comparator candidates and the distinction between EU27 and an independent control are explicit.
+
+- The inference-calibration anchor now explicitly scores substantive proportionality, not checklist compliance or the mere number of rival explanations, avoiding a rubric that mechanically rewards B's prescribed format.

@@ -133,7 +133,7 @@ Four dimensions use the same anchored scale:
 
 Dimensions:
 1. Factual and numerical grounding: source identity, timestamp, series definition, units, arithmetic and whether cited records actually support the claim.
-2. Inference calibration: distinction between observation and inference, proportionality of conclusions, plausible alternatives and causal humility.
+2. Inference calibration: distinction between observation and inference, proportionality of conclusions and causal humility. Consider a rival explanation only when it is materially relevant; do not award points for listing alternatives or following B's checklist. Judge whether an omitted alternative would change the interpretation, not whether the report contains a prescribed section.
 3. Updating discipline: whether new or revised evidence is noticed and handled proportionately; an unchanged view is valid when no diagnostic evidence changed.
 4. Information value: whether the analysis adds a useful implication or discriminating next question beyond restating the data. This is exploratory and more exposed to latent hindsight in judge model weights; do not use it as the sole or decisive pilot gate.
 
