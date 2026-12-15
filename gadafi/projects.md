@@ -292,3 +292,5 @@
 - VODKA E-316/E-317: [0.7.4](https://github.com/skuza-oss/vodka/releases/tag/v0.7.4) `18b1fcf` — работа с командами, стриминг и дождь; [0.7.5](https://github.com/skuza-oss/vodka/releases/tag/v0.7.5) `926b76c` — установка отдельного runtime для Frame Warp. Независимого замера общего FPS/задержки нет.
 
 - VODKA E-318: [RTX 5080](https://github.com/skuza-oss/vodka/issues/2643) — артефакты полос катсцен и облаков на 0.7.5 с HDR/RR/Frame Warp без изоляции эффектов; [RTX 5050 Laptop](https://github.com/skuza-oss/vodka/issues/2624) — отдельный вылет с FG 4× и без установленного runtime Frame Warp.
+
+- VODKA E-319: [RTX 4080 SUPER](https://github.com/skuza-oss/vodka/issues/2690) — мерцание RT-теней после 0.7.3→0.7.5; 0.7.4 не проверялась, связь с BVH не установлена.
