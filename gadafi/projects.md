@@ -288,3 +288,5 @@
 
 - LarpCity E-314: [#6874](https://github.com/larpcity/larp/issues/6874) — две экспериментальные ветки с изменённой передачей данных шейдерам, −6,31 мс кадра в парных тестах RTX 4070; не релиз.
 - LarpCity E-315: [#6840](https://github.com/larpcity/larp/issues/6840) — RX 6700 XT/Proton, 70→20 с до мира с отключённым удержанием PSO на том же модифицированном бинарнике; один прогон выкл.
+
+- VODKA E-316/E-317: [0.7.4](https://github.com/skuza-oss/vodka/releases/tag/v0.7.4) `18b1fcf` — работа с командами, стриминг и дождь; [0.7.5](https://github.com/skuza-oss/vodka/releases/tag/v0.7.5) `926b76c` — установка отдельного runtime для Frame Warp. Независимого замера общего FPS/задержки нет.
