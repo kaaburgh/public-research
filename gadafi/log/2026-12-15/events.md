@@ -25,3 +25,5 @@
 - 12:43 E-325: [LarpCity](https://github.com/larpcity/larp/issues/6900) — экспериментальная аппаратная compute-очередь дала +10,7% базовых FPS на RTX 5090/Proton при пяти потоках в статичной сцене.
 - 12:43 E-326: [LarpCity](https://github.com/larpcity/larp/issues/6883) — RTX 5070, дефекты текстур при заполненном бюджете VRAM на локальной сборке.
 - 12:43 E-327: [Whiskey](https://git.gtahub.st/github/nerofrizzy--Whiskey) — читается архивный снимок, GitHub-оригинал не открылся, причина не установлена.
+- 13:39 E-328: [VODKA 0.7.5](https://github.com/skuza-oss/vodka/issues/2676) — вертикальные полосы в помещении на RTX 3060 Ti после обновления с 0.7.2, без вылета.
+- 13:39 E-287 (дополнение): [Neo Test 12](https://github.com/larpcity/larpcity-neo/issues/392) — второй тестер увидел блочные тени с SDK layout и без него, обычный LarpCity у него чистый.
