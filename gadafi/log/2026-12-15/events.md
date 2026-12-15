@@ -18,3 +18,7 @@
 - 09:43 E-319: [VODKA на RTX 4080 SUPER](https://github.com/skuza-oss/vodka/issues/2690) — пользователь сообщил о мерцании RT-теней после 0.7.3→0.7.5; причина не проверена.
 - 10:47 E-320: [Darner .12.14.01/.02](https://git.gtahub.st/TrustNo1/Darner/issues/1088) — мозаика отражений и плитки в Focus/под водой на RTX 5070 Ti, .08 не испытана; связанный черновик не проверен в игре.
 - 10:47 E-321: [VODKA 0.7.5](https://github.com/skuza-oss/vodka/issues/2659) — RTX 5050 Laptop без FG: пропадают объекты при езде; 1% low 10–11 FPS по самоотчёту, без лога и A/B.
+- 11:47 E-320 (уточнение): [лог Darner #1088](https://git.gtahub.st/TrustNo1/Darner/issues/1088) не подтверждает подводную мозаику при включённых экранных эффектах.
+- 11:47 E-322: [AnyKyty](https://github.com/boykopovar/AnyPS5/discussions/27523?sort=new) — 3,7 FPS при 1080p на RTX 3090 в статике; 4K почти без изменения; один опыт с readback дал примерно +6% времени кадра (315→335 мс/кадр).
+- 11:47 E-323: [VODKA](https://github.com/skuza-oss/vodka/issues/2486) — пользовательские замеры фризов на 0.7.3 и 0.7.4; роль приоритета не изолирована.
+- 11:47 E-324: [VODKA Proton](https://github.com/skuza-oss/vodka/issues/2661) — на локальной 0.7.3 очередь PSO опустела за 691 вместо 35 с после роста списка quad; возврат списка помог.
