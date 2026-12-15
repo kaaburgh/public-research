@@ -122,3 +122,15 @@ for(const [contrast,n] of [["B-A",16],["C-B",4],["C-B",8],["C-B",16]])
 ```
 
 The counterexample with 13/14 consistent wins still flags in the expected direction under the original signed screen when applied to a comparable binary outcome. An ordinal quality win alone now cannot authorize continued spend. P0 facts, actual feasibility, budget approval and specialist availability remain open. No experiment was implemented or run.
+
+
+# Response to fourth independent review — v0.6 → v0.7
+
+Reviewed submission: [fourth review](https://github.com/kaaburgh/public-research/pull/14#pullrequestreview-6355554256) on 8b32998. The reviewer considers the design sufficient as an exploratory engineering comparison except for the error-count veto.
+
+- **Remaining blocker — accepted.** §9 now treats independently confirmed material-error-free checkpoints as a binary metric (1 = complete assessment without a confirmed material error; 0 = at least one confirmed material error). Apply the existing signed negative-direction screen using the same matched weeks, B−B′ reference, one-count margin and directional-frequency condition. A solitary excess error checkpoint cannot itself fire this veto. Missing verification is a defect, not an error-free outcome. Every confirmed error is still reported; the separate dimension-1/2 veto and immediate isolation/provenance failure handling remain unchanged.
+- **Non-blocking clarification — accepted.** If the B−A contrast is retired while C−B continues, A remains in the matched run as the simplest LLM comparator for D0 and descriptive C−A. No extra trajectory is added.
+
+Sanity cases for the binary veto (counts of paired comparator wins/candidate wins; B/B′ counts on the same weeks): 1/0 against 0/0 does not veto; 2/0 against 0/0 does; 2/0 against 1/0 does not (strict margin); 3/0 against 1/0 does; 3/1 against 4/4 does not (directional-frequency condition). These are arithmetic checks of a heuristic, not statistical validation. The existing synthetic positive-increment simulation still explicitly excludes quality vetoes; no combined operating-characteristic claim is made.
+
+No new infrastructure, metrics requiring additional model calls, or review prerequisites introduced: the binary metric derives from the existing confirmed-error records. Close design review after confirmation of this targeted fix; actual P0 availability, rights, model behavior and budget remain unverified. No implementation, economic replay or merge.
