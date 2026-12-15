@@ -16,3 +16,5 @@
 - 07:46 E-317: [VODKA 0.7.5](https://github.com/skuza-oss/vodka/releases/tag/v0.7.5) — добавлена установка runtime Frame Warp из лаунчера; измерений задержки нет.
 - 08:44 E-318: [VODKA 0.7.5](https://github.com/skuza-oss/vodka/issues/2643) — пользовательский отчёт об артефактах RTX 5080 при HDR, RR и Frame Warp; [отдельный вылет RTX 5050 Laptop](https://github.com/skuza-oss/vodka/issues/2624) произошёл без runtime Frame Warp.
 - 09:43 E-319: [VODKA на RTX 4080 SUPER](https://github.com/skuza-oss/vodka/issues/2690) — пользователь сообщил о мерцании RT-теней после 0.7.3→0.7.5; причина не проверена.
+- 10:47 E-320: [Darner .12.14.01/.02](https://git.gtahub.st/TrustNo1/Darner/issues/1088) — мозаика отражений и плитки в Focus/под водой на RTX 5070 Ti, .08 не испытана; связанный черновик не проверен в игре.
+- 10:47 E-321: [VODKA 0.7.5](https://github.com/skuza-oss/vodka/issues/2659) — RTX 5050 Laptop без FG: пропадают объекты при езде; 1% low 10–11 FPS по самоотчёту, без лога и A/B.
