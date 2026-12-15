@@ -278,3 +278,6 @@
 
 - Darner E-308: [.12.14.08](https://git.gtahub.st/TrustNo1/Darner/releases) `04007a3` — заявлены исправления кэша D3D12 и Proton, опциональный суперсэмплинг, без независимого повтора.
 - VIctory Bogdy E-309: [2.3.0](https://github.com/ByBogdy/victory-bogdy/releases/tag/v2.3.0) `4335c0f` — AMD-ориентированный релиз; на RX 9060 XT автор сообщил 22,3 базовых FPS в группе 8 тыс.+ draw calls с RT, нет парного маршрута.
+
+- VODKA E-310: [RTX 3060/Proton](https://github.com/skuza-oss/vodka/issues/2497) — 197 МиБ у лаунчера на простое, три сбоя с ним и один 52-минутный сеанс без него; причина и точные версии отдельных прогонов не подтверждены.
+- VODKA E-311: [RTX 3080 Ti](https://github.com/skuza-oss/vodka/issues/2503) — текстуры после зума остаются размытыми на 0.7.2 и 0.7.3, на 0.7.1 по отчёту нет; воспроизводится без FG и апскейлера.

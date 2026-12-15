@@ -5,3 +5,6 @@
 - 01:42 E-307: [Darner](https://git.gtahub.st/TrustNo1/Darner/issues/1078) — на RTX 5070 Ti один SHA с разными D3D12 runtime делил несовместимый кэш; [правка](https://git.gtahub.st/TrustNo1/Darner/pulls/1079) пока без игрового повтора. Тег E-302 сверён с зеркалом.
 - 02:47 E-308: [Darner .12.14.08](https://git.gtahub.st/TrustNo1/Darner/releases) — заявлены разделение кэшей D3D12, правки Proton и суперсэмплинг без Streamline FG; отдельного теста нет.
 - 02:47 E-309: [VIctory Bogdy 2.3.0](https://github.com/ByBogdy/victory-bogdy/releases/tag/v2.3.0) — замер RX 9060 XT без FG, сравнение между версиями на разных маршрутах.
+- 03:41 E-310: [VODKA на RTX 3060/Proton](https://github.com/skuza-oss/vodka/issues/2497) — измерен расход VRAM лаунчера на простое, три сбоя с ним и один 52-минутный сеанс без него.
+- 03:41 E-311: [VODKA на RTX 3080 Ti](https://github.com/skuza-oss/vodka/issues/2503) — после зума текстуры остаются размытыми на 0.7.2/0.7.3, откат на 0.7.1 устранил симптом у одного тестера.
+- 03:41 E-304 (уточнение): [вторая RTX 4050 Laptop](https://github.com/skuza-oss/vodka/issues/2501) — на 0.7.3 16,8 базовых FPS и пропадание объектов при езде; причина не установлена.
