@@ -14,3 +14,4 @@
 - 06:46 E-315: [LarpCity RX 6700 XT/Proton](https://github.com/larpcity/larp/issues/6840) — 70→20 с до мира при выключении удержания PSO в одном сравнении.
 - 07:46 E-316: [VODKA 0.7.4](https://github.com/skuza-oss/vodka/releases/tag/v0.7.4) — заявлены правки подготовки команд, стриминга, дождя и совместимость экспериментального Frame Warp с DLSS FG.
 - 07:46 E-317: [VODKA 0.7.5](https://github.com/skuza-oss/vodka/releases/tag/v0.7.5) — добавлена установка runtime Frame Warp из лаунчера; измерений задержки нет.
+- 08:44 E-318: [VODKA 0.7.5](https://github.com/skuza-oss/vodka/issues/2643) — пользовательский отчёт об артефактах RTX 5080 при HDR, RR и Frame Warp; [отдельный вылет RTX 5050 Laptop](https://github.com/skuza-oss/vodka/issues/2624) произошёл без runtime Frame Warp.

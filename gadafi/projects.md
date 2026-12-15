@@ -290,3 +290,5 @@
 - LarpCity E-315: [#6840](https://github.com/larpcity/larp/issues/6840) — RX 6700 XT/Proton, 70→20 с до мира с отключённым удержанием PSO на том же модифицированном бинарнике; один прогон выкл.
 
 - VODKA E-316/E-317: [0.7.4](https://github.com/skuza-oss/vodka/releases/tag/v0.7.4) `18b1fcf` — работа с командами, стриминг и дождь; [0.7.5](https://github.com/skuza-oss/vodka/releases/tag/v0.7.5) `926b76c` — установка отдельного runtime для Frame Warp. Независимого замера общего FPS/задержки нет.
+
+- VODKA E-318: [RTX 5080](https://github.com/skuza-oss/vodka/issues/2643) — артефакты полос катсцен и облаков на 0.7.5 с HDR/RR/Frame Warp без изоляции эффектов; [RTX 5050 Laptop](https://github.com/skuza-oss/vodka/issues/2624) — отдельный вылет с FG 4× и без установленного runtime Frame Warp.
