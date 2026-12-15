@@ -294,3 +294,7 @@
 - VODKA E-318: [RTX 5080](https://github.com/skuza-oss/vodka/issues/2643) — артефакты полос катсцен и облаков на 0.7.5 с HDR/RR/Frame Warp без изоляции эффектов; [RTX 5050 Laptop](https://github.com/skuza-oss/vodka/issues/2624) — отдельный вылет с FG 4× и без установленного runtime Frame Warp.
 
 - VODKA E-319: [RTX 4080 SUPER](https://github.com/skuza-oss/vodka/issues/2690) — мерцание RT-теней после 0.7.3→0.7.5; 0.7.4 не проверялась, связь с BVH не установлена.
+
+- LarpCity E-325: [экспериментальная compute-очередь](https://github.com/larpcity/larp/issues/6900), RTX 5090/Proton: 37,77→41,81 базовых FPS в статике с одинаковыми пятью потоками; не релиз, других GPU нет.
+- LarpCity E-326: [RTX 5070/Win11](https://github.com/larpcity/larp/issues/6883) — дефекты части текстур при исчерпании бюджета VRAM на `7a30928f` по одному отчёту.
+- Whiskey / Bourbon E-327: [замороженный снимок](https://git.gtahub.st/github/nerofrizzy--Whiskey), Windows D3D12, ответвление от VODKA по README. Оригинал на GitHub не подтверждён доступным, причина и статус дальнейшей разработки неизвестны.

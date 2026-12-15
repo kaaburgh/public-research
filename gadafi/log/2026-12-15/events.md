@@ -22,3 +22,6 @@
 - 11:47 E-322: [AnyKyty](https://github.com/boykopovar/AnyPS5/discussions/27523?sort=new) — 3,7 FPS при 1080p на RTX 3090 в статике; 4K почти без изменения; один опыт с readback дал примерно +6% времени кадра (315→335 мс/кадр).
 - 11:47 E-323: [VODKA](https://github.com/skuza-oss/vodka/issues/2486) — пользовательские замеры фризов на 0.7.3 и 0.7.4; роль приоритета не изолирована.
 - 11:47 E-324: [VODKA Proton](https://github.com/skuza-oss/vodka/issues/2661) — на локальной 0.7.3 очередь PSO опустела за 691 вместо 35 с после роста списка quad; возврат списка помог.
+- 12:43 E-325: [LarpCity](https://github.com/larpcity/larp/issues/6900) — экспериментальная аппаратная compute-очередь дала +10,7% базовых FPS на RTX 5090/Proton при пяти потоках в статичной сцене.
+- 12:43 E-326: [LarpCity](https://github.com/larpcity/larp/issues/6883) — RTX 5070, дефекты текстур при заполненном бюджете VRAM на локальной сборке.
+- 12:43 E-327: [Whiskey](https://git.gtahub.st/github/nerofrizzy--Whiskey) — читается архивный снимок, GitHub-оригинал не открылся, причина не установлена.
