@@ -37,3 +37,6 @@
 - 17:40 E-333: [larp-amd 4.7.4](https://github.com/iceboerg00/larp-amd/releases/tag/amd-4.7.4) — релиз убрал семь старых RT-замен; два игрока прошли проблемный эпизод с правкой до релиза.
 
 - 18:39 E-334: [VIctory Bogdy 2.4](https://github.com/ByBogdy/victory-bogdy/releases/tag/v2.4.0) — в коротком авторском сравнении на RX 9060 XT 43,7→15,9 рывка/мин, средний FPS вырос менее чем на 5%.
+
+- 19:43 E-335: [VODKA 0.7.5](https://github.com/skuza-oss/vodka/issues/2897) — зависание очереди RTX 4090 после ~3 ч; лог показывает 14 незавершённых отправок.
+- 19:43 E-336: [Darner под Proton](https://git.gtahub.st/TrustNo1/Darner/issues/1106) — автор измерил 1,74 ГБ кэша NVIDIA после preload; строгого A/B запуска нет.
