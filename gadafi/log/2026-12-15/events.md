@@ -49,3 +49,5 @@
 
 - 22:41 E-341: [VODKA #3087](https://github.com/skuza-oss/vodka/issues/3087) — RTX 4060 Ti 8 ГБ: 122 мин без вылета при периодическом превышении бюджета GPU.
 - 22:41 E-342: [Darner #1115](https://git.gtahub.st/TrustNo1/Darner/issues/1115) — ночное мерцание без RT и первый тест частичной правки на локальной сборке.
+
+- 23:41 E-343: [vodka-rdna pre.3/pre.4](https://github.com/VGLALALA/vodka-rdna/releases) — новые тестовые теги меняют Auto FG и обработку всплесков команд; независимых замеров нет.
