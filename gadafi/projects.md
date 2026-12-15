@@ -283,3 +283,5 @@
 - VODKA E-311: [RTX 3080 Ti](https://github.com/skuza-oss/vodka/issues/2503) — текстуры после зума остаются размытыми на 0.7.2 и 0.7.3, на 0.7.1 по отчёту нет; воспроизводится без FG и апскейлера.
 
 - LarpCity Neo E-312: [Test 13](https://github.com/larpcity/larpcity-neo/releases/tag/neo-t13) `1789769` — работа с дескрипторами, настройки кэша и аудио, изменения AMD. [RX 6800 XT](https://github.com/larpcity/larpcity-neo/issues/461): ~20 мин с фризами; нет чистого сравнения Test 12/13.
+
+- Darner E-313: [#1086](https://git.gtahub.st/TrustNo1/Darner/issues/1086) и [#1087](https://git.gtahub.st/TrustNo1/Darner/pulls/1087) — тёмные остаточные контуры в сумерках с RT off; A/B автора на RTX 3070 Ti, не релизное подтверждение.
