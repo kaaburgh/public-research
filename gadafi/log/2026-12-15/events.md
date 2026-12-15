@@ -8,3 +8,4 @@
 - 03:41 E-310: [VODKA на RTX 3060/Proton](https://github.com/skuza-oss/vodka/issues/2497) — измерен расход VRAM лаунчера на простое, три сбоя с ним и один 52-минутный сеанс без него.
 - 03:41 E-311: [VODKA на RTX 3080 Ti](https://github.com/skuza-oss/vodka/issues/2503) — после зума текстуры остаются размытыми на 0.7.2/0.7.3, откат на 0.7.1 устранил симптом у одного тестера.
 - 03:41 E-304 (уточнение): [вторая RTX 4050 Laptop](https://github.com/skuza-oss/vodka/issues/2501) — на 0.7.3 16,8 базовых FPS и пропадание объектов при езде; причина не установлена.
+- 04:43 E-312: [Neo Test 13](https://github.com/larpcity/larpcity-neo/releases/tag/neo-t13) — устранена часть повторной работы с дескрипторами; первый [отчёт RX 6800 XT](https://github.com/larpcity/larpcity-neo/issues/461) сообщает о фризах, не контроль Test 12/13.

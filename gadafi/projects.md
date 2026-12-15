@@ -281,3 +281,5 @@
 
 - VODKA E-310: [RTX 3060/Proton](https://github.com/skuza-oss/vodka/issues/2497) — 197 МиБ у лаунчера на простое, три сбоя с ним и один 52-минутный сеанс без него; причина и точные версии отдельных прогонов не подтверждены.
 - VODKA E-311: [RTX 3080 Ti](https://github.com/skuza-oss/vodka/issues/2503) — текстуры после зума остаются размытыми на 0.7.2 и 0.7.3, на 0.7.1 по отчёту нет; воспроизводится без FG и апскейлера.
+
+- LarpCity Neo E-312: [Test 13](https://github.com/larpcity/larpcity-neo/releases/tag/neo-t13) `1789769` — работа с дескрипторами, настройки кэша и аудио, изменения AMD. [RX 6800 XT](https://github.com/larpcity/larpcity-neo/issues/461): ~20 мин с фризами; нет чистого сравнения Test 12/13.
