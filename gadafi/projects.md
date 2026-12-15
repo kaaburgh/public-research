@@ -273,3 +273,5 @@
 
 - LarpCity E-305: [RX 7900 GRE/Windows](https://github.com/larpcity/larp/issues/6832) — экспериментальный проход экспозиции, −0,33 мс кадра в статичной сцене по авторскому парному тесту; не слито, другие драйверы не проверены.
 - LarpCity E-306: [#6828](https://github.com/larpcity/larp/issues/6828) и [#6816](https://github.com/larpcity/larp/issues/6816) — два разных повторяемых сбоя RX 9070 XT остались после перехода с AMD 1.3.1 на AMD RC1; общая причина не установлена.
+
+- Darner E-307: [#1078](https://git.gtahub.st/TrustNo1/Darner/issues/1078) — релиз и исходная сборка одного SHA с разными D3D12 runtime конфликтуют в кэше PSO. [PR](https://git.gtahub.st/TrustNo1/Darner/pulls/1079) отделяет кэши; игровой повтор правки не проверен. Тег .12.14.02 на зеркале совпал с Forgejo (E-302).
