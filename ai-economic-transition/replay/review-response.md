@@ -73,3 +73,52 @@ Minor/optional: fixed sample rerating separates some judge variance; France/US s
 Decisions not directly dictated by the review: retain four primary trajectories but default to one calibrated judge with diagnostic rerating, use a 16-assessment-week interim (one optional four-week C exposure extension), a signed net-win heuristic with one-count margin, and provisional six-week manipulation thresholds. These are engineering defaults, not established statistical thresholds; request targeted critique/statistician review before freezing. Use a ten-week prospective check. The stricter D0 gate does not require an AI effect, but avoids spending on LLMs that add no supported material information. P0 source availability, provider behavior, rights, actual costs and specialist review remain unverified. No build, execution or merge has been authorized.
 
 Additional consistency check: C's interim decision now uses the pre-specified window after its second accepted edit and the same-week B/B′ reference; earlier C weeks remain in the descriptive trajectory. The B−A interim decision uses the full fixed 16 weeks. Both signed net-win and directional win-share comparisons are required so a balanced but high-disagreement replicate does not masquerade as zero noise. The short C window is a continuation screen, not proof of benefit. These are explicit provisional engineering choices.
+
+
+# Response to third independent review — v0.5 → v0.6
+
+Reviewed submission: [third review](https://github.com/kaaburgh/public-research/pull/14#pullrequestreview-6355247821) on 141f9a3. Both pre-P3 blockers and all six material P4 findings are addressed in the plan. No feasibility or implementation claim is implied.
+
+| Finding | Disposition | v0.6 resolution |
+|---|---|---|
+| T-B1 — behavioral abstention conflated with missing evidence | Accepted | §8–9: distinguish abstention, structural non-applicability and defect NA; conditional quality comparisons and all-week denominators; abstention-only missingness cannot stop a valid D0-increment comparison. Defect recovery is bounded. |
+| T-B2 — human edit veto steers C | Accepted | §2: deterministic acceptance checks; invalid proposal is ignored/logged without rerun, C continues; halt only for confirmed runner leak under shared rules. Human hindsight/semantic audit is non-vetoing, and score-blind trace coding determines substantive exposure. A generic divergence check with actual eligible motivation is allowed. |
+| T-M1 — multiplicity and unknown continuation behavior | Accepted | §9: one primary positive metric, verified D0 increment, retains signed one-count rule; quality can veto but not trigger continuation. Simulated illustrative null-flag and alternative miss rates published beside rule, including short C windows; not statistical validation. |
+| T-M2 — quality versus increment conflict | Accepted | §9: candidate negative direction on grounding/inference or excess independently confirmed material-error checkpoints veto continuation, even with increment gains. Conditional abstention is not error. |
+| T-M3 — open-ended human verification | Accepted | §2, §8, §10–11: deterministic checks + independent LLM verifier, at most two nominated claims/report, LLM trace coding, fixed stratified owner sample, C edit audit and hard time/call/cost ceilings. |
+| T-M4 — ceiling and unbounded redesign | Accepted | §2, §11: A at ≥4/6 is a ceiling/no demonstrated manipulation, not a defect; retire contrast without forcing separation. At most one new protocol version/repeat or coverage extension, bounded by the initial manifest. C can retain its separate valid comparison path. |
+| T-M5 — lack-of-opportunity exception | Accepted | §11: frozen mechanical release/revision and distinct news-cluster volume threshold, with statistics-only variant; no subjective opportunity override. |
+| T-M6 — materiality calibration | Accepted | §8: separate equal-support increment pair must both pass yes, regardless of later importance; freeze materiality examples and test verifier too. |
+
+Optional: label ten-week prospective check directional, not a replicated comparison; estimate live ingestion/capture cost separately; explicitly note that the pre-2026 A/B sensitivity probe lacks its own B′.
+
+Design choices made here, not dictated by review: single binary increment metric rather than widening the margin, one-count signed margin retained, default owner sample ≤12 combined items per tranche plus C edits, ≤2 nominated claims/report, mechanical opportunity defaults, one repeat cap of 24 researcher checkpoints, and a distinct C-only comparison path when B−A hits its ceiling. All are provisional resource choices to freeze before outputs. C's generic process rules still cannot be completely screened for latent hindsight by deterministic checks; non-veto audit reports this residual. Conditional quality after abstention is not an all-week quality estimate. If the binary rule misses a real effect, the decision is only not to spend more under the agreed budget.
+
+## Reproducing the illustrative operating-characteristic calculation
+
+The following JavaScript was executed for the table in §9, not for the economic replay. It uses synthetic binary increments only. Values do not estimate actual judge noise, empirical power or family-wide false continuation, and omit the quality veto, activation gate and recheck.
+
+```js
+function sim(n, rho, delta, contrast, margin=1, N=20000) {
+  let state=123456789;
+  function u(){state=(Math.imul(state,1664525)+1013904223)>>>0;return state/4294967296}
+  let hits=0;
+  for(let k=0;k<N;k++){
+    let q=[u(),u(),u()],wins=0,loss=0,rw=0,rl=0;
+    for(let i=0;i<n;i++){
+      let p=u()<.5?.25:.55;
+      for(let a=0;a<3;a++)if(i===0||u()>=rho)q[a]=u();
+      let x,y,b,bp;
+      if(contrast==="B-A"){y=+(q[0]<p);x=b=+(q[1]<p+delta);bp=+(q[2]<p+delta)}
+      else {x=+(q[0]<p+delta);y=b=+(q[1]<p);bp=+(q[2]<p)}
+      wins+=x>y;loss+=x<y;rw+=b>bp;rl+=b<bp;
+    }
+    if(wins-loss>Math.abs(rw-rl)+margin && wins>Math.max(rw,rl))hits++;
+  }
+  return 100*hits/N;
+}
+for(const [contrast,n] of [["B-A",16],["C-B",4],["C-B",8],["C-B",16]])
+  for(const rho of [0,.6]) console.log(contrast,n,rho,sim(n,rho,0,contrast),sim(n,rho,.2,contrast));
+```
+
+The counterexample with 13/14 consistent wins still flags in the expected direction under the original signed screen when applied to a comparable binary outcome. An ordinal quality win alone now cannot authorize continued spend. P0 facts, actual feasibility, budget approval and specialist availability remain open. No experiment was implemented or run.
