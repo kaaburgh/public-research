@@ -1,13 +1,10 @@
-# Review brief — independent critique of point-in-time replay v0.4
+# Targeted independent review — point-in-time replay v0.5
 
-Review experiment-plan.md and review-response.md as a design proposal, not an implementation. The prior v0.3 review identified arm-confound, no-noise-floor, designer-hindsight, rubric/baseline and pilot-exercise blockers; v0.4 claims to address them. Check whether the revisions actually do so, and identify any new contradictions or overengineering.
+Review experiment-plan.md and the second-review response in review-response.md. This is a plan-only PR. The prior review of v0.4 is linked in the response. Focus on whether the two remaining blockers and six material issues were genuinely addressed, not on inventing additional infrastructure.
 
-Focus especially on:
-- Whether A, B, B′ and C now measure interpretable differences; whether the shared state and common output contract still leak procedure; whether one B′ replicate is useful enough for its cost.
-- Whether the outcome-independent broad panel and generic calculations genuinely reduce hindsight, and whether excluding the existing bespoke analyzer makes the experiment answer a useful question.
-- Whether D0, the single rubric, neutral claim rendering, judge evidence bundle, calibration cases and arm-guessing test reduce evaluation bias without rewarding verbosity or merely safe non-answers.
-- Whether the six-week operational pilot plus compaction sidecars and revision fixtures exercise the required mechanisms; whether the 12–16 checkpoint futility rule is defensible.
-- Whether model/provider date context, source availability, vintage integrity, search indexes and legal constraints are handled realistically.
-- Whether the stated transfer to the 2027 live workflow is testable and whether the owner go/no-go checklist is usable by a non-specialist.
+1. Check §2, §8–9 and §11: signed comparison and reference, NA/denominators, aggregation, separation, C exposure, stop logic and D0 increment decision. Try the prior 14-week counterexample and adversarial examples (all ties, conflicting quality and increment, inactive C, failed calibration, missing evidence). Are the pragmatic thresholds honest and proportionate? Check that a safe non-answer cannot win by abstaining.
+2. Check C edit provenance/audit, paired model sensitivity and scope disclosure; identify residual hindsight without claiming it can be eliminated.
+3. Check minimal build and prospective transfer. Can the non-specialist owner make the pilot go/no-go decision without an open-ended cost or scientific certification? Is the future workflow comparison feasible in principle?
+4. Flag only concrete blockers or material defects with a counterexample and smallest fix; separate optional enhancements and unverified P0 facts. Explicitly say if P0 can start and what still blocks P3/P4. Do not assume the economic conclusion. No implementation, run or merge.
 
-Return findings grouped as blockers before pilot, material improvements, and optional extensions. For each, provide the exact section, failure mechanism, concrete counterexample/test and proportional fix. Distinguish design defects from P0 facts that require external verification. State where specialist review is essential. Do not assume a correct economic conclusion. Do not implement, run, or merge anything.
+A statistician's critique of the decision heuristic is particularly welcome; no inference of equivalence or significance is intended. If no specialist is available, assess whether the plan is acceptable as a clearly labeled exploratory engineering comparison.

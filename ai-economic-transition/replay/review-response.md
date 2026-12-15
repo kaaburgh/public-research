@@ -51,3 +51,23 @@ The review itself did not verify candidate external archives or measure model la
 - Comparator candidates and the distinction between EU27 and an independent control are explicit.
 
 - The inference-calibration anchor now explicitly scores substantive proportionality, not checklist compliance or the mere number of rival explanations, avoiding a rubric that mechanically rewards B's prescribed format.
+
+
+# Response to second independent review — v0.4 → v0.5
+
+Reviewed submission: [second review](https://github.com/kaaburgh/public-research/pull/14#pullrequestreview-6350085203) on f51d82b. All two blockers and six material findings have a disposition. Plan changes are proposals, not implemented tests or externally verified results.
+
+| Finding | Disposition | v0.5 resolution |
+|---|---|---|
+| N-B1 — biased futility statistic and incorrect stop logic | Accepted | §2, §9, §11: signed matched wins/losses/ties, net-win share and supplementary signed mean, same statistic for B/B′ reference with a one-count margin, fixed judge aggregation, fixed 16-week look, minimum 12 matched weeks, failed manipulation is redesign/stop, not futility. B without positive evidence can stop despite behavioral separation. C has separate activation/exposure gate and bounded extension; no claim of equivalence or significance. |
+| N-B2 — safe non-answers and vacuous D0 comparison | Accepted | §8–9, §11: dimension-specific anchors, NA/coverage reporting, explicit evidence-verified material increment over D0 (not mere novelty/repetition), D0 plus light reading as a real fallback, calibration and decision gates. No novelty bonus on grounding/updating. |
+| N-M1 — C edits can reintroduce hindsight | Accepted | §2: audit-only rationale with eligible record IDs actually accessed by C, generic file separate, human review of all edits before activation without coaching, quarantine rejected edits; preserve verbatim where permitted. Does not prove no latent hindsight. |
+| N-M2 — pre-2026 probe on A alone measures wrong contrast | Accepted with qualification | §2: optional paired A/B probe (12 extra checkpoints) and sealed attention diagnostic; post-cutoff weights expected in primary run. Cross-model differences may reflect capability, not just hindsight. |
+| N-M3 — transfer not testable | Accepted | §1, §10: map all candidate methods before pilot; propose broad-panel prospective lane, existing curated layer outside validation, ten live weeks against A and/or D0 under same evidence/metric contract with captured provenance. No live changes authorized. |
+| N-M4 — largest spend gated by vague judgment | Accepted | §11: explicit P4 prerequisites (clean isolation, exercised mechanisms, both fixed replicates separate, calibrated decision metrics, projected costs/engineering/owner time within ceilings, D0 opportunity/value). No automatic full-year spend or discretionary bypass. |
+| N-M5 — engineering cost and unnecessary infrastructure | Accepted | §3, §5–6, §10: cutoff-first Boolean retrieval ordered by time; one local store, simple n-gram scan, defer BM25 and NER; estimate P1/P2 engineering and maintenance as well as model and audit cost. |
+| N-M6 — claim identity | Accepted | §2: stable local claim IDs, optional supersedes, explicit withdrawals, reference validation, semantic checks distinct from mechanical identity. |
+
+Minor/optional: fixed sample rerating separates some judge variance; France/US selection disclosed as hindsight-exposed; C's procedure uses the same instruction/state ceiling; compaction sidecar has protected-ledger/resume pass criteria and spot check; curated layer at most a labeled demo, not decision input.
+
+Decisions not directly dictated by the review: retain four primary trajectories but default to one calibrated judge with diagnostic rerating, use a 16-assessment-week interim (one optional four-week C exposure extension), a signed net-win heuristic with one-count margin, and provisional six-week manipulation thresholds. These are engineering defaults, not established statistical thresholds; request targeted critique/statistician review before freezing. Use a ten-week prospective check. The stricter D0 gate does not require an AI effect, but avoids spending on LLMs that add no supported material information. P0 source availability, provider behavior, rights, actual costs and specialist review remain unverified. No build, execution or merge has been authorized.
