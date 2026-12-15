@@ -49,6 +49,8 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -65,7 +67,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add ai-economic-transition/data/snapshots/
           git commit -m 'Update economic indicator snapshots'
-          git push origin HEAD:main
+          bash ai-economic-transition/scripts/push_snapshot.sh
       - name: Flag partial collection
         run: |
           python ai-economic-transition/scripts/check_quality.py

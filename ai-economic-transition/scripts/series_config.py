@@ -2,7 +2,8 @@
 from datetime import date, timedelta
 
 PAIRS = {"DE_J":("DE","J"),"DE_C":("DE","C"),"DE_G-I":("DE","G-I"),
-         "DE_M-N":("DE","M-N"),"FR_J":("FR","J"),"EU27_J":("EU27_2020","J")}
+         "DE_M-N":("DE","M_N"),"FR_J":("FR","J"),"EU27_J":("EU27_2020","J")}
+# M_N is Eurostat’s NACE A10 code; keep the DE_M-N key for snapshot compatibility.
 # Main German ICT series retain existing names for historical snapshot compatibility.
 def pair_names(key):
     return ("employment","output") if key=="DE_J" else ("employment_"+key,"output_"+key)
