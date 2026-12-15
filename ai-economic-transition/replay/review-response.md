@@ -41,3 +41,11 @@ A time-placebo year, extra countries/models, corpus perturbations and broad fore
 ## Remaining uncertainty
 
 The review itself did not verify candidate external archives or measure model latent knowledge. v0.4 turns these into P0 tests and explicit limitations. The revised plan should receive another independent critique before implementation; this response does not self-certify the changes.
+
+
+## Final clarification after response drafting
+
+- The common claim contract now carries a short rationale for each inference/hypothesis so judges can assess reasoning without seeing arm-specific report formatting or method prompts.
+- The judge bundle includes the prior checkpoint ledger as well as the current evidence delta; this supports a fair update-discipline assessment. D0 is compared on descriptive coverage, correctness, timeliness and cost, not on inference dimensions it does not attempt.
+- The interim futility rule now defines its descriptive noise envelope (90th percentile of B–B′ absolute paired differences) and explicitly handles a degenerate zero-variation replicate. This is not a significance test.
+- Comparator candidates and the distinction between EU27 and an independent control are explicit.
