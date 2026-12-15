@@ -1,0 +1,48 @@
+{
+  "as_of": "2026-12-14",
+  "status": "initial descriptive assessment; no causal estimate",
+  "hypotheses": [
+    {
+      "id": "H1",
+      "assessment": "plausible",
+      "confidence": "moderate",
+      "evidence": "pre-ChatGPT US software postings decline; source series Hiring Lab",
+      "counter": "post-2023 sector divergence requires additional explanation"
+    },
+    {
+      "id": "H2",
+      "assessment": "plausible",
+      "confidence": "moderate",
+      "evidence": "German overall vacancies declining",
+      "counter": "ICT real GVA rising despite employment decline"
+    },
+    {
+      "id": "H3",
+      "assessment": "plausible but not identified",
+      "confidence": "low",
+      "evidence": "seven ICT divergence quarters",
+      "counter": "US software vacancies recovered year-on-year; adoption not measured"
+    },
+    {
+      "id": "H4",
+      "assessment": "plausible",
+      "confidence": "low",
+      "evidence": "reported company exit mechanisms",
+      "counter": "actual transitions and retirement counts incomplete"
+    },
+    {
+      "id": "H5",
+      "assessment": "undetermined",
+      "confidence": "low",
+      "evidence": "no comparable automated real income/entry series",
+      "counter": null
+    },
+    {
+      "id": "H6",
+      "assessment": "undetermined",
+      "confidence": "low",
+      "evidence": "no identified demand spillover",
+      "counter": null
+    }
+  ]
+}
