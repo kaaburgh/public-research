@@ -27,3 +27,4 @@
 - 12:43 E-327: [Whiskey](https://git.gtahub.st/github/nerofrizzy--Whiskey) — читается архивный снимок, GitHub-оригинал не открылся, причина не установлена.
 - 13:39 E-328: [VODKA 0.7.5](https://github.com/skuza-oss/vodka/issues/2676) — вертикальные полосы в помещении на RTX 3060 Ti после обновления с 0.7.2, без вылета.
 - 13:39 E-287 (дополнение): [Neo Test 12](https://github.com/larpcity/larpcity-neo/issues/392) — второй тестер увидел блочные тени с SDK layout и без него, обычный LarpCity у него чистый.
+- 14:40 E-329: [womm](https://github.com/womm-six/womm/blob/27e71f733db62ce23457a0bf8e4d3ffae35cc0e4/README.md#example) — автор сообщил 29,1→37,5 FPS без FG на RTX 5080 под Proton, против LarpCity 1.3.1 на одном маршруте.

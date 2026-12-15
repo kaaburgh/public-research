@@ -298,3 +298,5 @@
 - LarpCity E-325: [экспериментальная compute-очередь](https://github.com/larpcity/larp/issues/6900), RTX 5090/Proton: 37,77→41,81 базовых FPS в статике с одинаковыми пятью потоками; не релиз, других GPU нет.
 - LarpCity E-326: [RTX 5070/Win11](https://github.com/larpcity/larp/issues/6883) — дефекты части текстур при исчерпании бюджета VRAM на `7a30928f` по одному отчёту.
 - Whiskey / Bourbon E-327: [замороженный снимок](https://git.gtahub.st/github/nerofrizzy--Whiskey), Windows D3D12, ответвление от VODKA по README. Оригинал на GitHub не подтверждён доступным, причина и статус дальнейшей разработки неизвестны.
+
+- womm E-329: персональный Linux/Proton-форк LarpCity, публичный репозиторий `27e71f73`. [Авторский тест](https://github.com/womm-six/womm/blob/27e71f733db62ce23457a0bf8e4d3ffae35cc0e4/README.md#example) RTX 5080 4K DLSS Quality/RT без FG: 29,1→37,5 FPS против 1.3.1 на одном ПК, два прогона каждой сборки, независимого повтора нет.
