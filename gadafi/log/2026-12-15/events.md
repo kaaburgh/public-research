@@ -31,3 +31,5 @@
 
 - 15:39 E-330: [VODKA](https://github.com/skuza-oss/vodka/issues/2891) — жалоба на задержку геймпада на 0.7.5 против 0.7.0; прямого замера и отката нет.
 - 15:39 E-331: [VODKA](https://github.com/skuza-oss/vodka/issues/2896) — три потери GPU на RTX 2070 SUPER на точном SHA 0.7.5 через 42–120 мин; один сеанс с отключённой FG.
+
+- 16:38 E-332: [Neo Test 13](https://github.com/larpcity/larpcity-neo/issues/480) — нижняя часть кадра в блоках на RTX 5090 при DLSS Ultra Quality; в той же сцене обычного LarpCity RC.1 чисто.
