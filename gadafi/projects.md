@@ -275,3 +275,6 @@
 - LarpCity E-306: [#6828](https://github.com/larpcity/larp/issues/6828) и [#6816](https://github.com/larpcity/larp/issues/6816) — два разных повторяемых сбоя RX 9070 XT остались после перехода с AMD 1.3.1 на AMD RC1; общая причина не установлена.
 
 - Darner E-307: [#1078](https://git.gtahub.st/TrustNo1/Darner/issues/1078) — релиз и исходная сборка одного SHA с разными D3D12 runtime конфликтуют в кэше PSO. [PR](https://git.gtahub.st/TrustNo1/Darner/pulls/1079) отделяет кэши; игровой повтор правки не проверен. Тег .12.14.02 на зеркале совпал с Forgejo (E-302).
+
+- Darner E-308: [.12.14.08](https://git.gtahub.st/TrustNo1/Darner/releases) `04007a3` — заявлены исправления кэша D3D12 и Proton, опциональный суперсэмплинг, без независимого повтора.
+- VIctory Bogdy E-309: [2.3.0](https://github.com/ByBogdy/victory-bogdy/releases/tag/v2.3.0) `4335c0f` — AMD-ориентированный релиз; на RX 9060 XT автор сообщил 22,3 базовых FPS в группе 8 тыс.+ draw calls с RT, нет парного маршрута.
