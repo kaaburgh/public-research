@@ -35,3 +35,5 @@
 - 16:38 E-332: [Neo Test 13](https://github.com/larpcity/larpcity-neo/issues/480) — нижняя часть кадра в блоках на RTX 5090 при DLSS Ultra Quality; в той же сцене обычного LarpCity RC.1 чисто.
 
 - 17:40 E-333: [larp-amd 4.7.4](https://github.com/iceboerg00/larp-amd/releases/tag/amd-4.7.4) — релиз убрал семь старых RT-замен; два игрока прошли проблемный эпизод с правкой до релиза.
+
+- 18:39 E-334: [VIctory Bogdy 2.4](https://github.com/ByBogdy/victory-bogdy/releases/tag/v2.4.0) — в коротком авторском сравнении на RX 9060 XT 43,7→15,9 рывка/мин, средний FPS вырос менее чем на 5%.
