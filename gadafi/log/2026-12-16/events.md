@@ -35,3 +35,6 @@
 - 13:44 E-363: [#3460](https://github.com/skuza-oss/vodka/issues/3460) — короткие провалы звука VODKA даже при стабильном FPS, один пользовательский замер.
 
 - 14:38 E-364: [VODKA #3464](https://github.com/skuza-oss/vodka/issues/3464) — рост загрузки CPU с FG на RTX 4070 SUPER; момент появления регрессии не установлен.
+
+- 15:44 E-365/E-366: [#3489](https://github.com/skuza-oss/vodka/issues/3489) — повторяемый вылет с DLSS FG на RTX 5060 Laptop; [#3510](https://github.com/skuza-oss/vodka/issues/3510) — отдельный сброс GPU без FG на RX 7900 XTX/Proton.
+- 15:44 E-367: [Darner](https://git.gtahub.st/TrustNo1/Darner/issues/817#issuecomment-1130535) — четыре одинаковых прогона на RTX 5070 Ti: медиана близка, p99 заметно меняется; не замер прироста.
