@@ -31,3 +31,5 @@
 - 11:46 E-361: [#3416](https://github.com/skuza-oss/vodka/issues/3416) — отчёт RTX 3080 о превышении бюджета VRAM при входе на 0.7.6, без парного контроля.
 
 - 12:41 E-362: [#3437](https://github.com/skuza-oss/vodka/issues/3437) и [#3444](https://github.com/skuza-oss/vodka/issues/3444) — разные задержки при езде на RTX 3060/Proton и RTX 5080/Windows; сравнимого воспроизведения нет.
+
+- 13:44 E-363: [#3460](https://github.com/skuza-oss/vodka/issues/3460) — короткие провалы звука VODKA даже при стабильном FPS, один пользовательский замер.
