@@ -38,3 +38,6 @@
 
 - 15:44 E-365/E-366: [#3489](https://github.com/skuza-oss/vodka/issues/3489) — повторяемый вылет с DLSS FG на RTX 5060 Laptop; [#3510](https://github.com/skuza-oss/vodka/issues/3510) — отдельный сброс GPU без FG на RX 7900 XTX/Proton.
 - 15:44 E-367: [Darner](https://git.gtahub.st/TrustNo1/Darner/issues/817#issuecomment-1130535) — четыре одинаковых прогона на RTX 5070 Ti: медиана близка, p99 заметно меняется; не замер прироста.
+
+- 16:41 E-368: [Darner .12.16.01](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.16.01) — изменения подготовки на CPU и два переноса из VODKA; замера прироста нет.
+- 16:41 E-369: [VODKA #3527](https://github.com/skuza-oss/vodka/issues/3527) — на одной RTX 3070 Laptop потеря GPU и при выключенной FG, повтор на другой машине не найден.
