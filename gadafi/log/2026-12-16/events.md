@@ -41,3 +41,6 @@
 
 - 16:41 E-368: [Darner .12.16.01](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.16.01) — изменения подготовки на CPU и два переноса из VODKA; замера прироста нет.
 - 16:41 E-369: [VODKA #3527](https://github.com/skuza-oss/vodka/issues/3527) — на одной RTX 3070 Laptop потеря GPU и при выключенной FG, повтор на другой машине не найден.
+
+- 17:42 E-370: [VODKA #3538](https://github.com/skuza-oss/vodka/issues/3538) — пользовательский перенос бенчмарка larp-amd, пока не upstream.
+- 17:42 E-371: [VODKA #3545](https://github.com/skuza-oss/vodka/issues/3545) — отдельные длинные Present до 1,32 с на RTX 4060 Laptop в borderless, причина не подтверждена.
