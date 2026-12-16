@@ -20,3 +20,6 @@
 - 06:43 E-354: [VODKA #3276](https://github.com/skuza-oss/vodka/issues/3276) — два GPU page fault на RX 9070 XT, конкретная причина не установлена.
 
 - 07:41 E-355: [#3310](https://github.com/skuza-oss/vodka/issues/3310) и [#3320](https://github.com/skuza-oss/vodka/issues/3320) — задержки стриминга 0.7.6 на двух других конфигурациях; снижение времени ожидания само по себе проблему не устранило.
+
+- 08:43 E-356: [Darner #1118](https://git.gtahub.st/TrustNo1/Darner/issues/1118) — 26 мин без GPU-loss на диагностической .12.14.08; чистый повтор .12.15.01 не найден.
+- 08:43 E-357: [VODKA #3340](https://github.com/skuza-oss/vodka/issues/3340) — смена апскейлера при снижении бюджета DXGI и отдельный успешный прогон; причина не изолирована.
