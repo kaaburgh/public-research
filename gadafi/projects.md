@@ -314,3 +314,5 @@
 - LarpCity / Neo E-344: GitHub API чтения main/README вернул 404 для обеих линий; публичные страницы и Forgejo не прочитались в этом проходе. Причина и статус разработки неизвестны.
 
 - E-345: GitHub подтвердил 451/DMCA для LarpCity, Darner mirror, Foxhound, VIctory-xmem и Bogdy. Neo — 404 без подтверждённой причины. Forgejo Darner, GitHub VODKA и vodka-rdna читаются; прежние замеры остаются историческими.
+
+- VODKA E-346: [0.7.6](https://github.com/skuza-oss/vodka/releases/tag/v0.7.6) `0f331e0`, новая актуальная версия. Изменения CPU-подготовки и стриминга; тест автора на RTX 3070 показывает меньше длинных кадров на быстрой езде, независимого A/B нет.
