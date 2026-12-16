@@ -316,3 +316,5 @@
 - E-345: GitHub подтвердил 451/DMCA для LarpCity, larp-amd (сверка 04:38), Darner mirror, Foxhound, VIctory-xmem и Bogdy. Neo — 404 без подтверждённой причины. Forgejo Darner, GitHub VODKA и vodka-rdna читаются; прежние замеры остаются историческими.
 
 - VODKA E-346: [0.7.6](https://github.com/skuza-oss/vodka/releases/tag/v0.7.6) `0f331e0`, новая актуальная версия. Изменения CPU-подготовки и стриминга; тест автора на RTX 3070 показывает меньше длинных кадров на быстрой езде, независимого A/B нет.
+
+- Darner E-353: [v2026.12.15.01](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.15.01) `1c66206`, актуальный stable на Forgejo; локальный замер автора RTX 5070 native 1440p 20→27,6 FPS, не новое подтверждённое общее плато. GitHub-зеркало заблокировано отдельно (E-345).
