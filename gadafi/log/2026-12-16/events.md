@@ -18,3 +18,5 @@
 
 - 06:43 E-353: [Darner .12.15.01](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.15.01) вышел на Forgejo; замер автора RTX 5070 20→27,6 FPS в одной точке.
 - 06:43 E-354: [VODKA #3276](https://github.com/skuza-oss/vodka/issues/3276) — два GPU page fault на RX 9070 XT, конкретная причина не установлена.
+
+- 07:41 E-355: [#3310](https://github.com/skuza-oss/vodka/issues/3310) и [#3320](https://github.com/skuza-oss/vodka/issues/3320) — задержки стриминга 0.7.6 на двух других конфигурациях; снижение времени ожидания само по себе проблему не устранило.
