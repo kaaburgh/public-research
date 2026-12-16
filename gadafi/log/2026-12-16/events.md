@@ -5,3 +5,6 @@
 - 01:40 E-345: [жалоба Take-Two](https://github.com/github/dmca/blob/master/2026/12/2026-12-15-take-two.md) и GitHub API подтверждают 451/DMCA для основного LarpCity, GitHub-зеркала Darner, Foxhound, Bogdy и VIctory-xmem; для Neo всё ещё только 404.
 
 - 02:41 E-346: [VODKA 0.7.6](https://github.com/skuza-oss/vodka/releases/tag/v0.7.6) вышла; в тесте автора RTX 3070 быстрая езда даёт меньше длинных кадров при почти прежнем FPS, независимого повтора нет.
+
+- 03:37 E-347: [#3236](https://github.com/skuza-oss/vodka/issues/3236) — на i7-9700KF фризы стриминга сохраняются в финальной 0.7.6; настройки и маршруты не изолированы.
+- 03:37 E-348: [#3224](https://github.com/skuza-oss/vodka/issues/3224) — семь CPU-правок поверх 0.7.5 снизили время подготовки кадра примерно на 2–3 мс в четырёх статичных сессиях на 5700G, без замера прироста FPS.
