@@ -153,3 +153,5 @@
 17.12 около 04:45 Europe/Berlin: E-387 — проверить исправление эталона и контроль чистой распаковки на новом теге; E-388 — ждать пары 0.7.6/0.7.7 и теста без FG при том же профиле. VI/IR, Darner, VODKA/vodka-rdna и AnyPS5 прочитаны; Newswire без текста, первичные страницы Neo Test 14 / LarpCity rc.2 не открылись.
 
 17.12 около 05:44 Europe/Berlin: E-389 — контроль FG непосредственно на 0.7.7 и других GPU; E-390 — ждать повтора точного тега на RX 6750 XT и Proton; E-391 — сравнить .01/.03 и отделить ReBAR. VI/IR, Darner, VODKA/vodka-rdna, AnyPS5 и релиз Clancy прочитаны; Newswire без текста, страницы Neo Test 14 / LarpCity rc.2 недоступны.
+
+17.12 около 06:44 Europe/Berlin: E-387 дополнен повтором сверки отпечатков; E-392 — ждать сырой записи и повтора A/B при фиксированных движении камеры, upscaler и FG. VI/IR, Darner, VODKA/vodka-rdna и AnyPS5 прочитаны; Newswire и страницы Neo Test 14 / LarpCity rc.2 не прочитались.
