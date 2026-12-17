@@ -113,3 +113,5 @@
 17.12 около 08:46 Europe/Berlin: E-394 — отличать защиту Legacy/direct openNR + Unlocker + FG от сбоя обычного FG; E-395 — ждать чистого сравнения без расширения. VI/IR, Darner, VODKA/vodka-rdna и AnyPS5 прочитаны; Newswire без текста, страницы Neo Test 14 / LarpCity rc.2 недоступны.
 
 17.12 около 09:43 Europe/Berlin — [дневная сверка](log/2026-12-17/heartbeat.md). E-396: различать короткий вход и длительную сессию; причина периодической потери GPU на RX 7900 XTX неизвестна. VI/IR, Darner, VODKA/vodka-rdna и AnyPS5 прочитаны; Newswire без текста, страницы Neo Test 14 / LarpCity rc.2 недоступны.
+
+17.12 около 10:38 Europe/Berlin: E-396 — не считать совпадающую строку отличительным признаком сбоя; E-397 — отделять нулевой счётчик прогрева от фактических задержек в игре. VI/IR, VODKA/vodka-rdna и AnyPS5 прочитаны; Newswire без текста, Darner Forgejo и страницы Neo Test 14 / LarpCity rc.2 не прочитались в этом проходе. Дневная сверка уже записана.
