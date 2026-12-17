@@ -157,3 +157,5 @@
 17.12 около 06:44 Europe/Berlin: E-387 дополнен повтором сверки отпечатков; E-392 — ждать сырой записи и повтора A/B при фиксированных движении камеры, upscaler и FG. VI/IR, Darner, VODKA/vodka-rdna и AnyPS5 прочитаны; Newswire и страницы Neo Test 14 / LarpCity rc.2 не прочитались.
 
 17.12 около 07:40 Europe/Berlin: E-393 — ждать независимого повтора SteamOS/890M с опубликованным измерителем и ручной длинной сессии, отдельно от Windows/батареи. VI/IR, Darner, VODKA/vodka-rdna и AnyPS5 прочитаны; Newswire без текста, страницы Neo Test 14 / LarpCity rc.2 недоступны.
+
+17.12 около 08:46 Europe/Berlin: E-394 — отличать защиту Legacy/direct openNR + Unlocker + FG от сбоя обычного FG; E-395 — ждать чистого сравнения без расширения. VI/IR, Darner, VODKA/vodka-rdna и AnyPS5 прочитаны; Newswire без текста, страницы Neo Test 14 / LarpCity rc.2 недоступны.
