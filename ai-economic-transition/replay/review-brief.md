@@ -1,0 +1,3 @@
+# Final targeted review — point-in-time replay v0.7
+
+The fourth review found the plan sufficient as an exploratory engineering comparison apart from the binary material-error veto. Review only the v0.6 → v0.7 changes in §9 and the fourth-review response in review-response.md: verify the same signed negative-direction rule, matched reference, one-count margin, missing-verification treatment and continued reporting of individual errors; confirm A continues if only its contrast is retired. If corrected, close design review without new optional requirements. P0 feasibility and the existing pilot gates remain separate. No implementation, paid run or merge authorized.

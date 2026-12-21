@@ -1,0 +1,29 @@
+{
+  "status": "unverified; excluded from analysis",
+  "claims": [
+    {
+      "claim": "VW 25,000 agreements by Jan 2026, about 75% Altersteilzeit; 11,000 departures by end 2025; June 2025 breakdown 14,000 / 5,000 / 1,300",
+      "task": "Find original works council/company source and reconcile scopes and dates."
+    },
+    {
+      "claim": "Mercedes 40,000 offered packages",
+      "task": "Verify denominator separately from reported actual departures."
+    },
+    {
+      "claim": "Bosch 6,000 jobs and EUR 900m severance; BMW program closed early",
+      "task": "Verify company scope, period and stage."
+    },
+    {
+      "claim": "Copilot adoption study Nov 2026: 5,414 firms, technical hiring -29%, no significant rise in separations",
+      "task": "Find paper, inspect identification, sample, confidence intervals and external validity."
+    },
+    {
+      "claim": "Indeed software vacancies DE -53.5%, US -18.1% vs Feb 2020 on Dec 4 2026",
+      "task": "Retrieve source series and vintage; verify exact dates and values."
+    },
+    {
+      "claim": "Auto age 55+ share ~25%; BA ICT vacancies -22% in 2025",
+      "task": "Verify exact denominator and source tables."
+    }
+  ]
+}
