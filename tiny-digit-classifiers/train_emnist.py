@@ -87,7 +87,7 @@ def main():
     new=source.replace(original,bytes(alphabet[best].tolist()),1)
     assert len(new)==154
     # Compare literal execution to optimized feature evaluation on validation.
-    check=val[:1000]
+    check=rng.choice(val,1000,replace=False)
     literal=evaluate(new,x[check],y[check])
     assert abs(literal['accuracy_percent']/100-acc(check,best))<1e-12
     (HERE/'classifier154_emnist.py').write_bytes(new)
