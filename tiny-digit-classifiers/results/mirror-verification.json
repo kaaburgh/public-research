@@ -1,0 +1,16 @@
+{
+  "images": {
+    "mirror_url": "https://huggingface.co/datasets/tanganke/emnist_digits/resolve/main/raw/emnist-digits-test-images-idx3-ubyte.gz",
+    "mirror_compressed_sha256": "b8af2fa21489446ae2db650940730a8bb7f3a036f9af5fc812285780b7057749",
+    "both_uncompressed_sha256": "3075fed46264a655192bd2ac1dafba8ce0c5184802d74acd0a123e25daa15c50",
+    "both_uncompressed_bytes": 31360016,
+    "byte_identical": true
+  },
+  "labels": {
+    "mirror_url": "https://huggingface.co/datasets/tanganke/emnist_digits/resolve/main/raw/emnist-digits-test-labels-idx1-ubyte.gz",
+    "mirror_compressed_sha256": "a41b8198a446725163f3cb3d8240184428646e89f9433433938d1bed4b42870a",
+    "both_uncompressed_sha256": "a456cc5cfc928851403b513f94937b9d7570f424ea6d56dce3b28f6c0723608a",
+    "both_uncompressed_bytes": 40008,
+    "byte_identical": true
+  }
+}

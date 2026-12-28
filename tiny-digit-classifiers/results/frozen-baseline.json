@@ -1,0 +1,432 @@
+{
+  "classifier": {
+    "bytes": 154,
+    "sha256": "fc5c9c26a0b8a3070219a59473ef96804cbcdb145dfe48d835455f2bad2e5b39",
+    "training_or_parameter_updates": false
+  },
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "os": "Linux",
+    "machine": "x86_64"
+  },
+  "datasets": {
+    "mnist": {
+      "count": 10000,
+      "correct": 9511,
+      "incorrect": 489,
+      "accuracy_percent": 95.11,
+      "per_class": [
+        {
+          "digit": 0,
+          "count": 980,
+          "correct": 947,
+          "accuracy_percent": 96.63265306122449
+        },
+        {
+          "digit": 1,
+          "count": 1135,
+          "correct": 1109,
+          "accuracy_percent": 97.70925110132158
+        },
+        {
+          "digit": 2,
+          "count": 1032,
+          "correct": 992,
+          "accuracy_percent": 96.12403100775194
+        },
+        {
+          "digit": 3,
+          "count": 1010,
+          "correct": 958,
+          "accuracy_percent": 94.85148514851485
+        },
+        {
+          "digit": 4,
+          "count": 982,
+          "correct": 937,
+          "accuracy_percent": 95.41751527494908
+        },
+        {
+          "digit": 5,
+          "count": 892,
+          "correct": 841,
+          "accuracy_percent": 94.28251121076234
+        },
+        {
+          "digit": 6,
+          "count": 958,
+          "correct": 937,
+          "accuracy_percent": 97.80793319415449
+        },
+        {
+          "digit": 7,
+          "count": 1028,
+          "correct": 958,
+          "accuracy_percent": 93.19066147859922
+        },
+        {
+          "digit": 8,
+          "count": 974,
+          "correct": 893,
+          "accuracy_percent": 91.68377823408625
+        },
+        {
+          "digit": 9,
+          "count": 1009,
+          "correct": 939,
+          "accuracy_percent": 93.06243805748265
+        }
+      ],
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          947,
+          0,
+          8,
+          0,
+          0,
+          1,
+          18,
+          2,
+          3,
+          1
+        ],
+        [
+          0,
+          1109,
+          5,
+          3,
+          5,
+          1,
+          5,
+          1,
+          6,
+          0
+        ],
+        [
+          14,
+          0,
+          992,
+          12,
+          0,
+          0,
+          2,
+          6,
+          4,
+          2
+        ],
+        [
+          1,
+          0,
+          10,
+          958,
+          0,
+          25,
+          0,
+          5,
+          8,
+          3
+        ],
+        [
+          4,
+          4,
+          0,
+          0,
+          937,
+          0,
+          12,
+          2,
+          1,
+          22
+        ],
+        [
+          2,
+          1,
+          1,
+          17,
+          1,
+          841,
+          5,
+          0,
+          16,
+          8
+        ],
+        [
+          7,
+          2,
+          0,
+          0,
+          2,
+          6,
+          937,
+          0,
+          4,
+          0
+        ],
+        [
+          2,
+          0,
+          35,
+          6,
+          5,
+          1,
+          0,
+          958,
+          8,
+          13
+        ],
+        [
+          7,
+          4,
+          14,
+          15,
+          7,
+          9,
+          1,
+          11,
+          893,
+          13
+        ],
+        [
+          8,
+          2,
+          1,
+          11,
+          16,
+          7,
+          3,
+          14,
+          8,
+          939
+        ]
+      ],
+      "preprocessing": {
+        "transpose": false,
+        "pixel_dtype": "float64",
+        "pixel_range": [
+          0,
+          255
+        ]
+      },
+      "files": {
+        "images": {
+          "url": "https://storage.googleapis.com/cvdf-datasets/mnist/t10k-images-idx3-ubyte.gz",
+          "sha256": "8d422c7b0a1c1c79245a5bcf07fe86e33eeafee792b84584aec276f5a2dbc4e6"
+        },
+        "labels": {
+          "url": "https://storage.googleapis.com/cvdf-datasets/mnist/t10k-labels-idx1-ubyte.gz",
+          "sha256": "f7ae60f92e00ec6debd23a6088c31dbd2371eca3ffa0defaefb259924204aec6"
+        }
+      }
+    },
+    "emnist-digits": {
+      "count": 40000,
+      "correct": 31116,
+      "incorrect": 8884,
+      "accuracy_percent": 77.79,
+      "per_class": [
+        {
+          "digit": 0,
+          "count": 4000,
+          "correct": 3872,
+          "accuracy_percent": 96.8
+        },
+        {
+          "digit": 1,
+          "count": 4000,
+          "correct": 3830,
+          "accuracy_percent": 95.75
+        },
+        {
+          "digit": 2,
+          "count": 4000,
+          "correct": 3610,
+          "accuracy_percent": 90.25
+        },
+        {
+          "digit": 3,
+          "count": 4000,
+          "correct": 3855,
+          "accuracy_percent": 96.375
+        },
+        {
+          "digit": 4,
+          "count": 4000,
+          "correct": 3571,
+          "accuracy_percent": 89.275
+        },
+        {
+          "digit": 5,
+          "count": 4000,
+          "correct": 3593,
+          "accuracy_percent": 89.825
+        },
+        {
+          "digit": 6,
+          "count": 4000,
+          "correct": 3427,
+          "accuracy_percent": 85.675
+        },
+        {
+          "digit": 7,
+          "count": 4000,
+          "correct": 294,
+          "accuracy_percent": 7.35
+        },
+        {
+          "digit": 8,
+          "count": 4000,
+          "correct": 3351,
+          "accuracy_percent": 83.775
+        },
+        {
+          "digit": 9,
+          "count": 4000,
+          "correct": 1713,
+          "accuracy_percent": 42.825
+        }
+      ],
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          3872,
+          13,
+          14,
+          16,
+          9,
+          7,
+          14,
+          26,
+          23,
+          6
+        ],
+        [
+          10,
+          3830,
+          5,
+          21,
+          43,
+          3,
+          6,
+          1,
+          80,
+          1
+        ],
+        [
+          101,
+          24,
+          3610,
+          163,
+          44,
+          1,
+          11,
+          14,
+          27,
+          5
+        ],
+        [
+          8,
+          0,
+          31,
+          3855,
+          3,
+          84,
+          0,
+          0,
+          8,
+          11
+        ],
+        [
+          17,
+          17,
+          9,
+          82,
+          3571,
+          2,
+          26,
+          16,
+          190,
+          70
+        ],
+        [
+          16,
+          1,
+          36,
+          116,
+          12,
+          3593,
+          15,
+          66,
+          76,
+          69
+        ],
+        [
+          221,
+          14,
+          68,
+          4,
+          78,
+          29,
+          3427,
+          0,
+          157,
+          2
+        ],
+        [
+          5,
+          56,
+          1479,
+          1844,
+          73,
+          0,
+          1,
+          294,
+          108,
+          140
+        ],
+        [
+          36,
+          91,
+          122,
+          177,
+          82,
+          88,
+          10,
+          23,
+          3351,
+          20
+        ],
+        [
+          1,
+          7,
+          52,
+          1152,
+          144,
+          30,
+          7,
+          61,
+          833,
+          1713
+        ]
+      ],
+      "preprocessing": {
+        "transpose": true,
+        "pixel_dtype": "float64",
+        "pixel_range": [
+          0,
+          255
+        ]
+      },
+      "files": {
+        "images": {
+          "url": "https://huggingface.co/datasets/Royc30ne/emnist-digits/resolve/main/emnist-digits-test-images-idx3-ubyte.gz",
+          "sha256": "20ebe43509264f7639d37c835a3f0b009e90b29e00a099a03101abe1644a3f63"
+        },
+        "labels": {
+          "url": "https://huggingface.co/datasets/Royc30ne/emnist-digits/resolve/main/emnist-digits-test-labels-idx1-ubyte.gz",
+          "sha256": "bad1834c45d5988e270b99d43b13edc3fd898f658ffbc2caf2846ef27f7b05b0"
+        }
+      }
+    }
+  },
+  "emnist_minus_mnist_percentage_points": -17.319999999999993
+}
