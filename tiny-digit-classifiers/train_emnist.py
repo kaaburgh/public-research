@@ -67,11 +67,14 @@ def main():
     best=initial.copy(); bestval=acc(val,best)
     history=[dict(stage='original',validation=bestval)]
     print(history[-1],flush=True)
-    for restart in range(3):
+    # Iterated local search with bounded budget and validation plateau.
+    stale=0
+    for restart in range(80):
+        before=bestval
         s=initial.copy() if restart==0 else best.copy()
         if restart:
-            j=rng.choice(57,12,replace=False); s[j]=rng.integers(len(alphabet),size=len(j))
-        for sweep,n in enumerate([12000,24000,48000,96000,216000]):
+            j=rng.choice(57,[1,2,4,8,12][restart%5],replace=False); s[j]=rng.integers(len(alphabet),size=len(j))
+        for sweep,n in enumerate([12000,24000,48000,96000,216000,216000,216000,216000] if restart==0 else [48000,96000,216000,216000,216000]):
             ids=rng.choice(train,n,replace=False)
             a=f[ids]; b=y[ids]; scores=a@table[s]
             for j in rng.permutation(57):
@@ -84,6 +87,11 @@ def main():
             print(history[-1],flush=True)
             if v>bestval:
                 bestval=v; best=s.copy()
+        stale=0 if bestval>before else stale+1
+        checkpoint=dict(history=history,validation_accuracy=bestval,weights=bytes(alphabet[best].tolist()).decode(),stale=stale)
+        (HERE/'results'/'emnist-search-checkpoint.json').write_text(json.dumps(checkpoint,indent=2)+'\n')
+        if stale>=20:
+            break
     new=source.replace(original,bytes(alphabet[best].tolist()),1)
     assert len(new)==154
     # Compare literal execution to optimized feature evaluation on validation.
