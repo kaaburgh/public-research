@@ -1,0 +1,38 @@
+{
+  "sample_size": 12000,
+  "results": [
+    {
+      "start": 15,
+      "before": {
+        "loss": 0.02637607652258143,
+        "train": 185946,
+        "validation": 20704
+      },
+      "after": {
+        "loss": 0.022827023631583385,
+        "train": 189008,
+        "validation": 20994
+      },
+      "changes": 25,
+      "weights": ">[9O%36dS~>SMU acqhnaFRVj]<tc9~&a$5-xsvxSVxX')d5A*;GF%f%0,m] 1OBaKg J=020MhULf0Q f4Z .%{/xuP plU % ^x| Ha,whPpP:bmqJ 1Oi %P.dHPu",
+      "seconds": 14.490209551000135
+    },
+    {
+      "start": 21,
+      "before": {
+        "loss": 0.02761814128111113,
+        "train": 183607,
+        "validation": 20509
+      },
+      "after": {
+        "loss": 0.025010841127343135,
+        "train": 186253,
+        "validation": 20739
+      },
+      "changes": 27,
+      "weights": "VBj$<4&!<EG:)]uuT=A!Y|##e#el((&gTQ'~Ao&9!%AqrG-ORw =vY<a(DZa AaeL5 s>9~- t  VB   )kq  !csD:Z {A  ) I'Q  o(O3 : /_)   O]]  Vns%  ",
+      "seconds": 13.606708192000042
+    }
+  ],
+  "test_evaluated": false
+}
