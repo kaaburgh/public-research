@@ -1,0 +1,69 @@
+{
+  "baseline": {
+    "validation_correct": 22152,
+    "training_correct": 198921,
+    "training_loss": 0.012742505420654244
+  },
+  "beam": [
+    {
+      "depth": 1,
+      "unique": 32
+    },
+    {
+      "depth": 2,
+      "unique": 558
+    },
+    {
+      "depth": 3,
+      "unique": 1590
+    },
+    {
+      "depth": 4,
+      "unique": 1582
+    }
+  ],
+  "exact_candidates": 224,
+  "best_loss": {
+    "loss": 0.012717514586435745,
+    "changes": [
+      [
+        78,
+        62
+      ],
+      [
+        95,
+        0
+      ],
+      [
+        99,
+        31
+      ],
+      [
+        120,
+        62
+      ]
+    ],
+    "validation_correct": 22148
+  },
+  "best_accuracy": {
+    "training_correct": 198970,
+    "changes": [
+      [
+        62,
+        0
+      ],
+      [
+        84,
+        0
+      ],
+      [
+        99,
+        31
+      ]
+    ],
+    "validation_correct": 22151,
+    "weights": "+0GZ?{hI-VU-q(.'qJ&Uy4xx=x[MfG2_eQS;&fw&}k&XsH}R.-%]!~F9P,0@@  -P@ @@>Pj @```@ @@jXT  @pdl`@`@@`@@ @X@@``,*P@z R j@``R@P @@K$<``"
+  },
+  "seconds": 11.810615116000008,
+  "test_evaluated": false
+}
