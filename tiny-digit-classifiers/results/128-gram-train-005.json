@@ -1,0 +1,37 @@
+{
+  "frequency": 1.75,
+  "phase": 1,
+  "seed": 20270101,
+  "sample": 32000,
+  "pos": 128,
+  "changes": 13,
+  "before": {
+    "train": 196737,
+    "validation": 21966
+  },
+  "after": {
+    "train": 196939,
+    "validation": 21953
+  },
+  "weights": "CsCMUAX[EA)k^W}f@WU[%'77LKR-HHM_8@Y[[KQ[WKU`e.AR.ErQM{Uhi@/$OeV7_0Oj)]^]OTO$OKOu+xK7+a+FJCO+OEC=+FO-JxOj6wE*zfOR!g+j=LIg+==<~1O+",
+  "sample_loss": 0.01576147591031745,
+  "test_evaluated": false,
+  "intermediate": [
+    {
+      "pos": 32,
+      "train": 196692,
+      "validation": 21945
+    },
+    {
+      "pos": 64,
+      "train": 196964,
+      "validation": 21978
+    },
+    {
+      "pos": 96,
+      "train": 196666,
+      "validation": 21948
+    }
+  ],
+  "timeout_resumed_at": 114
+}
