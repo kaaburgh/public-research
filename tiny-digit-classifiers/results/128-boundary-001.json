@@ -1,0 +1,40 @@
+{
+  "baseline_training": 198921,
+  "baseline_validation": 22152,
+  "candidate_training": 198959,
+  "candidate_validation": 22137,
+  "weights": "+0GZ?{hI-VU-q(.'qJ&Uy4xx=x[MfG2_eQS;&fw&}k&XsH}R.-%]!~F9P,0@@ `-P@ @j>Pj @```@ @@jXT` @pdl`@`@@`@@ `X@@``,*P@z R j@``R@P @@K$<``",
+  "changes": [
+    [
+      68,
+      72
+    ]
+  ],
+  "boundary_subset": 7950,
+  "single_candidates": 11776,
+  "beam": [
+    {
+      "depth": 1,
+      "unique": 48,
+      "best": 5198
+    },
+    {
+      "depth": 2,
+      "unique": 590,
+      "best": 5446
+    },
+    {
+      "depth": 3,
+      "unique": 573,
+      "best": 5516
+    },
+    {
+      "depth": 4,
+      "unique": 497,
+      "best": 5606
+    }
+  ],
+  "exact_candidates": 64,
+  "seconds": 7.772438183999839,
+  "test_evaluated": false
+}
