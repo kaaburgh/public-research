@@ -1,0 +1,41 @@
+{
+  "baseline_training_loss": 0.012742505420654244,
+  "baseline_training_correct": 198921,
+  "baseline_validation": 22152,
+  "candidate_training_loss": 0.012735968969440393,
+  "candidate_training_correct": 198952,
+  "candidate_validation": 22152,
+  "weights": "+0GZ?{hI-VU-q(.'qJ&Uy4xx=x[MfG2_eQS;&fw&}k&XsH}R.-%]!~F9P,0@@ `-P@ @@>Pj @```@ @@jXT  @pdl`@`@@`@@ `X@@``,*P@z R j@``R@P @@K$<``",
+  "changed": 1,
+  "reports": [
+    {
+      "temperature": 0.00002,
+      "proposals": 1800,
+      "accepted": 4,
+      "uphill": 1,
+      "initial_sample_loss": 0.01311290287528007,
+      "best_sample_loss": 0.013081062844949604,
+      "final_sample_loss": 0.013081414928282119
+    },
+    {
+      "temperature": 0.00008,
+      "proposals": 1800,
+      "accepted": 10,
+      "uphill": 7,
+      "initial_sample_loss": 0.01311290287528007,
+      "best_sample_loss": 0.013072382778770477,
+      "final_sample_loss": 0.013220748556918148
+    },
+    {
+      "temperature": 0.00025,
+      "proposals": 1800,
+      "accepted": 40,
+      "uphill": 20,
+      "initial_sample_loss": 0.01311290287528007,
+      "best_sample_loss": 0.01311290287528007,
+      "final_sample_loss": 0.01398611115408879
+    }
+  ],
+  "seconds": 10.184953004000363,
+  "test_evaluated": false
+}
