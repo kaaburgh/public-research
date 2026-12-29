@@ -1,0 +1,806 @@
+{
+  "criterion": "centered codebook squared error",
+  "spreadsheet_id": "1YLtFIih8kcrkwqWPaf7Vaa8Tw7sJXWIixvtd8ZRHEi4",
+  "results": [
+    {
+      "frequency": 2.7,
+      "phase": 1.5,
+      "sheets": 142.5552651285308,
+      "reference": 142.5552651285308,
+      "difference": 0,
+      "weights": "yd1q]'Gr=dy=k]y]kK-yNk]]r]kNb1yq]Xy2-bG-]#-]/w]my=Nmr^&]2ydyyyy=2yyyy#2NyyyyyyyyyN]]yyy2N2yyyyyyyyyy]yyyyy#2yyymyNyyymy2yyykdryy"
+    },
+    {
+      "frequency": 0.2,
+      "phase": 1.5,
+      "sheets": 143.6562573000269,
+      "reference": 143.6562573000269,
+      "difference": 0,
+      "weights": "?>`1@'O~w@?w_@?@_F*?N_@@ @ N#`?1@d?O*#O*@]*@EO@D?wND~RT@O@>????wO????]ON?????????N@@???ONO??????????@????@]O???D?N???D?O??? > ??"
+    },
+    {
+      "frequency": 1.7,
+      "phase": 1.5,
+      "sheets": 143.84360658205858,
+      "reference": 143.84360658205858,
+      "difference": 0,
+      "weights": "U%d.onm%GoUG`;o;`>5UH`;;0;JHsdoo;RUb5sm5;;5;wh;]oGH]%6EobU%UUUUGbUUUU;bUUUUUUUUUUU;;UUUbHbUUUUUUUUUU;UUUUU;bUUU]UUUUU]UbUUU0%0UU"
+    },
+    {
+      "frequency": 0.5,
+      "phase": 1,
+      "sheets": 143.93177723353492,
+      "reference": 143.93177723353492,
+      "difference": 0,
+      "weights": "X2}_eUk?5e%5~KeK~t*%R2KKvK&Rf}eeK0XE*fk*KK*KI|Kee5RV?:meEX2XXXX5EXXXXKEEXXXXXXXXXEKKXXXEREXXXXXXXXXXKXXXXXKEXXXeXEXXXeXEXXX?2?XX"
+    },
+    {
+      "frequency": 2.5,
+      "phase": 1.5,
+      "sheets": 144.0094706860001,
+      "reference": 144.0094706860001,
+      "difference": 0,
+      "weights": "]lDJNL6XdN]dS]]qSQ|]'SqqXqg'7D]NNe]6|7,|Nq|q`ANo]d'oXc>N6Nl]]]]d6]]]]q6']]]]]]]]]'qN]]]6'6]]]]]]]]]]q]]]]Nq6]]]o]']]]o]6]]]XlX]]"
+    },
+    {
+      "frequency": 3,
+      "phase": 1.5,
+      "sheets": 144.07048097716782,
+      "reference": 144.07048097716782,
+      "difference": 0,
+      "weights": "oZE@ANBCbAobXoo.Xy%onX..X.Xn.EoAAwo-%.B%..%.PB.`obn`CjJA-AZoooob-oooo.--ooooooooo-.Aooo-n-oooooooooo.ooooA.-ooo`o-ooo`o-oooXZXoo"
+    },
+    {
+      "frequency": 1.2,
+      "phase": 1.5,
+      "sheets": 144.1724815518529,
+      "reference": 144.1724815518529,
+      "difference": 0,
+      "weights": "YnIGs]{D+?Y+/s?s/r`Yf/ssDs*f9I?GsmYL`9{`ss`sXhs??+f0Dpg?LYnYYYY+LYYYYsLYYYYYYYYYYYssYYYLfLYYYYYYYYYYsYYYYYsLYYY?YYYYY?YLYYYDnDYY"
+    },
+    {
+      "frequency": 1.1,
+      "phase": 2.75,
+      "sheets": 144.85227488518422,
+      "reference": 144.85227488518422,
+      "difference": 0,
+      "weights": "(x[GJr%#!J.!r?(?rZ&.d9??H?9d4[(JY8(.&4%&??&?y>?'(!d:VAvJ<(x((((!<((((?<<(((((((((<?<(((<d<((((((((((?(((((?<(<('(<((('(<(((9x9(("
+    },
+    {
+      "frequency": 0.5,
+      "phase": 1.5,
+      "sheets": 144.88418760884386,
+      "reference": 144.88418760884386,
+      "difference": 0,
+      "weights": "Xq%_e[E?{KX{~XKe~t.X^~ee?e2^f%K_e(Xk.fE.ee.eg4eZK{^Z>vCKkXqXXXX{kXXXXdkXXXXXXXXXXXeeXXXk^kXXXXXXXXXXeXXXXXekXXXZXXXXXZXkXXX?q?XX"
+    },
+    {
+      "frequency": 1.6,
+      "phase": 0.25,
+      "sheets": 145.1187623487171,
+      "reference": 145.1187623487171,
+      "difference": 0,
+      "weights": "73bEv?lj0v+0?b3f?4&+5;ff;f;5Vblvf3n+&Vl&ff&b7 f5305vjX]vn73nnnn0nnnnn/n5nnnnnnnnn5b7nnn+5nnnnnnnnnnnbnnnn7fnn7n5n5nnn5nnnnn;3;nn"
+    },
+    {
+      "frequency": 2.2,
+      "phase": 1.5,
+      "sheets": 145.71203976938727,
+      "reference": 145.71203976938727,
+      "difference": 0,
+      "weights": "(P+5uAZPHu(Hxa(ax}c(uxaaxaxgj+(Iul(ncjZcaMca0ZaY(H<mP8wunuP((((Hn((((Mn(((((((((((au(((nPn((((((((((a((((uMn(u(Y(((((Y(n(((xPd(("
+    },
+    {
+      "frequency": 1,
+      "phase": 2.75,
+      "sheets": 146.2985034320059,
+      "reference": 146.2985034320059,
+      "difference": 0,
+      "weights": "RX&`22/EJ2RJ^&,?^cZRn^??E?Enj&,2?]q~Zj/Z?kZ&@@?p,Jnp~6.2B?X,,,,JB,,,,kBB,,,,,,,,,B&?,,,BnB,,,,,,,,,,&,,,,?kB,?,p,B,,,p,B,,,EXE,,"
+    },
+    {
+      "frequency": 0.2,
+      "phase": 0.25,
+      "sheets": 146.36002172304418,
+      "reference": 146.36002172304418,
+      "difference": 0,
+      "weights": "~^A6!Wn X{~X@?/>@'T~/Q>>_>_/[An!LE~0T[nT>!T>xc>//X/:|k5}~n^~~~~X~~~~~>~/~~~~~~~~~/>}~~~0/^~~~~~~~~~~>~~~~n>~~?~/~/~~~/~~~~~_^_~~"
+    },
+    {
+      "frequency": 0.8,
+      "phase": 1.5,
+      "sheets": 146.37132473236426,
+      "reference": 146.37132473236426,
+      "difference": 0,
+      "weights": "7fOR'h;f|^7|v7^Gvt{77v''/'/7gO^''Pnr{g;{'G{'M;'&^|b&fcY^r'f7777|r7777Grn777777777n''777rfr7777777777'7777'Gr777&7n777&7r777/f/77"
+    },
+    {
+      "frequency": 2.5,
+      "phase": 2.75,
+      "sheets": 146.404882089888,
+      "reference": 146.404882089888,
+      "difference": 0,
+      "weights": "bXIz5Q;giSbiqS]Sqs$b,qSSgSg,<I]zS]];$<1$Sv$IeFS,]i,tDaCSbSXbb]]ibb]bbNb,]b]]]b]bb,IS]]b;,]]b]bb]bb]]Ibb]]Svbbb],],b]],bb]bbgXg]]"
+    },
+    {
+      "frequency": 0.4,
+      "phase": 1.5,
+      "sheets": 146.49250815988037,
+      "reference": 146.49250815988037,
+      "difference": 0,
+      "weights": "nO0gNbv?[Nn[~nn ~#YnG^  ^ ^'`0nNN2noY`vY  Y qv Ln[GL?EDNnNOnnnn[nnnnn}n'nnnnnnnnn' Nnnnv'nnnnnnnnnnn nnnnN nnnnLn'nnnLnnnnn^O^nn"
+    },
+    {
+      "frequency": 1.7,
+      "phase": 0.25,
+      "sheets": 146.62708742012674,
+      "reference": 146.62708742012674,
+      "difference": 0,
+      "weights": "z04q??=J3?k3RzU`RaZkmJ``J`JkC4U?`wU2ZC=Z``Z`}8`-U3:-Jij?%z0UUUU3%UUUU`%UUUUUUUUUUU`zUUU2JUUUUUUUUUUU`UUUUz`%UzU-UUUUU-U%UUUJ0JUU"
+    },
+    {
+      "frequency": 2.3,
+      "phase": 1.5,
+      "sheets": 146.67558542211071,
+      "reference": 146.67558542211071,
+      "difference": 0,
+      "weights": "peZw4caGX4pX{pp<{:fpV{<<R<RVUZp44Mp1fUaf<<f<v9<.pXV.G|34p4eppppXppppp<pVpppppppppV<4ppppVppppppppppp<pppp4<pppp.pVppp.pppppReRpp"
+    },
+    {
+      "frequency": 1.9,
+      "phase": 1.5,
+      "sheets": 146.77707932650776,
+      "reference": 146.77707932650776,
+      "difference": 0,
+      "weights": "+`j=~d&w/`+/5++m5H`+[5mmwmL[$jVD+1V0`$&`mm`m{Em`+/[F8-a`0+`++++/0++++m0[+++++++++[m++++0[0++++++++++m+++++m0+++`+[+++`+0+++w`w++"
+    },
+    {
+      "frequency": 2.3,
+      "phase": 2.75,
+      "sheets": 147.72305602141827,
+      "reference": 147.72305602141827,
+      "difference": 0,
+      "weights": "G)]@JT8)_RG_<{R{<}QGa<{{d{*ab]8@{jp-Qb8Q{{Q{M8{aR_a{);z{G{)pppp_Gpppp4Gapppppppppa{{ppp-appppppppppp{pppp{{GpGpapapppapGppp)R)pp"
+    },
+    {
+      "frequency": 1.6,
+      "phase": 2.75,
+      "sheets": 148.01789521226442,
+      "reference": 148.01789521226442,
+      "difference": 0,
+      "weights": "jn'tbb1nqbjqyv7rym{jj%;;M;f3r'lb;B31{r1{;+{v(l;F7qnWnbDblln3333ql3333rl33333333333vl333lnl3333333333v3333l+l3j3F33333F3l333nnf33"
+    },
+    {
+      "frequency": 3,
+      "phase": 0.25,
+      "sheets": 148.32108217951682,
+      "reference": 148.32108217951682,
+      "difference": 0,
+      "weights": ",CqOmmn2em,e$qoZ$NQ,YCZZ1ZCY=qom,PoEQ=nQZZQqwRZYoeYgE]}m,,Cooooe,ooooZ,YoooooooooYq,ooo,Yoooooooooooqoooo,Z,o,oYoYoooYo,oooCCCoo"
+    },
+    {
+      "frequency": 2.7,
+      "phase": 2.75,
+      "sheets": 148.3373834934404,
+      "reference": 148.3373834934404,
+      "difference": 0,
+      "weights": "ykAcVV+p5Vy5]*rO]'EyGkyykyk$[A@VyQr1E[+EyOE*!@y_r5G_1PLV@@krrrr5@rrrr#@rrrrrrrrrrr*@rrr@k@rrrrrrrrrr*rrrr@O@ryr_rrrrr_r@rrrkkkrr"
+    },
+    {
+      "frequency": 2.4,
+      "phase": 1.5,
+      "sheets": 148.3909325792159,
+      "reference": 148.3909325792159,
+      "difference": 0,
+      "weights": "YLaP'[j7BLYBDQYfD90Y3Dffnfn3IaYPCcY&0Ij0ff0f,jfqYB3x78`L&YLYYYYB&YYYYf&YYYYYYYYYYYfYYYY&3&YYYYYYYYYYfYYYYYf&YYYqYYYYYqY&YYYnLnYY"
+    },
+    {
+      "frequency": 5,
+      "phase": 1,
+      "sheets": 148.46074054809628,
+      "reference": 148.46074054809628,
+      "difference": 0,
+      "weights": "]1;867xO+'l+X6]gXW'l6b66b6bBJ;x86a]B'Jx'6g'g-x6f]+'f,/|6x61]]]]+x]]]]gxB]]]]]]]]]Bg6]]]B,B]]]]]]]]]]g]]]]6gx]6]f]B]]]f]x]]]b1b]]"
+    },
+    {
+      "frequency": 1.5,
+      "phase": 2.75,
+      "sheets": 148.49932876148853,
+      "reference": 148.49932876148853,
+      "difference": 0,
+      "weights": "CXuI;mo.];C]S*m*SB<C,q**q*q,duoIm>CE<do<*G<*mo*hm]'aT$<m,mXCC,,],C,CC*,,,C,,,C,CC,*m,,CE.,,C,CC,CC,,*CC,,mG,CC,h,,C,,hC,,CCqXq,,"
+    },
+    {
+      "frequency": 0.3,
+      "phase": 1.5,
+      "sheets": 148.67693086808075,
+      "reference": 148.67693086808075,
+      "difference": 0,
+      "weights": "*TUrh/^Th}*h~S}S~O1*4~SS~S~4SU}hh;*I1Ss1S>1S.^S}}h4hTG#}IhT****hI****>I4*********4Sh***I4I**********S****hSI*h*}*4***}*I***~T~**"
+    },
+    {
+      "frequency": 2.7,
+      "phase": 0.25,
+      "sheets": 148.9324861869101,
+      "reference": 148.9324861869101,
+      "difference": 0,
+      "weights": "krVx*`@OJ*OJ#Vkd#YZO9#dd^d09pV@*s/yUZp@Z*dZVX@*9kJ9tOla*kkryyyyJkyyyydkyyyyyyyyyyyVkyyyU9yyyyyyyyyyyVyyyykdkyky9yyyyy9ykyyyrrryy"
+    },
+    {
+      "frequency": 2.3,
+      "phase": 0.25,
+      "sheets": 148.9543983209609,
+      "reference": 148.9543983209609,
+      "difference": 0,
+      "weights": "8Gh0&]Cbj])jM)peMc]))Yee{e{lmh80)vRC]m8]ee]eL8e$pj>WZ^']88Gppppj8ppppe8RpppppppppRe8pppCG8ppppppppppepppp8e8p)p$pRppp$p8ppp{G{pp"
+    },
+    {
+      "frequency": 0.1,
+      "phase": 1.5,
+      "sheets": 148.9968484491046,
+      "reference": 148.9968484491046,
+      "difference": 0,
+      "weights": "?}zbAN_}LA?L|?=A|MT?]|AA>A@]Fz=bAr~CTF_TA{TzK_AI=L]I}e*A?A}????L?????{?~?????????~zA???_]~??????????z????A{????I?~???I?????>=>??"
+    },
+    {
+      "frequency": 0.4,
+      "phase": 0.25,
+      "sheets": 149.05895688901774,
+      "reference": 149.05895688901774,
+      "difference": 0,
+      "weights": "?/}F_K7>,_?, ?^_ bT?f~??~?~fp}7_&q?>Tp7T_0T}<7_a^,fa>hi_?7/nnnn,?nnnnN?/nnnnnnnnn/}7nnn?f^nnnnnnnnnn}nnnn7_?n?nan/nnnan?nnn~/~nn"
+    },
+    {
+      "frequency": 0.1,
+      "phase": 0.25,
+      "sheets": 149.21185130700707,
+      "reference": 149.21185130700707,
+      "difference": 0,
+      "weights": "~}{$BO!@MB~M}<>|}N>~^}||@|@^G{>$~K?`>G!>|B><rH|^>M^t@f+B?~}????M?????=?^?????????^<~???`^???????????<????~|??~?^?^???^?????@>@??"
+    },
+    {
+      "frequency": 2,
+      "phase": 1.5,
+      "sheets": 149.69599826306515,
+      "reference": 149.69599826306515,
+      "difference": 0,
+      "weights": ",XU`[ucX}q,}nEqEn%n,[nEEnEnyEUqv[ ,ynEcnE/nExcEqq}BzXso[y[X,,,,}y,,,,/y,,,,,,,,,,,E[,,,yXy,,,,,,,,,,E,,,,[Ey,[,q,,,,,q,y,,,nXn,,"
+    },
+    {
+      "frequency": 1.6,
+      "phase": 1.5,
+      "sheets": 149.78691310361236,
+      "reference": 149.78691310361236,
+      "difference": 0,
+      "weights": "7n+x/49n>/^>;C/?;gY^p;//3/;hO+/x/(79YO9Y/?YCBN///>p$nMH/9/n7777>97777?9h777777777hC/7779p97777777777C7777/?9777/7h777/797773r377"
+    },
+    {
+      "frequency": 1.2,
+      "phase": 2.75,
+      "sheets": 149.88095210179213,
+      "reference": 149.88095210179213,
+      "difference": 0,
+      "weights": "Yn4P^Hfno^iosY*^s]Ki7s**B*/Q}4*^qXDiK}fK^?KY*S^7*o7ti-6^7*nDDDDo7DDDD?77DDDDDDDDD7Y*DDD777DDDDDDDDDDYDDDD*?7DYD7D7DDD7D7DDD/n/DD"
+    },
+    {
+      "frequency": 1.5,
+      "phase": 0.25,
+      "sheets": 150.0579528898858,
+      "reference": 150.0579528898858,
+      "difference": 0,
+      "weights": "XCi0qWod>`G>?q.q?YfGXmqqbqmGzio0qoCGfz,fqTfqSoq3.>t:mw_.ooC....>o....ToC.........Cqo...omo..........q....oTo.X.3.C...3.o...mCm.."
+    },
+    {
+      "frequency": 2.8,
+      "phase": 2.75,
+      "sheets": 150.079272142712,
+      "reference": 150.079272142712,
+      "difference": 0,
+      "weights": "Se$R88.l`8-`{Snw{NV-7KwwJwJ-w$.8nrSxVw.VwwVw=.w(n`7(-#M8SSeSSSS`SSSSSwSSSSSSSSSSSSwnSSSxeSSSSSSSSSSSwSSSSSwSSSS(SSSSS(SSSSSJeJSS"
+    },
+    {
+      "frequency": 2.4,
+      "phase": 0.25,
+      "sheets": 150.3478614533142,
+      "reference": 150.3478614533142,
+      "difference": 0,
+      "weights": "7Yf.a9Hn */ */{D*5*/7eDDnD6+~fH.Ddn]*~H*Da*DcHDO{ uVnM>*77Y{{{{ 7{{{{D7n{{{{{{{{{nD7{{{7nY{{{{{{{{{{D{{{{7D7{7{O{n{{{O{7{{{nYn{{"
+    },
+    {
+      "frequency": 0.5,
+      "phase": 2.75,
+      "sheets": 150.36944789941754,
+      "reference": 150.36944789941754,
+      "difference": 0,
+      "weights": "q?> dd,M<dq<dLX~dUGqq2~~S~2w'>,&&AXWG',G~~GL(=~XX<Hs2l.d,,?XXXX<,XXXX~,XXXXXXXXXXXL,XXX,wXXXXXXXXXXXLXXXX,~,XqXXXXXXXXX,XXX2?2XX"
+    },
+    {
+      "frequency": 0.5,
+      "phase": 0.25,
+      "sheets": 150.50833873596432,
+      "reference": 150.50833873596432,
+      "difference": 0,
+      "weights": "XqdFL<,}bL?beXXxe[m?+&22&2&+Md,L2g?RmM,mLKmd0sLAXb;L}DTL?,q????b?????K????????????d2???Rq???????????d????,K??X?A?????A?????&q&??"
+    },
+    {
+      "frequency": 2.4,
+      "phase": 2.75,
+      "sheets": 150.57027355975262,
+      "reference": 150.57027355975262,
+      "difference": 0,
+      "weights": "Y7*b/}H~d/adfYnLf[faUfLL!LDUk*H//,YafkHf/LfLYV/Andt:{CR/HH7YYYYdHYYYYLH{YYYYYYYYY{LHYYYHUHYYYYYYYYYYLYYYYHLHYYYAY{YYYAYHYYY{n{YY"
+    },
+    {
+      "frequency": 1.2,
+      "phase": 0.25,
+      "sheets": 150.5879925308451,
+      "reference": 150.5879925308451,
+      "difference": 0,
+      "weights": "nD%</ra}@T^@T^Y/TjT^{*//*/*VN%Y</oYaTN7T/iT^ma/EY@8E*,|TnnDYYYY@nYYYYsnYYYYYYYYYYY^/YYYa*YYYYYYYYYYY^YYYYninYnYEYYYYYEYnYYY*D*YY"
+    },
+    {
+      "frequency": 0.4,
+      "phase": 2.75,
+      "sheets": 150.62856189600586,
+      "reference": 150.62856189600586,
+      "difference": 0,
+      "weights": "/?_e}}7^K}/KN_~ON;}/~?OO?O5/l_7eH7nV}l7}OO}_27On~K4Q0+s}77?nnnnK7nnnnO7^nnnnnnnnn^_7nnnV?nnnnnnnnnnn_nnnn7O7n/nnn^nnnnn7nnn???nn"
+    },
+    {
+      "frequency": 2.5,
+      "phase": 0.25,
+      "sheets": 150.63573084180368,
+      "reference": 150.63573084180368,
+      "difference": 0,
+      "weights": "]b?kIIJ<_Iv_e]gleLwv1SllSlS1!?gI1`Xvw!,wllwlU<ljg_1jbI9I]]bXXXX_]XXXXl]1XXXXXXXXX1l]XXXv1XXXXXXXXXXXlXXXX]l]X]XjX1XXXjX]XXXSbSXX"
+    },
+    {
+      "frequency": 0.3,
+      "phase": 1,
+      "sheets": 150.78810580880625,
+      "reference": 150.78810580880625,
+      "difference": 0,
+      "weights": "*ijok%si}(*}~}?}~yF*^~}}~}~^}j?}}P?sF}sF}hF}XQ}^?}I}iq8}s*i**?*}s*?**hs^?*****?**^}}*?*s^s********?*}*****hs**?^?^***^*s?**~i~**"
+    },
+    {
+      "frequency": 0.6,
+      "phase": 2.75,
+      "sheets": 151.35813841969957,
+      "reference": 151.35813841969957,
+      "difference": 0,
+      "weights": "T*h:r{Ys2Tn24iTi4Vznn*ii^i^nHhY:iu? zHYziiziTYi=T2W= ZlTnT*nnnn2nnnnn~nnnnnnnnnnnniinnnnsnnnnnnnnnnninnnnTinnTn=nnnnn=nnnnn^?^nn"
+    },
+    {
+      "frequency": 1.5,
+      "phase": 1.5,
+      "sheets": 151.71225926085236,
+      "reference": 151.71225926085236,
+      "difference": 0,
+      "weights": "CXT^PBZX)K2)*CC?*WQ2A*??.?.AyTC^wSCZQyZQ??Q?>Z?CC)A%X9JCZCXCCCC)ZCCCC?ZACCCCCCCCCA?CCCCZAZCCCCCCCCCC?CCCCC?ZCCCCCACCCCCZCCC.X.CC"
+    },
+    {
+      "frequency": 2.8,
+      "phase": 0.25,
+      "sheets": 151.93774036504973,
+      "reference": 151.93774036504973,
+      "difference": 0,
+      "weights": ".S8mp$.na$ea$8SJ$j$eenJJnJnIl8.mJFe/$l.$J-$8J~J4Sat:/Bk$..Seeeea.eeeeA.SeeeeeeeeeS8.eee.n.eeeeeeeeee8eeee.-.eee4eSeee4e.eeenSnee"
+    },
+    {
+      "frequency": 1.7,
+      "phase": 2.75,
+      "sheets": 152.0857037327054,
+      "reference": 152.0857037327054,
+      "difference": 0,
+      "weights": "U%?WkIHC>JU>;?Jk;neU=9JJ%J`#N?JWJ-0deNHekke?RCk=J>=8df@J=J%0000>=0000o==000000000=?J000===0000000000?0000Jk=0U0=0=000=0=000%%`00"
+    },
+    {
+      "frequency": 0.2,
+      "phase": 2.75,
+      "sheets": 152.4287081392726,
+      "reference": 152.4287081392726,
+      "difference": 0,
+      "weights": "^~@-aFn`E !E]_ _]vI!^}__}_}mB@n__n?`IBnI_|I_dy_  Ehc`q4_nn~^^  En^ ^^@n? ^   ^ ^^?_n  ^nm? ^ ^^ ^^  _^^  n|n^^   ?^   ^n ^^}~}  "
+    },
+    {
+      "frequency": 1,
+      "phase": 1.5,
+      "sheets": 152.60057891434332,
+      "reference": 152.60057891434332,
+      "difference": 0,
+      "weights": ",k~=xknFSk,S?,,^?:C,/?^^q^E[3~Xa6@XKC3nC^^C^]F^-,S/Yqgok,,k,,,,S,,,,,^,[,,,,,,,,,[^,,,,[[X,,,,,,,,,,^,,,,,^,,,,-,[,,,-,,,,,qkq,,"
+    },
+    {
+      "frequency": 1.9,
+      "phase": 2.75,
+      "sheets": 152.9353671463758,
+      "reference": 152.9353671463758,
+      "difference": 0,
+      "weights": "?V8e$B|LsB?sm5+5mMB?+m55!5!G~8+e5VwrB~|B5`B55]5++sW5julB+5V++++s+++++`+w+++++++++w55+++rLw++++++++++5++++55++5+++w+++++++++!V!++"
+    },
+    {
+      "frequency": 0.5,
+      "phase": 0,
+      "sheets": 153.0898148286981,
+      "reference": 153.0898148286981,
+      "difference": 0,
+      "weights": ",qrFLLR}tL?t&dq2&[q?+&22&2&9Mr,L+g,}qMRq2Kqd0s2qqt;2}DTL,,qXXXXt,XXXXK,qXXXXXXXXXqd,XXX,&,XXXXXXXXXXdXXXX,2,X?XqXqXXXqX,XXX&q&XX"
+    },
+    {
+      "frequency": 5,
+      "phase": 0,
+      "sheets": 153.14420148979627,
+      "reference": 153.14420148979627,
+      "difference": 0,
+      "weights": ",1N SSB;^S;^a]b6aAj;*1]]X]X;vNbS*0G;jvBjS6j]Y:S5b^M#;)KS,]1GGGG^,GGGG6,GGGGGGGGGGG]]GGG;1GGGGGGGGGGG]GGGG]6,G]G5GGGGG5G,GGGX1XGG"
+    },
+    {
+      "frequency": 1.8,
+      "phase": 1.5,
+      "sheets": 153.83877879208515,
+      "reference": 153.83877879208515,
+      "difference": 0,
+      "weights": "*#s*1>n#a*Ta#1*1#LyTD#11#1#u&s**15*Ky&ny11y1vn1**aD e39*K1#****aK****8Ku*********u11***KDK**********1****11K*1***u*****K***###**"
+    },
+    {
+      "frequency": 0.8,
+      "phase": 0.25,
+      "sheets": 153.85644181824523,
+      "reference": 153.85644181824523,
+      "difference": 0,
+      "weights": "nfuZ}~7?`~V`Gn/KGhLV3?nn?nvj8u/Zn/7CL87Ln^Lnn@nj/`3n?yA~7nf7777`77777^7j777777777jnn777V3/7777777777n7777n^77n7j7j777j77777?f?77"
+    },
+    {
+      "frequency": 0.6,
+      "phase": 0.25,
+      "sheets": 154.3081727802129,
+      "reference": 154.3081727802129,
+      "difference": 0,
+      "weights": "Y?_x)2nT^)*^T^s^T'1*DT^^T^T%^_Yx^Y?t1^n1^I1^(!^us^DjTmFsYY?ssss^YssssIY?sssssssss?^YsssYDYssssssssss^ssssYIYs*sus?sssusYsssT?Tss"
+    },
+    {
+      "frequency": 1.4,
+      "phase": 2.75,
+      "sheets": 154.4079695213515,
+      "reference": 154.4079695213515,
+      "difference": 0,
+      "weights": "$yHdpp8 -pZ-yQ$-ydyZey--X-Ee-H$p+,$/y-8y-gyQz}-P$-nPZFfpe$y$$$$-e$$$$6ee$$$$$$$$$eQ-$$$/ee$$$$$$$$$$Q$$$$$ge$$$P$e$$$P$e$$$yec$$"
+    },
+    {
+      "frequency": 2.8,
+      "phase": 1.5,
+      "sheets": 154.73132166768386,
+      "reference": 154.73132166768386,
+      "difference": 0,
+      "weights": "ee/]AN%eiA6iJAwAJa_6@JAASAn@c/wAA=e&_c%_A$_AF%A+wi@1&,bA%Aeeeeei%eeee$%@eeeeeeeee@AAeee%@eeeeeeeeeeeAeeeeA$%eAe+e@eee+e%eeeSwSee"
+    },
+    {
+      "frequency": 0.8,
+      "phase": 2.75,
+      "sheets": 155.13598475769155,
+      "reference": 155.13598475769155,
+      "difference": 0,
+      "weights": "fnNxV5b/!?f!'v?v'xnf?Jvvcv'f6N7vvMf+n6bnvVnvPbvU?!-w/?D?fvnffff!fffff~f/fffffffff/vvfff+/fffffffffffvffffvVffvfUf/fffUfffff/n/ff"
+    },
+    {
+      "frequency": 3,
+      "phase": 2.75,
+      "sheets": 155.1643911329831,
+      "reference": 155.1643911329831,
+      "difference": 0,
+      "weights": "C,mrqdp,PqCP.CXq.!XCDFCC,CZD2mXqqXopX2pXqAXmbIq4XPDR*HaqCC,ooooPCooooACooooooooooomCooopDooooooooooomooooCqCoCo4ooooo4oCooo,X,oo"
+    },
+    {
+      "frequency": 1.9,
+      "phase": 0.25,
+      "sheets": 155.88633032120583,
+      "reference": 155.88633032120583,
+      "difference": 0,
+      "weights": "VwBWYH=w}!V}%VL?%d VQwVV)V5Q!BL!!{+t ![ ?? V1g?|L}Q2wnv!+!w++LL}++L++B+|L+LLL+L++|V!LL+|Q|L+L++L++LLV++LL!?++VL|L|+LL|++L++5w5LL"
+    },
+    {
+      "frequency": 1,
+      "phase": 0,
+      "sheets": 156.07384669645117,
+      "reference": 156.07384669645117,
+      "difference": 0,
+      "weights": "Xq9OR&B?]&X]l2q~l,&XE?XX?X?,29BREBqU&2B&R~&2DBRqq]4W?NV&,Bqqqqq],qqqq^,qqqqqqqqqqq2XqqqUqqqqqqqqqqqq2qqqqB~,qXqqqqqqqqq,qqq?q?qq"
+    },
+    {
+      "frequency": 1,
+      "phase": 0.25,
+      "sheets": 156.3369988986872,
+      "reference": 156.3369988986872,
+      "difference": 0,
+      "weights": "Xq2#&!)j]&X]@XER@fmXX?XXgX?,X2E&Xq,UmXBmRRmXX)RqE]qWqu*&,Xq,,EE],,E,,2,qE,EEE,E,,qXXEE,UqqE,E,,E,,EEX,,EEXR,,XEqEq,EEq,,E,,?q?EE"
+    },
+    {
+      "frequency": 0.1,
+      "phase": 2.75,
+      "sheets": 156.97142191373428,
+      "reference": 156.97142191373428,
+      "difference": 0,
+      "weights": "}~AZ<{]G1<B1r}@Ar0)B |}}&}|B7A@<<@>:)7^)<A)B}G<4@1 4~dS<}}~}}?>1}}?}}A}>?}>>>}?}}>B}>?}B >>}>}}>}}?>B}}>>}A}}}?4?>}>>4}}?}}|~|>>"
+    },
+    {
+      "frequency": 1.1,
+      "phase": 1.5,
+      "sheets": 157.38005891787276,
+      "reference": 157.38005891787276,
+      "difference": 0,
+      "weights": "(?Vjggdxhg(h9(gr9/?(M9((a(au}VgjgyPu?}d?gr?~8sggghMwxpcg((?((((h(((((r(u(((((((((u~((((uuP((((((((((~(((((r((((g(u(((g(((((a?a(("
+    },
+    {
+      "frequency": 1.8,
+      "phase": 0.25,
+      "sheets": 158.14725443580497,
+      "reference": 158.14725443580497,
+      "difference": 0,
+      "weights": "z8[(?L`sm?zm8zY?8{UzY1YY#Y#Y4[`?YCYsU4`U?FUzX`?YYmY.sAN?Y`8YYYYmYYYYYFYYYYYYYYYYYYz`YYYzYYYYYYYYYYYYzYYYY`FYYYYYYYYYYYYYYYY#Y#YY"
+    },
+    {
+      "frequency": 0.9,
+      "phase": 2.75,
+      "sheets": 158.42810711220483,
+      "reference": 158.42810711220483,
+      "difference": 0,
+      "weights": "8#w8LYz#?8~?#~1F#ud~e#FFXF#l)w1??N1sd)zdFMd~jzF11?:$#<V88?#1111?81111M8l111111111l~?111zl11111111111~1111?M81?111l111118111###11"
+    },
+    {
+      "frequency": 1.1,
+      "phase": 0.25,
+      "sheets": 159.6288025898821,
+      "reference": 159.6288025898821,
+      "difference": 0,
+      "weights": "xar^9F<a89x8yJa.yq=x91xx?x7{#ra99'(+=#<=9.=J9:9)a8{)aXe9x9a((aa8x(a((rx(a(aaa(a(((J9aa(+{aa(a((a((aaJ((aa9.x(xa)a((aa)(xa((?a?aa"
+    },
+    {
+      "frequency": 1.4,
+      "phase": 1.5,
+      "sheets": 161.27974424693386,
+      "reference": 161.27974424693386,
+      "difference": 0,
+      "weights": "6-^B?6J2?6l?-?6?-B-lA-??$?$A?^66?zWw-?J-?y-?,J?V6?AbLXw6w?-6666?w6666ywA666666666A??666wAw6666666666?6666?yw6?6V6A666V6w666$-$66"
+    },
+    {
+      "frequency": 0.6,
+      "phase": 1.5,
+      "sheets": 161.76959391372992,
+      "reference": 161.76959391372992,
+      "difference": 0,
+      "weights": "4* 94~/*V~}Vi4~4i2i}4^44?4?}r ~44(*/ir/i44i44/4K~VIg*.44/4*~~~~V/~~~~@/*~~~~~~~~~*44~~~/*/~~~~~~~~~~4~~~~44/~4~K~*~~~K~/~~~?I?~~"
+    },
+    {
+      "frequency": 2,
+      "phase": 1,
+      "sheets": 161.94136282093248,
+      "reference": 161.94136282093248,
+      "difference": 0,
+      "weights": ",nkvquyn}q,}nqB[n3n,,nqqnqn,qkBqq6Bnnqynq[nqq9qBB}+qn,oq,qn,,,,},,,,,[,B,,,,,,,,,Bqq,,,,nB,,,,,,,,,,q,,,,q[,,,,B,B,,,B,,,,,nXn,,"
+    },
+    {
+      "frequency": 0.3,
+      "phase": 0,
+      "sheets": 162.37592423512504,
+      "reference": 162.37592423512504,
+      "difference": 0,
+      "weights": "T~>!gd {?|i?y)~+y/bi*K??q?L_?>~!?C~5b? b++b)PB+~~?_+~7w+i?~~~~~?i~~~~}i~~~~~~~~~~~)?~~~5_~~~~~~~~~~~)~~~~?+i~?~~~~~~~~~i~~~~~~~~"
+    },
+    {
+      "frequency": 2,
+      "phase": 2.75,
+      "sheets": 162.56652987472415,
+      "reference": 162.56652987472415,
+      "difference": 0,
+      "weights": ")nhF7/JU%/)%/),7/F-)7/!!s!V7Kh,,!,,?-K!-!&-)  !8,%7{U1-n!!n!!!!%!!!!!<!!!!!!!!!!!!)!!!!!7!!!!!!!!!!!)!!!!!&!!!!8!!!!!8!!!!!XnX!!"
+    },
+    {
+      "frequency": 0.7,
+      "phase": 0.25,
+      "sheets": 163.07049314609174,
+      "reference": 163.07049314609174,
+      "difference": 0,
+      "weights": "$?#2Ye-?Ob$O~$-$~A!$$H$$H$Q-7#-;$66?!7-!$>!$|v$6-OW%?L<$$$?----O$----,$6---------6$$----?6----------$----$5$-$-6-6---6-$---H?H--"
+    },
+    {
+      "frequency": 0.7,
+      "phase": 2.75,
+      "sheets": 163.2934964858629,
+      "reference": 163.2934964858629,
+      "difference": 0,
+      "weights": "H-~WQ?p7QHHQ|Z?Z|?-HH$ZZ$Z$UZ~?QQX?g-Zp-Zc-ZQpZ??QLQ$zQHHQ-????QH????cHU?????????UZQ???gU???????????Z????QcH?Q???U?????H???$-$??"
+    },
+    {
+      "frequency": 1,
+      "phase": 1,
+      "sheets": 164.738980762335,
+      "reference": 164.738980762335,
+      "difference": 0,
+      "weights": ",E%i,,a>1,,1k,X&kfo,)E,,q,q)_%X,NlXwo_,o,&o,,r,+X1)+wI,,,,EXXXX1,XXXX^,)XXXXXXXXX),,XXXX)XXXXXXXXXXX,XXXX,&,X,X+X)XXX+X,XXXqEqXX"
+    },
+    {
+      "frequency": 0.3,
+      "phase": 0.25,
+      "sheets": 164.7716225886804,
+      "reference": 164.7716225886804,
+      "difference": 0,
+      "weights": "?~)$RO {?gT?d?i}d/MT*6??q?7J?)i!*.~ M?QM*+M?;-*~i?J*~7w*T?~iiii?Tiiii}T~iiiiiiiii~??iii J~iiiiiiiiii?iiii?+Ti?i~i~iii~iTiii~~~ii"
+    },
+    {
+      "frequency": 0.9,
+      "phase": 0.25,
+      "sheets": 166.65831830692963,
+      "reference": 166.65831830692963,
+      "difference": 0,
+      "weights": "#1hW~w-)~w#~i##~i#p##8##8#?#oh#~~**1po#p~~p##0~U#~pU1w#w##1####~#####v#*#########*######1*################~####U#*###U#####818##"
+    },
+    {
+      "frequency": 1.8,
+      "phase": 2.75,
+      "sheets": 167.42192498245072,
+      "reference": 167.42192498245072,
+      "difference": 0,
+      "weights": "``8`pm`FSpFS}?g#}>2Fg`##,#qg#8`z#v,=2#Y2#z2?5`#ggSg#Fx+z```````S`````*`g`````````g?````=g```````````?`````z``#`g`g```g`````MgM``"
+    },
+    {
+      "frequency": 2,
+      "phase": 0.25,
+      "sheets": 168.78537625290758,
+      "reference": 168.78537625290758,
+      "difference": 0,
+      "weights": "Bn/:2H!K,HX, Bn) unX,nBBnBniq/n:Sxnnnq!n))nB,e)nn,W)nP+)X,nnnnn,XnnnnqXnnnnnnnnnnnB,nnnXnnnnnnnnnnnnBnnnn,)XnBnnnnnnnnnXnnnnnnnn"
+    },
+    {
+      "frequency": 2,
+      "phase": 0,
+      "sheets": 168.95106463151134,
+      "reference": 168.95106463151134,
+      "difference": 0,
+      "weights": "Xn/P)%!aB)nB6Bn?6unninBBfB!nB/!)ixnnnB!n)?nBB{)nnBm)nf+)n!nnnnnBnnnnnqnnnnnnnnnnnnBBnnnnnnnnnnnnnnnnBnnnn!?nnBnnnnnnnnnnnnnnnnnn"
+    },
+    {
+      "frequency": 2.2,
+      "phase": 0.25,
+      "sheets": 170.5147477532979,
+      "reference": 170.5147477532979,
+      "difference": 0,
+      "weights": "<x9W^#2x0rP0x%d(xzxP(x<<x<xd%9dW|xdxx%2x(ux%ll(dd0x~x,((P(xdddd0PdddduPxdddddddddx%(dddPxddddddddddd%dddd(uPd<dddxdddddPdddxxxdd"
+    },
+    {
+      "frequency": 1.3,
+      "phase": 1.5,
+      "sheets": 171.3613815204034,
+      "reference": 171.3613815204034,
+      "difference": 0,
+      "weights": "Wt5$y#W&9?W9pW:5pttW)t55 5t)55:?5tt.t5Wt55t5515t:9)5'?5?Wottttt9Wtttt5Wctttttttttc55ttt.).tttttttttt5tttto5WtWtttctttttWtttttttt"
+    },
+    {
+      "frequency": 2.6,
+      "phase": 1.5,
+      "sheets": 171.95561265836056,
+      "reference": 171.95561265836056,
+      "difference": 0,
+      "weights": ":t)/hq:0f.:f8:th8tt:#t))d)t#))t.)ttzt):thht))'httf#ho.).:Ft::ttf::t::):@t:ttt:t::@))tt:z#zt:t::t::tt)::ttFh:::ttt@:ttt::t::ttttt"
+    },
+    {
+      "frequency": 0.7,
+      "phase": 1.5,
+      "sheets": 172.73857173507113,
+      "reference": 172.73857173507113,
+      "difference": 0,
+      "weights": "uc%{uA)$+l$+Z~l~Z&c$yZ~~6~6y~%luu|$$c~lc~~c~X[~ll+y~$luu$ucllll+$llll~$yllllllllly~ulll$y$llllllllll~llllu~$lulllylllll$lll6c6ll"
+    },
+    {
+      "frequency": 0.3,
+      "phase": 2.75,
+      "sheets": 174.1223918449512,
+      "reference": 174.1223918449512,
+      "difference": 0,
+      "weights": "*iVt))4@y)+y>w~5>%>+K>MMTMT+{V~tK~*+>{4>),>A*+)z~yxW@)N)**i****y*****,************A****+T***********A*****,****z*****z*****TiT**"
+    },
+    {
+      "frequency": 2.2,
+      "phase": 2.75,
+      "sheets": 176.12743714632032,
+      "reference": 176.12743714632032,
+      "difference": 0,
+      "weights": "(d.(%9!+ %( M(x2MA9(2M%%$%P2..x%%0(+9.x9%%9.%3%2x 21+%v%(xdxxxx (xxxx%(2xxxxxxxxx2.%xxx(2(xxxxxxxxxx.xxxxx%(xxx2x2xxx2x(xxxPdPxx"
+    },
+    {
+      "frequency": 2.6,
+      "phase": 0.25,
+      "sheets": 178.8022641036978,
+      "reference": 178.8022641036978,
+      "difference": 0,
+      "weights": "t:?%t:/:t:ttht:(h=ptthtththt{?:tt<::p{nptcptt:tr:tlr:g6ttt:::::tt::::ct:::::::::::tt:::t::::::::::::t::::tct:t:r:::::r:t:::h:h::"
+    },
+    {
+      "frequency": 2.1,
+      "phase": 1.5,
+      "sheets": 178.82395162819768,
+      "reference": 178.82395162819768,
+      "difference": 0,
+      "weights": "'!?|'hp!*$H*!*$*!w!H'!**:*!H~?$''$:K!~$!*-!*'K*$$*!*KC''$'!$$$$*$$$$$-$$$$$$$$$$$$*'$$$H!$$$$$$$$$$$*$$$$'-$$'$$$$$$$$$$$$$!!!$$"
+    },
+    {
+      "frequency": 1.3,
+      "phase": 2.75,
+      "sheets": 179.2921785359214,
+      "reference": 179.2921785359214,
+      "difference": 0,
+      "weights": ":tjd:t)t:t::5:t?5n%::5::5:5:,jt::ptt%,)%:?%:9t:!t:-!t7|:::t::tt:::t::?:tt:ttt:t::t::tt::ttt:t::t::tt:::tt:?:::t!tt:tt!::t::5t5tt"
+    },
+    {
+      "frequency": 2.6,
+      "phase": 2.75,
+      "sheets": 179.98196464721988,
+      "reference": 179.98196464721988,
+      "difference": 0,
+      "weights": ":tRl:tbt::::):ti)q!::)::):):3Rt::Utt!3#!:.!:+W:<t:%<t*x:::t::WW:::W::.:tW:WWW:W::t::WW::ttW:W::W::WW:::WW:.:::W<Wt:WW<::W::)t)WW"
+    },
+    {
+      "frequency": 0.9,
+      "phase": 1.5,
+      "sheets": 180.30340151784472,
+      "reference": 180.30340151784472,
+      "difference": 0,
+      "weights": "[ME&[uT#bT<bFbTbF%M<[Fbb*b*.LET[[qT#MLTMbiMb[#b9TbM9#_y[T[MTTTTbTTTTTiT#TTTTTTTTT#b[TTT##TTTTTTTTTTTbTTTT[iTT[T9T#TTT9TTTTT*M*TT"
+    },
+    {
+      "frequency": 1.3,
+      "phase": 0.25,
+      "sheets": 180.93379396333899,
+      "reference": 180.93379396333899,
+      "difference": 0,
+      "weights": "t:~-t:$:t:ttyt:3y]lttyttytyte~:tt[::lehltoltt:tp:tdp:w2ttt:::::tt::::ot:::::::::::tt:::t::::::::::::t::::tot:t:p:::::p:t:::y:y::"
+    },
+    {
+      "frequency": 1.4,
+      "phase": 0.25,
+      "sheets": 187.41961996679436,
+      "reference": 187.41961996679436,
+      "difference": 0,
+      "weights": "g$u]QHe$,Qg,HpHQH%HgS$ppip$S ueQQYi^H eHQZHpGDQhH,St^{[QgQ$$$$$,g$$$$ygS$$$$$$$$$SpQ$$$gS$$$$$$$$$$$p$$$$QZg$g$h$S$$$h$g$$$$$$$$"
+    },
+    {
+      "frequency": 2.9,
+      "phase": 0.25,
+      "sheets": 193.35550310359466,
+      "reference": 193.35550310359466,
+      "difference": 0,
+      "weights": "u'u(u{u'u'uu'u'u'''uu'uu'u'uuu'(u''s'uA'uu'uu#u''u/y'[uuuu'''''uu''''uu'''''''''''uu'''u''''''''''''u''''uuu'u'''''''''u''''''''"
+    },
+    {
+      "frequency": 2.9,
+      "phase": 2.75,
+      "sheets": 193.3900463942872,
+      "reference": 193.3900463942872,
+      "difference": 0,
+      "weights": "'uwt'!'u{4'{u'u'u'u''u''u'u''wut'uu)u''u''u''y'uu{S#u'''''u''NA{''N''''uN'AAA'N''u''AN''uuA'A''A''NA'''AA'''''NuNu'AAu''N''uuuAA"
+    },
+    {
+      "frequency": 2.9,
+      "phase": 1.5,
+      "sheets": 198.9160228105204,
+      "reference": 198.9160228105204,
+      "difference": 0,
+      "weights": "'u'''u'u''''u'utu!u''u''*'1[''u''uuuu''u''u''u'uu'u'u'''''uAAuu''AuAA''uuAuuuAuAAu''uuA4uuuAuAAuAAuu'AAuu'''A'uuuuAuuuA'uAAuuuuu"
+    },
+    {
+      "frequency": 2.1,
+      "phase": 0.25,
+      "sheets": 219.70404654922584,
+      "reference": 219.70404654922584,
+      "difference": 0,
+      "weights": "60N;63|D63A6-939-;0Ad-99F9!d9N36atFZ09|0690Q6|6336 6GR633603333633333<303333333330Q6333W-33333333333Q3333693363330333333333-0!33"
+    },
+    {
+      "frequency": 2.1,
+      "phase": 2.75,
+      "sheets": 246.5971328720902,
+      "reference": 246.5971328720902,
+      "difference": 0,
+      "weights": "9<3mcY9?}]9}W6|!WhZ9!d!!m!.9r3jj!<+<Zr<Z!!Z6!<!k|}G!?4A`9!<9999}99999!9<999999999<6!9999?>999999999969999!!99!9k9<999k99999?<?99"
+    }
+  ]
+}
