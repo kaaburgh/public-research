@@ -1,0 +1,5 @@
+*.npy
+*.gz
+__pycache__/
+experiments/
+reruns.txt
