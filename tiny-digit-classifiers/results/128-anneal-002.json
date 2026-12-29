@@ -1,0 +1,27 @@
+{
+  "baseline_training_loss": 0.012742505420654244,
+  "baseline_training_correct": 198921,
+  "baseline_validation": 22152,
+  "candidate_training_loss": 0.012665182874975886,
+  "candidate_training_correct": 199046,
+  "candidate_validation": 22140,
+  "weights": "+0GZ?{hI-VU-q(.'qJ&Uy4xx=x[MfG2_eQS;&fw&}k&XsH}R.-%]!~F9P,0@@  -P` @`>Pj`@`@,   @jXT `@pdl`@`@@ @@  X@@ `,*P@z R@j@`@R@P`@@K$<``",
+  "changed": 16,
+  "reports": [
+    {
+      "temperature": 0.0015934378849758852,
+      "proposals": 3000,
+      "accepted": 314,
+      "uphill": 148
+    },
+    {
+      "temperature": 0.0031868757699517703,
+      "proposals": 3000,
+      "accepted": 465,
+      "uphill": 223
+    }
+  ],
+  "polished": 16,
+  "seconds": 32.39566730100023,
+  "test_evaluated": false
+}
