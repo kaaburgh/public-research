@@ -1,0 +1,19 @@
+{
+  "initial": {
+    "correct": 22152,
+    "pair_errors": 188
+  },
+  "initial_loss": 0.012616447046260219,
+  "candidate_loss": 0.012616447046260219,
+  "candidate": {
+    "correct": 22152,
+    "pair_errors": 188
+  },
+  "single_candidates": 300,
+  "pair_candidates": 334,
+  "training_pair_errors": 1774,
+  "changes": [],
+  "training_subset": 24000,
+  "method": "Rank substitutions by pairwise logistic gradient for classes 7 and 9; evaluate global hinge loss for pairs among top 20 single candidates",
+  "test_evaluated": false
+}
