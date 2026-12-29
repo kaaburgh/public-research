@@ -1,0 +1,41 @@
+{
+  "test_evaluated": false,
+  "validation_size": 24000,
+  "train_size": 216000,
+  "screened": 1000,
+  "first_sweep_sample": 6000,
+  "first_sweep": [
+    {
+      "frequency": 1.75,
+      "phase": 1,
+      "before": 21025,
+      "after": 21544
+    },
+    {
+      "frequency": 1,
+      "phase": 1.6666666666666667,
+      "before": 20635,
+      "after": 21495
+    },
+    {
+      "frequency": 2.5,
+      "phase": 1.3333333333333333,
+      "before": 20538,
+      "after": 21329
+    }
+  ],
+  "second_sweep_sample": 16000,
+  "frequency": 1.75,
+  "phase": 1,
+  "before": {
+    "train": 193602,
+    "validation": 21544
+  },
+  "after": {
+    "train": 195058,
+    "validation": 21698
+  },
+  "changes": 23,
+  "weights": "CsCMU]X[EA)k^W}f^WU[%/77LKR-HHMQ8!Y[[KQ[GKU`e.AR.ErQc{U6i@~sOeh7_0Oj)]^AOTO==SOu+)K7+zzf?[O+OECz+FO4?uOj6(Ni=iOR!g+j=LIZ+=+Ao0OO",
+  "seconds": 21.96150659
+}
