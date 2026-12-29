@@ -1,0 +1,25 @@
+{
+  "sample_size": 16000,
+  "results": [
+    {
+      "start": 15,
+      "before": {
+        "loss": 0.022827023631583385,
+        "train": 189008,
+        "validation": 20994
+      },
+      "after": {
+        "loss": 0.02186477558010613,
+        "train": 189677,
+        "validation": 21122
+      },
+      "changes": 16,
+      "weights": ">[9O%36dS~>SMU fcqhnaFRVj]<tc9~&a$5-xsvxSVxX')d5A*;G-%f%0,m] 1OBaKg JNA20MhULf0Q flq .%{/uu0 plU % ^uK Ha,ZiPpP:bmqJ 1Om %P.|~0u",
+      "seconds": 26.713644122999995
+    }
+  ],
+  "incomplete": [
+    21
+  ],
+  "test_evaluated": false
+}
