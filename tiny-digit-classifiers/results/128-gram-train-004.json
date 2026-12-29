@@ -1,0 +1,18 @@
+{
+  "frequency": 1.75,
+  "phase": 1,
+  "seed": 20261231,
+  "sample": 16000,
+  "before": {
+    "train": 196740,
+    "validation": 21940
+  },
+  "after": {
+    "train": 196737,
+    "validation": 21966
+  },
+  "changes": 19,
+  "weights": "CsCMUAX[EA)k^W}f@GU[%'77LKR-HHM_8@Y[[KQ[WKU`e.AR.Er_M,Uhi@/$OeV7_0Oj)]^]OTO$OKOu+xK7+a+FJCOOOEC=+FO4JuOj6wk,=5OR!g+jzLIg+==%~0O+",
+  "seconds": 20.127172620000238,
+  "test_evaluated": false
+}
