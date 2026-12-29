@@ -1,0 +1,13 @@
+{
+  "weights": "+0GZ?{hI-VU-q(.'qJ&Uy4xx=x[MfG2_eQS;&fw&}k&Xsh}R.-%]!~F9P,0@@`@-`@ @@>Pj`@@@`@`@@jXT` @pdW ``@@`@@@ X@@``b*5@z@R`j@`@R@P @@K$<``",
+  "correct": 22127,
+  "total": 24000,
+  "validation_accuracy": 0.9219583333333333,
+  "feature_shape": [
+    240000,
+    128
+  ],
+  "seed": 20261228,
+  "feature_shard_hashes_verified": true,
+  "test_evaluated": false
+}
