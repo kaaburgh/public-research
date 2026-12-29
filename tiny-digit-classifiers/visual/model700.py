@@ -1,0 +1,3 @@
+from numpy import*
+d=gradient
+p=argmin([*b"@``5EsbN6fy-XM~7LQ*`QKW`@@@Qd0(&SC]@PGVE46/qe1R2evv1Kk7``C?&l*w9V^/Q@8~!.>^Vmo@@0';o$``QSPj9Cfl@@:x~E4l3|3CVV&+A!!/z|@1)QL1Pa5XQXlL}v9 ]8X+mI-#,@_ Uf0@``zF1#$Vq|+1>S$sU3`$9Qx@@@KV@ Xz-2xQ5 dASV/@x)zi@ $>3|` @|) xm;KM@)@a)R;`e';9@ 2(CX}l`@[@@@eR` `jdSp|@`zTKV+yv1:Iz@`@Ece]5z)xjjjl6z9K3K%$0 `WAq_@`1a!@` bEc9^!_M-9|7-_*S``)( `@@?0z l@-z@0HXo|P!@@M@sl@ 1g,)X P@{ j@.3@`9@xydX`;v>D@+@@.gl@ @Pj@@nL@ @P,z$V@`|:Kx<v@1dU@@`X.!5$lI 1 @@V1t`zIM9m`lIU6(j  (aW@``<..aR@uzb=jT-_0 ``!1 `@@0zz@ @Wzx||;Mznxj`B s@V 1! `V`dj) @@Tzz`@@7?J@`eV+)@ @0v3XY`gOP` jMW,@ @FzV@``iR3`@@18t@@`@.qV$@@bu @@`(t`@V9Ps`ePzLm@X`(nu"]**c_[11:21]@resize(fft.irfftn(X*d(d(X))).T[:5,:5],600))
