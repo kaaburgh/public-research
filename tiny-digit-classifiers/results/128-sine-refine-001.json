@@ -1,0 +1,38 @@
+{
+  "hypotheses": 882,
+  "train_sample": 32000,
+  "seed": 20270102,
+  "test_evaluated": false,
+  "results": [
+    {
+      "name": "fourth",
+      "baseline_loss": 0.015565580766343323,
+      "best_loss": 0.015471266735124119,
+      "frequency": 1.75005,
+      "phase": 0.92,
+      "before": {
+        "train": 196737,
+        "validation": 21966
+      },
+      "after": {
+        "train": 196875,
+        "validation": 21971
+      }
+    },
+    {
+      "name": "fifth",
+      "baseline_loss": 0.015603368920106737,
+      "best_loss": 0.015559845640032545,
+      "frequency": 1.75005,
+      "phase": 0.93,
+      "before": {
+        "train": 196939,
+        "validation": 21953
+      },
+      "after": {
+        "train": 196933,
+        "validation": 21963
+      }
+    }
+  ]
+}
