@@ -1,0 +1,53 @@
+{
+  "screening": [
+    [
+      "sin(c*B)",
+      230,
+      19701
+    ],
+    [
+      "sin(c^B)",
+      230,
+      17963
+    ],
+    [
+      "sin(c*B)*43758%1",
+      238,
+      18405
+    ],
+    [
+      "(c*B^B>>2)%127",
+      369,
+      19524
+    ],
+    [
+      "(B*1234567^c*9876543)%257",
+      247,
+      19505
+    ],
+    [
+      "sin(B+c*B%17)",
+      368,
+      19105
+    ]
+  ],
+  "validation_size": 24000,
+  "sine_training": {
+    "before": {
+      "loss": 0.03582710484427863,
+      "train": 177646,
+      "validation": 19701
+    },
+    "after": {
+      "loss": 0.02455559676128904,
+      "train": 189352,
+      "validation": 21116
+    },
+    "changes": 56,
+    "weights": "2?~$`()x]357lZ'bl$4$.>ZZ.S@[guB#z'f9m<tV&9*^r}3@DYS#|zVRM+LKXPEH<(,4$~Jd,<Og'nEB25'M&h~n=`XEX|PfqXEU&TXB`nGIX&E|pbqj,_&=XqXmi;,&",
+    "seconds": 9.537612916123,
+    "scale": 0.8,
+    "sample_size": 6000
+  },
+  "test_evaluated": false
+}
