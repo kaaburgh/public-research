@@ -1,0 +1,74 @@
+{
+  "method": "Centered score matching using training Gram matrix; coordinate descent, maximum 12 sweeps",
+  "validation_size": 24000,
+  "training_size": 216000,
+  "results": [
+    {
+      "start": 11,
+      "training_correct": 198921,
+      "validation_correct": 22152,
+      "distortion": 0
+    },
+    {
+      "start": 12,
+      "training_correct": 154034,
+      "validation_correct": 17167,
+      "distortion": 0.1531992864360273
+    },
+    {
+      "start": 15,
+      "training_correct": 166553,
+      "validation_correct": 18550,
+      "distortion": 0.13126751136401893
+    },
+    {
+      "start": 21,
+      "training_correct": 166222,
+      "validation_correct": 18477,
+      "distortion": 0.13764886560047643
+    },
+    {
+      "start": 31,
+      "training_correct": 156396,
+      "validation_correct": 17311,
+      "distortion": 0.13050041006714524
+    },
+    {
+      "start": 41,
+      "training_correct": 156114,
+      "validation_correct": 17399,
+      "distortion": 0.158358656244562
+    },
+    {
+      "start": 51,
+      "training_correct": 164337,
+      "validation_correct": 18164,
+      "distortion": 0.12960393034902104
+    },
+    {
+      "start": 61,
+      "training_correct": 160382,
+      "validation_correct": 17778,
+      "distortion": 0.13383731003976737
+    },
+    {
+      "start": 71,
+      "training_correct": 159978,
+      "validation_correct": 17776,
+      "distortion": 0.14991498920100535
+    },
+    {
+      "start": 81,
+      "training_correct": 158204,
+      "validation_correct": 17628,
+      "distortion": 0.14191628355653158
+    },
+    {
+      "start": 89,
+      "training_correct": 155367,
+      "validation_correct": 17351,
+      "distortion": 0.16513597309376976
+    }
+  ],
+  "test_evaluated": false
+}
