@@ -1,0 +1,35 @@
+{
+  "weights": "+0GZ?{hI-VU-q(.'qJ&Uy4xx=x[MfG2_eQS;&fw&}k&Xsh}R.-%]!~F9P,0@@`@-`@ @@>Pj`@@@`@`@@jXT` @pdW ``@@`@@@ X@@``b*5@z@R`j@`@R@P @@K$<``",
+  "current_weights": "+0GZ?{hI-VU-q(.'qJ&Uy4xx=x[MfG2_eQS;&fw&}k&XsH}R.-%]!~F9P,0@@ @-`@ @@>Pj`@@@`@ @@jXT` @pdW`@`@` @@@@X@@ @b*@@z R`j@`@R@P`@@K$<``",
+  "validation_accuracy": 0.9219583333333333,
+  "history": [
+    [
+      24000,
+      0.9175416666666667
+    ],
+    [
+      48000,
+      0.9188333333333333
+    ],
+    [
+      96000,
+      0.9219583333333333
+    ],
+    [
+      216000,
+      0.9215833333333333
+    ]
+  ],
+  "seed": 20261228,
+  "rng": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": "77844463801584086278646407081230844273",
+      "inc": "50199828508641965951077672444297805141"
+    },
+    "has_uint32": 1,
+    "uinteger": 1152149524
+  },
+  "split": "default_rng(seed), concatenate first 2400 of permutation of flatnonzero(y==k) for k=0..9; sorted complement train",
+  "loss": "multiclass hinge margin 0.05, normalized 128 features"
+}
