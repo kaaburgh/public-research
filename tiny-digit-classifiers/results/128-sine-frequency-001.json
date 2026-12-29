@@ -1,0 +1,74 @@
+{
+  "screening": [
+    [
+      0.1,
+      19125
+    ],
+    [
+      0.2,
+      18047
+    ],
+    [
+      0.3,
+      19603
+    ],
+    [
+      0.5,
+      19086
+    ],
+    [
+      0.7,
+      19176
+    ],
+    [
+      0.9,
+      16979
+    ],
+    [
+      1,
+      19701
+    ],
+    [
+      1.1,
+      18038
+    ],
+    [
+      1.3,
+      11485
+    ],
+    [
+      1.7,
+      18817
+    ],
+    [
+      2,
+      18985
+    ],
+    [
+      3,
+      19624
+    ],
+    [
+      5,
+      20120
+    ]
+  ],
+  "validation_size": 24000,
+  "training": {
+    "start": "5",
+    "before": {
+      "loss": 0.03159250344970232,
+      "train": 181175,
+      "validation": 20120
+    },
+    "after": {
+      "loss": 0.02515745974777697,
+      "train": 188662,
+      "validation": 21024
+    },
+    "changes": 47,
+    "weights": "9G9rM.sm+#_-aU]*a&jAx:ooqhS=h6Qd*_`KjN&KrNjvYJ AhfM2HhKbRnOi1;;s&e]1J|lL]`]8a?]h1nv6]},kym1;b*r]b;bV]e,;]jr.1Cb5?nGYGD .G};BkJ1b",
+    "seconds": 7.42381048200059
+  },
+  "test_evaluated": false
+}
